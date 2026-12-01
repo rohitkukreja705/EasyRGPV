@@ -20,5 +20,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | Exp | Topic | Notes |
 |-----|-------|-------|
 | 1 | Verification of Ohm's Law | [PDF](01-Lab-Practicals/BT-104/Exp01-Ohms-Law.pdf) |
+| 2 | Verification of KVL & KCL | [PDF](01-Lab-Practicals/BT-104/Exp02-KVL-KCL.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
