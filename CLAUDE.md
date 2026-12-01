@@ -1,0 +1,25 @@
+# EasyRGPV — how to make the daily videos
+
+Channel: RGPV lab practical explainers in **Hinglish**, then components → circuits → projects.
+Owner reviews, uploads to YouTube, and handles comments. Claude makes everything else.
+
+## Each daily run
+1. Open `plan/content-plan.md`, take the first unchecked topic.
+2. Copy `pipeline/exp01_ohms_law/` to `pipeline/<slug>/` and rewrite it for the new topic:
+   - `common.py`: the topic's circuit drawing (PIL), graph (matplotlib) and sample data. Sample readings must be physically correct; compute derived values in code, never by hand.
+   - `build.py`: scenes (title, aim & apparatus, theory, circuit, procedure, observation table, graph, calculation & result, precautions & common mistakes, viva, outro) and the Short (hook, formula, circuit, readings, graph, result, viva Q, CTA). Update `TAG` and the "Next:" line.
+   - `narration.py`: one narration per scene, same count as scenes. Write in **Devanagari**, with English technical terms transliterated (वोल्टेज, एमीटर, रेज़िस्टेंस). Numbers in words. Captions on screen stay in Roman Hinglish.
+   - `pdf.py`: theory notes in Roman Hinglish: aim, apparatus, theory, circuit, procedure, observation table (marked as sample readings), graph, calculation, result, precautions, viva Q&A.
+3. Voice: Kokoro ONNX, voice **hm_omega** (owner approved — keep it), `lang="hi"`, speed 1.0.
+   Setup: `pip install --break-system-packages kokoro-onnx soundfile`, then download
+   `kokoro-v1.0.onnx` and `voices-v1.0.bin` from
+   `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/` into `$TTS`.
+4. Before the full render, draw preview frames of the busiest scenes and look at them.
+5. Render: `OUT=<dir> TTS=<dir> python3 build.py` and `python3 pdf.py`. Check both videos have audio (volumedetect) and that audio and video lengths match.
+6. Push the PDF to the right playlist folder (e.g. `01-Lab-Practicals/BT-104/Exp02-KVL-KCL.pdf`), add a row to README, tick the plan, commit the pipeline folder. Do **not** commit videos or model files.
+7. Send the owner both MP4s plus ready-to-paste upload text: title, description (with PDF link `https://github.com/rohitkukreja705/EasyRGPV/blob/main/<path>`), hashtags, and the Short's title.
+
+## Quality rules (YouTube "inauthentic content" policy)
+- Each video must fully solve one specific topic: real circuit, correct values, calculation, common mistakes, viva. No filler, no copy-paste narration between topics.
+- Vary the hook and examples between videos.
+- If a topic can't be done well, skip it and say why rather than posting a weak video.

@@ -1,0 +1,24 @@
+# EasyRGPV
+
+Theory notes (PDF, Hinglish) for the **EasyRGPV** YouTube channel — RGPV lab practicals explained simply, then electronic components, circuits and projects.
+
+Every video has its theory PDF here. Link to the PDF is in each video's description.
+
+## Playlists
+
+| # | Playlist | Folder |
+|---|----------|--------|
+| 1 | Lab Practicals (RGPV) | [01-Lab-Practicals](01-Lab-Practicals) |
+| 2 | Electronic Components | [02-Electronic-Components](02-Electronic-Components) |
+| 3 | Basic Circuits | [03-Basic-Circuits](03-Basic-Circuits) |
+| 4 | Mini Projects | [04-Mini-Projects](04-Mini-Projects) |
+| 5 | Minor Projects | [05-Minor-Projects](05-Minor-Projects) |
+| 6 | Major Projects | [06-Major-Projects](06-Major-Projects) |
+
+## Lab Practicals — BT-104 Basic Electrical & Electronics
+
+| Exp | Topic | Notes |
+|-----|-------|-------|
+| 1 | Verification of Ohm's Law | [PDF](01-Lab-Practicals/BT-104/Exp01-Ohms-Law.pdf) |
+
+> Readings in the notes are sample values. Write your own lab readings in your practical file.
