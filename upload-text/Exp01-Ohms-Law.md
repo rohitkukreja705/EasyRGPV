@@ -54,7 +54,7 @@ ohms law practical, ohms law verification, ohm's law experiment, rgpv bt104 prac
 • Category: Education
 • Language: Hindi
 • Altered or synthetic content: read YouTube's help text on this toggle. The narrator is an AI voice that doesn't imitate any real person, and nothing realistic is faked
-• Thumbnail: use the title frame (0:02) or ask Claude for a custom thumbnail
+• Thumbnail: upload Thumb_Exp01_Ohms_Law.jpg (sent with the videos)
 • End screen: Subscribe + "Best for viewer" video
 • Playlist: RGPV Labs Explaination (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
 

@@ -83,7 +83,7 @@ def make(name, folder, badge, line1, line2, hook, corner, callout, ring=None, cx
 if __name__ == "__main__":
     print(make("Thumb_Exp01_Ohms_Law", "exp01_ohms_law", "RGPV LAB • EXP 1",
                "OHM'S LAW", "PRACTICAL", "4 MIN ME SAMJHO!", "VIVA + FREE PDF",
-               ("YE GALTI = FAIL!", (860, 615), (700, 615)), ring=(300, 110, 52)))
+               ("SERIES ME LAGAO!", (860, 615), (690, 615)), ring=(300, 110, 52)))
     print(make("Thumb_Exp02_KVL_KCL", "exp02_kvl_kcl", "RGPV LAB • EXP 2",
                "KVL & KCL", "VERIFIED", "SIRF 4 MIN ME!", "VIVA + FREE PDF",
                ("ΣV = 0   ΣI = 0", None, (720, 615))))
