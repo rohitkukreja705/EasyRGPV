@@ -7,7 +7,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 ## 1. Lab Practicals — BT-104 Basic Electrical & Electronics Engg.
 - [x] 01 Verification of Ohm's Law
 - [x] 02 Verification of KVL & KCL
-- [ ] 03 Verification of Superposition Theorem
+- [x] 03 Verification of Superposition Theorem
 - [ ] 04 Verification of Thevenin's Theorem
 - [ ] 05 Verification of Norton's Theorem
 - [ ] 06 Maximum Power Transfer Theorem

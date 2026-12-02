@@ -48,7 +48,7 @@ def arrow(d, a, b, color=RED, w=16):
     d.polygon(p, fill=color, outline=BLK)
 
 
-def make(name, folder, badge, line1, line2, hook, corner, callout, ring=None, cx=670):
+def make(name, folder, badge, line1, line2, hook, corner, callout, ring=None, cx=670, s1=140):
     m = load(folder)
     cpath = f"{OUT}/{name}_circ.png"; m.circuit(cpath, scale=1.0)
     bw, bh = Image.open(cpath).size
@@ -64,7 +64,7 @@ def make(name, folder, badge, line1, line2, hook, corner, callout, ring=None, cx
     im.paste(card, (cx, cy), card)
     d = ImageDraw.Draw(im)
     pill(d, (36, 30), badge, F(ARCH, 34), RED)
-    text(d, (36, 108), line1, F(ANTON, 140), YEL, 10)
+    text(d, (36, 108 + (140 - s1) // 2), line1, F(ANTON, s1), YEL, 10)
     text(d, (40, 290), line2, F(ANTON, 110), WHT, 9)
     pill(d, (40, 470), hook, F(ANTON, 72), RED, pad=(26, 8))
     pill(d, (W - 36, 30), corner, F(ARCH, 34), GRN, fg=BLK, anchor_right=True)
@@ -87,3 +87,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp02_KVL_KCL", "exp02_kvl_kcl", "RGPV LAB • EXP 2",
                "KVL & KCL", "VERIFIED", "SIRF 4 MIN ME!", "VIVA + FREE PDF",
                ("ΣV = 0   ΣI = 0", None, (720, 615))))
+    print(make("Thumb_Exp03_Superposition", "exp03_superposition", "RGPV LAB • EXP 3",
+               "SUPERPOSITION", "THEOREM", "EK-EK SOURCE SE!", "VIVA + FREE PDF",
+               ("SOURCE HATAO = SHORT!", (840, 625), (640, 620)), ring=(230, 380, 50), s1=104))
