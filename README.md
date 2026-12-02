@@ -22,5 +22,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 1 | Verification of Ohm's Law | [PDF](01-Lab-Practicals/BT-104/Exp01-Ohms-Law.pdf) |
 | 2 | Verification of KVL & KCL | [PDF](01-Lab-Practicals/BT-104/Exp02-KVL-KCL.pdf) |
 | 3 | Verification of Superposition Theorem | [PDF](01-Lab-Practicals/BT-104/Exp03-Superposition.pdf) |
+| 4 | Verification of Thevenin's Theorem | [PDF](01-Lab-Practicals/BT-104/Exp04-Thevenin.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

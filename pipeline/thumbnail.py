@@ -90,3 +90,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp03_Superposition", "exp03_superposition", "RGPV LAB • EXP 3",
                "SUPERPOSITION", "THEOREM", "EK-EK SOURCE SE!", "VIVA + FREE PDF",
                ("SOURCE HATAO = SHORT!", (840, 625), (640, 620)), ring=(230, 380, 50), s1=104))
+    print(make("Thumb_Exp04_Thevenin", "exp04_thevenin", "RGPV LAB • EXP 4",
+               "THEVENIN'S", "THEOREM", "1 SOURCE + 1 R!", "VIVA + FREE PDF",
+               ("A–B PE Vth NAAPO!", (860, 625), (680, 620)), ring=(720, 200, 50)))
