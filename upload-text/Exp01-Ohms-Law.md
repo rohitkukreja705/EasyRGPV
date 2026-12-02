@@ -1,7 +1,7 @@
 # Exp 01 — Ohm's Law
 
 Files: Exp01_Ohms_Law_long.mp4, Exp01_Ohms_Law_short.mp4
-Playlist: RGPV Labs Explaination — https://www.youtube.com/playlist?list=PLBS53UKzgkro
+Playlist: RGPV Labs Explanation — https://www.youtube.com/playlist?list=PLBS53UKzgkro
 
 ---
 
@@ -56,7 +56,7 @@ ohms law practical, ohms law verification, ohm's law experiment, rgpv bt104 prac
 • Altered or synthetic content: read YouTube's help text on this toggle. The narrator is an AI voice that doesn't imitate any real person, and nothing realistic is faked
 • Thumbnail: upload Thumb_Exp01_Ohms_Law.jpg (sent with the videos)
 • End screen: Subscribe + "Best for viewer" video
-• Playlist: RGPV Labs Explaination (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
+• Playlist: RGPV Labs Explanation (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
 
 ---
 
@@ -74,7 +74,7 @@ Full video + free theory PDF channel pe 👆
 
 ### Settings
 • Related video (in Short's upload screen): link the long Ohm's Law video
-• Playlist: RGPV Labs Explaination (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
+• Playlist: RGPV Labs Explanation (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
 
 ---
 

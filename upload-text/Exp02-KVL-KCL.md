@@ -1,7 +1,7 @@
 # Exp 02 — KVL & KCL
 
 Files: Exp02_KVL_KCL_long.mp4, Exp02_KVL_KCL_short.mp4
-Playlist: RGPV Labs Explaination — https://www.youtube.com/playlist?list=PLBS53UKzgkro
+Playlist: RGPV Labs Explanation — https://www.youtube.com/playlist?list=PLBS53UKzgkro
 
 ---
 
@@ -56,7 +56,7 @@ kvl kcl practical, kvl and kcl verification, kirchhoff's law experiment, kirchho
 • Altered or synthetic content: read YouTube's help text on this toggle. The narrator is an AI voice that doesn't imitate any real person, and nothing realistic is faked
 • Thumbnail: upload Thumb_Exp02_KVL_KCL.jpg (sent with the videos)
 • End screen: Subscribe + "Best for viewer" video
-• Playlist: RGPV Labs Explaination (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
+• Playlist: RGPV Labs Explanation (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
 
 ---
 
@@ -74,7 +74,7 @@ Poora practical + free theory PDF channel pe 👆
 
 ### Settings
 • Related video (in Short's upload screen): link the long KVL & KCL video
-• Playlist: RGPV Labs Explaination (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
+• Playlist: RGPV Labs Explanation (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
 
 ---
 
