@@ -1,0 +1,89 @@
+"""YouTube thumbnail (1280x720) for EasyRGPV videos.  python3 thumbnail.py <out_dir>"""
+import os, sys, importlib.util
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT = sys.argv[1] if len(sys.argv) > 1 else "/tmp/thumbs"; os.makedirs(OUT, exist_ok=True)
+ANTON = "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"
+ARCH = "/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf"
+YEL, RED, WHT, GRN, BLK = (255, 214, 0), (235, 36, 36), (255, 255, 255), (40, 200, 110), (0, 0, 0)
+W, H = 1280, 720
+
+
+def F(p, s): return ImageFont.truetype(p, s)
+
+
+def load(folder):
+    spec = importlib.util.spec_from_file_location("c", f"{ROOT}/{folder}/common.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+
+def bg():
+    im = Image.new("RGB", (W, H)); d = ImageDraw.Draw(im)
+    for y in range(H):  # deep navy -> near black diagonal-ish gradient
+        t = y / H; d.line([(0, y), (W, y)], fill=(int(18 - 10 * t), int(30 - 18 * t), int(70 - 45 * t)))
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(glow)
+    g.ellipse([620, 60, 1320, 760], fill=(255, 196, 61, 70))
+    im.paste(glow.filter(ImageFilter.GaussianBlur(120)), (0, 0), glow.filter(ImageFilter.GaussianBlur(120)))
+    return im
+
+
+def text(d, xy, s, f, fill, stroke=8, anchor="la"):
+    d.text(xy, s, font=f, fill=fill, stroke_width=stroke, stroke_fill=BLK, anchor=anchor)
+
+
+def pill(d, xy, s, f, fill, fg=WHT, pad=(22, 10), anchor_right=False):
+    x, y = xy; w = d.textlength(s, font=f); h = f.size
+    if anchor_right: x -= w + 2 * pad[0]
+    d.rounded_rectangle([x, y, x + w + 2 * pad[0], y + h + 2 * pad[1] + 6], 14, fill=fill, outline=BLK, width=4)
+    d.text((x + pad[0], y + pad[1]), s, font=f, fill=fg)
+
+
+def arrow(d, a, b, color=RED, w=16):
+    import math
+    d.line([a, b], fill=BLK, width=w + 10); d.line([a, b], fill=color, width=w)
+    ang = math.atan2(b[1] - a[1], b[0] - a[0]); L = 46
+    p = [b, (b[0] - L * math.cos(ang - 0.5), b[1] - L * math.sin(ang - 0.5)),
+         (b[0] - L * math.cos(ang + 0.5), b[1] - L * math.sin(ang + 0.5))]
+    d.polygon(p, fill=color, outline=BLK)
+
+
+def make(name, folder, badge, line1, line2, hook, corner, callout, ring=None, cx=670):
+    m = load(folder)
+    cpath = f"{OUT}/{name}_circ.png"; m.circuit(cpath, scale=1.0)
+    bw, bh = Image.open(cpath).size
+    scale = min((W - cx - 60 - 40) / bw, 440 / bh)
+    m.circuit(cpath, scale=scale)
+    ch = int(bh * scale) + 40
+    cy = 110 + (480 - ch) // 2
+    im = bg(); circ = Image.open(cpath).convert("RGBA")
+    # white backing card so the circuit pops
+    card = Image.new("RGBA", (circ.width + 40, circ.height + 40), (10, 18, 36, 235))
+    cd = ImageDraw.Draw(card); cd.rounded_rectangle([0, 0, card.width - 1, card.height - 1], 26, outline=YEL, width=6)
+    card.paste(circ, (20, 20), circ); card = card.rotate(-3, expand=True, resample=Image.BICUBIC)
+    im.paste(card, (cx, cy), card)
+    d = ImageDraw.Draw(im)
+    pill(d, (36, 30), badge, F(ARCH, 34), RED)
+    text(d, (36, 108), line1, F(ANTON, 140), YEL, 10)
+    text(d, (40, 290), line2, F(ANTON, 110), WHT, 9)
+    pill(d, (40, 470), hook, F(ANTON, 72), RED, pad=(26, 8))
+    pill(d, (W - 36, 30), corner, F(ARCH, 34), GRN, fg=BLK, anchor_right=True)
+    if ring:
+        rx, ry, r = ring
+        X, Y = cx + 20 + rx * scale, cy + 20 + ry * scale
+        for k, c in [(14, BLK), (8, RED)]:
+            d.ellipse([X - r, Y - r, X + r, Y + r], outline=c, width=k)
+        arrow(d, callout[1], (X - r * 0.7, Y + r * 0.7))
+    t, (tx, ty) = callout[0], callout[2]
+    text(d, (tx, ty), t, F(ANTON, 64), WHT, 8)
+    im.save(f"{OUT}/{name}.jpg", quality=92); os.remove(cpath)
+    return f"{OUT}/{name}.jpg"
+
+
+if __name__ == "__main__":
+    print(make("Thumb_Exp01_Ohms_Law", "exp01_ohms_law", "RGPV LAB • EXP 1",
+               "OHM'S LAW", "PRACTICAL", "4 MIN ME SAMJHO!", "VIVA + FREE PDF",
+               ("YE GALTI = FAIL!", (860, 615), (700, 615)), ring=(300, 110, 52)))
+    print(make("Thumb_Exp02_KVL_KCL", "exp02_kvl_kcl", "RGPV LAB • EXP 2",
+               "KVL & KCL", "VERIFIED", "SIRF 4 MIN ME!", "VIVA + FREE PDF",
+               ("ΣV = 0   ΣI = 0", None, (720, 615))))
