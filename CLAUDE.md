@@ -4,6 +4,8 @@ Channel: RGPV lab practical explainers in **Hinglish**, then components → circ
 Owner reviews, uploads to YouTube, and handles comments. Claude makes everything else.
 
 ## Each daily run
+Make **two topics per run** (2 per day). Do steps 1–8 fully for the first unchecked topic, then again for the next unchecked topic. Each topic gets its own pipeline folder, PDF, README row, upload-text file and commits.
+
 1. Open `plan/content-plan.md`, take the first unchecked topic.
 2. Copy `pipeline/exp01_ohms_law/` to `pipeline/<slug>/` and rewrite it for the new topic:
    - `common.py`: the topic's circuit drawing (PIL), graph (matplotlib) and sample data. Sample readings must be physically correct; compute derived values in code, never by hand.
@@ -18,7 +20,8 @@ Owner reviews, uploads to YouTube, and handles comments. Claude makes everything
 5. Render: `OUT=<dir> TTS=<dir> python3 build.py` and `python3 pdf.py`. Check both videos have audio (volumedetect) and that audio and video lengths match.
 6. Push the PDF to the right playlist folder (e.g. `01-Lab-Practicals/BT-104/Exp02-KVL-KCL.pdf`), add a row to README, tick the plan, commit the pipeline folder. Do **not** commit videos or model files.
 7. Write `upload-text/<ExpNN-Topic>.md` following `upload-text/Exp01-Ohms-Law.md` exactly (same sections, emoji style, length). Required: keyword-first title (<70 chars, topic + RGPV + subject code + Hinglish), description opening with the main keyword in the first line, PDF link, **chapters computed from the narration wav durations** (first chapter 0:00), "Is video me aap seekhoge" bullets, sample-readings note, Next topic, 3 hashtags on one line (they show above the title) + up to 7 more (max 10 total), 12-16 tags, settings block; Short block with title containing #shorts, description, related-video note. Vary wording from previous files; no copy-paste.
-8. Commit the upload-text file, then send the owner both MP4s and the PDF, and in the message paste the upload text (or point to the file in the repo). The owner uploads weekly in batches and schedules: long video 6:00 PM, Short 1:00 PM.
+8. Commit the upload-text file, then send the owner both MP4s and the PDF, and in the message paste the upload text (or point to the file in the repo). The owner uploads weekly in batches and schedules: long videos 6:00 PM and 8:00 PM, Shorts 1:00 PM and 4:00 PM.
+9. Playlist for all lab videos (long + Short): **RGPV Labs Explaination**, https://www.youtube.com/playlist?list=PLBS53UKzgkro. Use this link in every upload-text file ("Full playlist" line and Settings → Playlist).
 
 ## Quality rules (YouTube "inauthentic content" policy)
 - Each video must fully solve one specific topic: real circuit, correct values, calculation, common mistakes, viva. No filler, no copy-paste narration between topics.

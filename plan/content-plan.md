@@ -1,6 +1,6 @@
 # Content plan
 
-One topic per day → 1 long video (3–5 min, 1920x1080) + 1 Short (≤60 s, 1080x1920) + 1 theory PDF.
+Two topics per day (from 2026-12-03). Each topic → 1 long video (3–5 min, 1920x1080) + 1 Short (≤60 s, 1080x1920) + 1 theory PDF.
 Work top to bottom. Mark `[x]` when the PDF is pushed and videos are delivered.
 Before starting a new lab, check the current RGPV syllabus list for that subject and adjust.
 

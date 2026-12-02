@@ -1,7 +1,7 @@
 # Exp 02 — KVL & KCL
 
 Files: Exp02_KVL_KCL_long.mp4, Exp02_KVL_KCL_short.mp4
-Playlist: RGPV Lab Practicals | BT-104 Basic Electrical & Electronics
+Playlist: RGPV Labs Explaination — https://www.youtube.com/playlist?list=PLBS53UKzgkro
 
 ---
 
@@ -39,7 +39,7 @@ https://github.com/rohitkukreja705/EasyRGPV/blob/main/01-Lab-Practicals/BT-104/E
 ⚠️ Note: Video aur PDF me sample readings hain. Apni practical file me apni lab ki readings hi likhein.
 
 ▶️ Next: Exp 3 – Superposition Theorem Verification
-📚 Full playlist: RGPV Lab Practicals | BT-104
+📚 Full playlist: https://www.youtube.com/playlist?list=PLBS53UKzgkro
 
 🔔 Har din ek naya practical — channel subscribe karke bell icon on kar lo!
 
@@ -56,7 +56,7 @@ kvl kcl practical, kvl and kcl verification, kirchhoff's law experiment, kirchho
 • Altered or synthetic content: read YouTube's help text on this toggle. The narrator is an AI voice that doesn't imitate any real person, and nothing realistic is faked
 • Thumbnail: use the title frame (0:02) or ask Claude for a custom thumbnail
 • End screen: Subscribe + "Best for viewer" video
-• Playlist: RGPV Lab Practicals | BT-104
+• Playlist: RGPV Labs Explaination (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
 
 ---
 
@@ -74,9 +74,9 @@ Poora practical + free theory PDF channel pe 👆
 
 ### Settings
 • Related video (in Short's upload screen): link the long KVL & KCL video
-• Playlist: RGPV Lab Practicals | BT-104
+• Playlist: RGPV Labs Explaination (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
 
 ---
 
 ## Weekly scheduling tip
-Long video daily at 6:00 PM, Short daily at 1:00 PM (students are online after college). Upload with Visibility → Schedule.
+2 topics per day: long videos at 6:00 PM and 8:00 PM, Shorts at 1:00 PM and 4:00 PM (students are online after college). Upload with Visibility → Schedule, and add both the long video and the Short to the playlist.
