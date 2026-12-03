@@ -97,3 +97,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp05_Norton", "exp05_norton", "RGPV LAB • EXP 5",
                "NORTON'S", "THEOREM", "IN + PARALLEL RN!", "VIVA + FREE PDF",
                ("A–B SHORT = IN!", (860, 625), (700, 620)), ring=(962, 425, 50), ckw={"mode": "short"}))
+    print(make("Thumb_Exp06_Max_Power", "exp06_max_power", "RGPV LAB • EXP 6",
+               "MAX POWER", "TRANSFER", "KAUN SA LOAD BEST?", "VIVA + FREE PDF",
+               ("RL = Rs PE MAX!", (850, 625), (700, 620)), ring=(800, 395, 60), s1=128))

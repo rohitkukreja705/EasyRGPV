@@ -10,7 +10,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] 03 Verification of Superposition Theorem
 - [x] 04 Verification of Thevenin's Theorem
 - [x] 05 Verification of Norton's Theorem
-- [ ] 06 Maximum Power Transfer Theorem
+- [x] 06 Maximum Power Transfer Theorem
 - [ ] 07 R-L-C series AC circuit: impedance & power factor
 - [ ] 08 Single-phase transformer: turns ratio / efficiency
 - [ ] 09 Star & delta connection: line vs phase voltage/current
