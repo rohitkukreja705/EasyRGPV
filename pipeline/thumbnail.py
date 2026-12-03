@@ -48,12 +48,13 @@ def arrow(d, a, b, color=RED, w=16):
     d.polygon(p, fill=color, outline=BLK)
 
 
-def make(name, folder, badge, line1, line2, hook, corner, callout, ring=None, cx=670, s1=140):
+def make(name, folder, badge, line1, line2, hook, corner, callout, ring=None, cx=670, s1=140, ckw=None):
+    ckw = ckw or {}
     m = load(folder)
-    cpath = f"{OUT}/{name}_circ.png"; m.circuit(cpath, scale=1.0)
+    cpath = f"{OUT}/{name}_circ.png"; m.circuit(cpath, scale=1.0, **ckw)
     bw, bh = Image.open(cpath).size
     scale = min((W - cx - 60 - 40) / bw, 440 / bh)
-    m.circuit(cpath, scale=scale)
+    m.circuit(cpath, scale=scale, **ckw)
     ch = int(bh * scale) + 40
     cy = 110 + (480 - ch) // 2
     im = bg(); circ = Image.open(cpath).convert("RGBA")
@@ -93,3 +94,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp04_Thevenin", "exp04_thevenin", "RGPV LAB • EXP 4",
                "THEVENIN'S", "THEOREM", "1 SOURCE + 1 R!", "VIVA + FREE PDF",
                ("A–B PE Vth NAAPO!", (860, 625), (680, 620)), ring=(720, 200, 50)))
+    print(make("Thumb_Exp05_Norton", "exp05_norton", "RGPV LAB • EXP 5",
+               "NORTON'S", "THEOREM", "IN + PARALLEL RN!", "VIVA + FREE PDF",
+               ("A–B SHORT = IN!", (860, 625), (700, 620)), ring=(962, 425, 50), ckw={"mode": "short"}))

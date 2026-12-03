@@ -9,7 +9,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] 02 Verification of KVL & KCL
 - [x] 03 Verification of Superposition Theorem
 - [x] 04 Verification of Thevenin's Theorem
-- [ ] 05 Verification of Norton's Theorem
+- [x] 05 Verification of Norton's Theorem
 - [ ] 06 Maximum Power Transfer Theorem
 - [ ] 07 R-L-C series AC circuit: impedance & power factor
 - [ ] 08 Single-phase transformer: turns ratio / efficiency
