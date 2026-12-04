@@ -8,7 +8,7 @@ Playlist: RGPV Labs Explanation — https://www.youtube.com/playlist?list=PLBS53
 ## LONG VIDEO
 
 ### Title
-RLC Series Circuit Impedance RLC Series Circuit Practical | Impedance & Power Factor | RGPV BT-104 Exp 7 Hinglish Power Factor | RGPV BT-104 Hinglish
+RLC Series Circuit Impedance & Power Factor | RGPV BT-104 Hinglish
 
 ### Description
 RLC series circuit practical — impedance Z aur power factor cos φ asli readings se kaise nikaalte hain? RGPV BT-104 Basic Electrical & Electronics Engineering Lab ka Experiment 7: variac, choke coil aur capacitor bank wala circuit, wattmeter connection, phasor diagram, 7 readings ka table, I aur pf vs C graph, coil ka r aur L nikaalna, common mistakes aur viva. ⚡
