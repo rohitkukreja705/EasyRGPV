@@ -103,3 +103,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp07_RLC_Series", "exp07_rlc_series", "RGPV LAB • EXP 7",
                "R-L-C SERIES", "AC CIRCUIT", "Z + POWER FACTOR", "VIVA + FREE PDF",
                ("COIL PE 106 V?!", (850, 625), (700, 620)), ring=(722, 186, 52), s1=118))
+    print(make("Thumb_Exp08_Transformer", "exp08_transformer", "RGPV LAB • EXP 8",
+               "TRANSFORMER", "EFFICIENCY", "KITNA % MILA?", "VIVA + FREE PDF",
+               ("NO LOAD W1 = IRON LOSS", (820, 625), (620, 620)), ring=(192, 262, 50), s1=108))
