@@ -106,3 +106,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp08_Transformer", "exp08_transformer", "RGPV LAB • EXP 8",
                "TRANSFORMER", "EFFICIENCY", "KITNA % MILA?", "VIVA + FREE PDF",
                ("NO LOAD W1 = IRON LOSS", (820, 625), (620, 620)), ring=(192, 262, 50), s1=108))
+    print(make("Thumb_Exp09_Star_Delta", "exp09_star_delta", "RGPV LAB • EXP 9",
+               "STAR & DELTA", "LINE vs PHASE", "√3 KA KHEL!", "VIVA + FREE PDF",
+               ("400 V → 230 V!", (850, 625), (690, 620)), ring=(472, 148, 50), s1=112, ckw={"mode": "star"}))
