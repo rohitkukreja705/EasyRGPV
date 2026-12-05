@@ -8,7 +8,7 @@ Playlist: RGPV Labs Explanation — https://www.youtube.com/playlist?list=PLBS53
 ## LONG VIDEO
 
 ### Title
-Star Delta Connection Line & Phase Values | RGPV BT-104 Exp 9 Hinglish
+Star Delta Connection: Line vs Phase | RGPV BT-104 Exp 9 Hinglish
 
 ### Description
 Star delta connection practical — 400 V line supply pe star load ke har phase pe sirf ~230 V kyun aata hai, aur delta me line current √3 guna kaise ho jaata hai? RGPV BT-104 Basic Electrical & Electronics Engineering Lab ka Experiment 9: balanced 3-phase resistive load (3 × 300 Ω), VL/Vph aur IL/Iph ki readings, dono graphs, power calculation (delta = 3 × star), common mistakes aur viva. ⚡
