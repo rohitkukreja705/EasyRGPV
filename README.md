@@ -28,5 +28,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 7 | R-L-C Series AC Circuit: Impedance & Power Factor | [PDF](01-Lab-Practicals/BT-104/Exp07-RLC-Series.pdf) |
 | 8 | Single-Phase Transformer: Turns Ratio & Efficiency | [PDF](01-Lab-Practicals/BT-104/Exp08-Transformer.pdf) |
 | 9 | Star & Delta Connection: Line vs Phase Voltage/Current | [PDF](01-Lab-Practicals/BT-104/Exp09-Star-Delta.pdf) |
+| 10 | PN Junction Diode V-I Characteristics | [PDF](01-Lab-Practicals/BT-104/Exp10-PN-Diode.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

@@ -109,3 +109,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp09_Star_Delta", "exp09_star_delta", "RGPV LAB • EXP 9",
                "STAR & DELTA", "LINE vs PHASE", "√3 KA KHEL!", "VIVA + FREE PDF",
                ("400 V → 230 V!", (850, 625), (690, 620)), ring=(472, 148, 50), s1=112, ckw={"mode": "star"}))
+    print(make("Thumb_Exp10_PN_Diode", "exp10_pn_diode", "RGPV LAB • EXP 10",
+               "PN DIODE", "V-I CURVE", "KNEE KAHAN HAI?", "VIVA + FREE PDF",
+               ("0.6 V PE ON!", (850, 625), (700, 620)), ring=(515, 338, 55), ckw={"mode": "forward"}))

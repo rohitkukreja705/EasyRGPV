@@ -14,7 +14,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] 07 R-L-C series AC circuit: impedance & power factor
 - [x] 08 Single-phase transformer: turns ratio / efficiency
 - [x] 09 Star & delta connection: line vs phase voltage/current
-- [ ] 10 PN junction diode V-I characteristics
+- [x] 10 PN junction diode V-I characteristics
 - [ ] 11 Zener diode characteristics & voltage regulator
 - [ ] 12 Half-wave rectifier
 - [ ] 13 Full-wave bridge rectifier (with/without filter)
