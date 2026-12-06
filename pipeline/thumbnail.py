@@ -112,3 +112,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp10_PN_Diode", "exp10_pn_diode", "RGPV LAB • EXP 10",
                "PN DIODE", "V-I CURVE", "KNEE KAHAN HAI?", "VIVA + FREE PDF",
                ("0.6 V PE ON!", (850, 625), (700, 620)), ring=(515, 338, 55), ckw={"mode": "forward"}))
+    print(make("Thumb_Exp11_Zener", "exp11_zener", "RGPV LAB • EXP 11",
+               "ZENER DIODE", "REGULATOR", "5 V FIX RAHEGA!", "VIVA + FREE PDF",
+               ("REVERSE ME LAGAO!", (850, 625), (660, 620)), ring=(320, 325, 55), s1=124, ckw={"mode": "reg"}))

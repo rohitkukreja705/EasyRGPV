@@ -29,5 +29,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 8 | Single-Phase Transformer: Turns Ratio & Efficiency | [PDF](01-Lab-Practicals/BT-104/Exp08-Transformer.pdf) |
 | 9 | Star & Delta Connection: Line vs Phase Voltage/Current | [PDF](01-Lab-Practicals/BT-104/Exp09-Star-Delta.pdf) |
 | 10 | PN Junction Diode V-I Characteristics | [PDF](01-Lab-Practicals/BT-104/Exp10-PN-Diode.pdf) |
+| 11 | Zener Diode Characteristics & Voltage Regulator | [PDF](01-Lab-Practicals/BT-104/Exp11-Zener-Regulator.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
