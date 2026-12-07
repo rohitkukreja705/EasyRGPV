@@ -118,3 +118,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp12_Half_Wave", "exp12_half_wave", "RGPV LAB • EXP 12",
                "HALF-WAVE", "RECTIFIER", "12 V AC → 5 V DC?!", "VIVA + FREE PDF",
                ("BAND LOAD KI TARAF!", (1010, 610), (600, 620)), ring=(470, 140, 55), cx=650, s1=118, ckw={"label": False}))
+    print(make("Thumb_Exp13_Bridge", "exp13_bridge", "RGPV LAB • EXP 13",
+               "BRIDGE", "RECTIFIER", "DC 5 V → 9.45 V!", "VIVA + FREE PDF",
+               ("CATHODES = (+) OUT", (1010, 610), (600, 620)), ring=(655, 335, 55), cx=650, s1=140, ckw={"label": False}))

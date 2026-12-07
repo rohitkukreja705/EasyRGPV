@@ -31,5 +31,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 10 | PN Junction Diode V-I Characteristics | [PDF](01-Lab-Practicals/BT-104/Exp10-PN-Diode.pdf) |
 | 11 | Zener Diode Characteristics & Voltage Regulator | [PDF](01-Lab-Practicals/BT-104/Exp11-Zener-Regulator.pdf) |
 | 12 | Half-Wave Rectifier (without & with filter) | [PDF](01-Lab-Practicals/BT-104/Exp12-Half-Wave-Rectifier.pdf) |
+| 13 | Full-Wave Bridge Rectifier (without & with filter) | [PDF](01-Lab-Practicals/BT-104/Exp13-Bridge-Rectifier.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
