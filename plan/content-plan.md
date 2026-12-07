@@ -18,7 +18,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] 11 Zener diode characteristics & voltage regulator
 - [x] 12 Half-wave rectifier
 - [x] 13 Full-wave bridge rectifier (with/without filter)
-- [ ] 14 Transistor CE configuration characteristics
+- [x] 14 Transistor CE configuration characteristics
 - [ ] 15 Logic gates verification (AND, OR, NOT, NAND, NOR, XOR)
 
 ## 2. Electronic Components
