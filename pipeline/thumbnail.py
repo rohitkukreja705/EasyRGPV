@@ -124,3 +124,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp14_Transistor_CE", "exp14_transistor_ce", "RGPV LAB • EXP 14",
                "TRANSISTOR", "CE CURVES", "20 µA → 4.21 mA!", "VIVA + FREE PDF",
                ("RB ZAROORI LAGAO!", (860, 620), (640, 620)), ring=(195, 215, 60), cx=650, s1=118, ckw={"label": False}))
+    print(make("Thumb_Exp15_Logic_Gates", "exp15_logic_gates", "RGPV LAB • EXP 15",
+               "LOGIC GATES", "TRUTH TABLE", "6 GATES, 6 ICs!", "VIVA + FREE PDF",
+               ("PIN 14 = +5 V!", (1170, 610), (640, 620)), ring=(735, 155, 55), cx=650, s1=124, ckw={"label": False}))

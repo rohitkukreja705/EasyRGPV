@@ -33,5 +33,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 12 | Half-Wave Rectifier (without & with filter) | [PDF](01-Lab-Practicals/BT-104/Exp12-Half-Wave-Rectifier.pdf) |
 | 13 | Full-Wave Bridge Rectifier (without & with filter) | [PDF](01-Lab-Practicals/BT-104/Exp13-Bridge-Rectifier.pdf) |
 | 14 | Transistor CE Configuration Characteristics | [PDF](01-Lab-Practicals/BT-104/Exp14-Transistor-CE.pdf) |
+| 15 | Verification of Logic Gates (AND, OR, NOT, NAND, NOR, XOR) | [PDF](01-Lab-Practicals/BT-104/Exp15-Logic-Gates.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
