@@ -127,3 +127,6 @@ if __name__ == "__main__":
     print(make("Thumb_Exp15_Logic_Gates", "exp15_logic_gates", "RGPV LAB • EXP 15",
                "LOGIC GATES", "TRUTH TABLE", "6 GATES, 6 ICs!", "VIVA + FREE PDF",
                ("PIN 14 = +5 V!", (1170, 610), (640, 620)), ring=(735, 155, 55), cx=650, s1=124, ckw={"label": False}))
+    print(make("Thumb_Comp01_Resistor", "comp01_resistor", "COMPONENTS • 01",
+               "RESISTOR", "COLOUR CODE", "4 RANG = 470 Ω!", "VIVA + FREE PDF",
+               ("GOLD HAMESHA RIGHT!", (760, 610), (620, 620)), ring=(382, 270, 55), cx=650, s1=140, ckw={"label": False}))

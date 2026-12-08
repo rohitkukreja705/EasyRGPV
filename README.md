@@ -35,4 +35,10 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 14 | Transistor CE Configuration Characteristics | [PDF](01-Lab-Practicals/BT-104/Exp14-Transistor-CE.pdf) |
 | 15 | Verification of Logic Gates (AND, OR, NOT, NAND, NOR, XOR) | [PDF](01-Lab-Practicals/BT-104/Exp15-Logic-Gates.pdf) |
 
+## Electronic Components
+
+| # | Topic | Notes |
+|---|-------|-------|
+| 1 | Resistor: Colour Code & Power Rating | [PDF](02-Electronic-Components/Comp01-Resistor.pdf) |
+
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

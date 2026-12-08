@@ -22,7 +22,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] 15 Logic gates verification (AND, OR, NOT, NAND, NOR, XOR)
 
 ## 2. Electronic Components
-- [ ] Resistor (colour code, power rating)
+- [x] Resistor (colour code, power rating)
 - [ ] Capacitor (types, charging/discharging)
 - [ ] Inductor
 - [ ] Diode / LED / Zener
