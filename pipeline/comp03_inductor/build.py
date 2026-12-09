@@ -1,0 +1,299 @@
+import os, subprocess, sys
+from PIL import Image, ImageDraw
+from common import (font, circuit, graph, draw_types, fmt_l, MARKS, MARK_VAL, mark_txt, RGB, V_DC, I_DC, R_MEAS, V_AC, I_AC, Z_EACH, Z_AVG,
+                    XL, L_MEAS, L_WRONG, PHI, PF, QF, E_DC, XL100, FREQ)
+
+OUT = os.environ.get("OUT", "/home/claude/yt/out"); os.makedirs(OUT, exist_ok=True)
+BG = (15, 23, 36); FG = (230, 236, 245); ACC = (255, 196, 61); MUT = (140, 155, 180); BLUE = (88, 166, 255)
+TAG = "ELECTRONIC COMPONENTS  •  03  •  INDUCTOR: TYPES, REACTANCE & L MEASUREMENT"
+STAG = "COMPONENTS • 03"
+NAME = "Comp03_Inductor"
+
+circuit(f"{OUT}/circuit_dark.png")
+circuit(f"{OUT}/circuit_short.png", label=False)
+graph(f"{OUT}/graph_dark.png", dark=True)
+graph(f"{OUT}/graph_dark_v.png", dark=True, size=(6.6, 8.4))
+
+
+def wrap(d, text, f, maxw):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=f) <= maxw: cur = t
+        else: lines.append(cur); cur = w
+    if cur: lines.append(cur)
+    return lines
+
+
+def base(W, H, title, vertical=False):
+    im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
+    m = 70 if not vertical else 60
+    d.rectangle([0, 0, W, 8], fill=ACC)
+    d.text((m, 40 if not vertical else 120), TAG if not vertical else STAG, font=font(26 if not vertical else 34), fill=MUT)
+    y = 90 if not vertical else 175
+    if title:
+        tf = font(64 if not vertical else 72, "Bold")
+        for ln in wrap(d, title, tf, W - 2 * m):
+            d.text((m, y), ln, font=tf, fill=FG); y += (80 if not vertical else 90)
+    return im, d, m, y + 20
+
+
+def bullets(d, items, x, y, maxw, size=38, gap=22, color=FG):
+    f = font(size, "Medium")
+    for it in items:
+        hl = it.startswith("!")
+        it = it.lstrip("!")
+        c = ACC if hl else color
+        lines = wrap(d, it, f, maxw - 50)
+        d.ellipse([x, y + size // 2 - 7, x + 14, y + size // 2 + 7], fill=c)
+        for ln in lines:
+            d.text((x + 40, y), ln, font=f, fill=c); y += int(size * 1.3)
+        y += gap
+    return y
+
+
+def table(d, x, y, W, cols, rows, foot, size=36, rowh=70):
+    cw = W / len(cols)
+    f, fb = font(size, "Medium"), font(size, "Bold")
+    d.rectangle([x, y, x + W, y + rowh], fill=(32, 44, 64))
+    for j, c in enumerate(cols):
+        d.text((x + cw * j + cw / 2, y + rowh / 2), c, font=fb, fill=ACC, anchor="mm")
+    for i, r in enumerate(rows):
+        yy = y + rowh * (i + 1)
+        if i % 2: d.rectangle([x, yy, x + W, yy + rowh], fill=(22, 32, 48))
+        for j, v in enumerate(r):
+            d.text((x + cw * j + cw / 2, yy + rowh / 2), v, font=fb if j == len(r) - 1 else f, fill=ACC if j == len(r) - 1 else FG, anchor="mm")
+    yy = y + rowh * (len(rows) + 1)
+    if foot:
+        d.text((x + W / 2, yy + 14), foot, font=font(int(size * 0.8), "Medium"), fill=MUT, anchor="mt")
+        yy += int(size * 1.4)
+    return yy
+
+
+
+
+
+def paste(im, path, x, y, w):
+    p = Image.open(path).convert("RGBA")
+    p = p.resize((w, int(p.height * w / p.width)), Image.LANCZOS)
+    im.paste(p, (x, y), p); return y + p.height
+
+
+# ---------- LONG VIDEO (1920x1080): each scene = list of (image, seconds) reveal steps
+W, H = 1920, 1080
+scenes = []
+
+def reveal(title, items, total, extra=None, size=40):
+    steps = []
+    per = total / (len(items) + 1)
+    for k in range(len(items) + 1):
+        im, d, m, y = base(W, H, title)
+        if extra: extra(im, d, m, y)
+        bullets(d, items[:k], m, y, W - 2 * m if not extra else 900, size=size)
+        steps.append((im, per * (1.6 if k == len(items) else 1) if k else per * 0.6))
+    s = sum(t for _, t in steps); steps = [(i, t * total / s) for i, t in steps]
+    scenes.append(steps)
+
+
+ID = lambda v: v
+
+# 1 title
+im, d, m, y = base(W, H, None)
+d.text((m, 240), "Inductor", font=font(100, "Bold"), fill=FG)
+d.text((m, 360), "Types, Reactance & L Measurement", font=font(66, "Bold"), fill=FG)
+d.text((m, 490), "Electronic Components  •  Part 03", font=font(46, "Medium"), fill=ACC)
+d.text((m, 575), "DC pe sirf wire, AC pe deewar — kyun?", font=font(40, "Medium"), fill=MUT)
+draw_types(d, lambda v: int(v * 1.1), 930, 790)
+d.text((m, 960), "Theory PDF ka link description me", font=font(34, "Medium"), fill=BLUE)
+scenes.append([(im, 6)])
+
+reveal("Aim & Apparatus", [
+    "!Aim: inductor ke types aur marking padhna, aur V-I method se ek iron-core choke ka inductance L nikaalna",
+    "Inductors: colour-coded 10 µH, 220 µH;  SMD 101, 4R7, 472;  iron-core choke",
+    "Variac (0–60 V, 50 Hz), 6 V DC supply",
+    "AC voltmeter 0–75 V, AC milliammeter 0–200 mA;  DC voltmeter, DC milliammeter",
+    "Connecting wires, fuse"], 24, size=35)
+
+def types_extra(im, d, m, y):
+    draw_types(d, lambda v: int(v * 0.95), 1020, 420)
+
+reveal("Theory", [
+    "!Inductor = taar ki coil; current badalne ka virodh karta hai:  V = L di/dt (Lenz's law)",
+    "Unit Henry;  colour code resistor jaisa par answer µH me;  SMD 4R7 = 4.7 µH (R = decimal)",
+    "!DC (steady) pe di/dt = 0 → sirf taar ka resistance r bachta hai",
+    "AC pe reactance XL = 2πfL;  coil ka total Z = √(r² + XL²)",
+    "!Isliye: r DC se, Z AC se;  XL = √(Z² − r²),  L = XL / 2πf",
+    "Energy: E = ½ L I²"], 36, extra=types_extra, size=30)
+
+def circ_steps():
+    steps = []
+    notes = ["Step 1: 6 V DC lagao, DC meters se V aur I → r = V / I",
+             "Step 2: variac se 20–60 V AC, AC meters → Z = V / I (har reading)",
+             "!Ammeter series me, voltmeter choke ke across;  variac hamesha zero se shuru"]
+    for k in range(len(notes) + 1):
+        im, d, m, y = base(W, H, "Circuit Diagram")
+        yy = paste(im, f"{OUT}/circuit_dark.png", 280, 180, 1360)
+        bullets(d, notes[:k], m, yy + 6, W - 2 * m, size=32, gap=6)
+        steps.append((im, 0.6 if k == 0 else (1.6 if k == len(notes) else 1)))
+    scenes.append(steps)
+circ_steps()
+
+reveal("Procedure", [
+    "Part A: colour bands ya SMD code padho, value µH / mH me likho",
+    "DC test: choke pe 6 V DC, current note karo, r = V / I nikaalo",
+    "!AC test: variac zero pe, phir supply ON; voltage 20 V se 60 V tak 10-10 V badhao",
+    "Har step pe V aur I note karo, Z = V / I nikaalo, average lo",
+    "XL = √(Z² − r²), phir L = XL / (2π × 50);  variac wapas zero, supply OFF"], 30, size=34)
+
+im, d, m, y = base(W, H, "Observation Tables (sample readings)")
+d.text((m, y - 10), "Part A: markings", font=font(30, "Bold"), fill=BLUE)
+AB = {"brown": "Brn", "black": "Blk", "silver": "Slv", "red": "Red", "gold": "Gold"}
+rowsA = [["-".join(AB[b] for b in mk[1]) if mk[0] == "colour" else f'SMD "{mk[1]}"', v, t] for mk, (v, t) in zip(MARKS, MARK_VAL)]
+table(d, m, y + 28, 820, ["Marking", "Value", "Tol."], rowsA, None, size=25, rowh=62)
+XB = m + 880
+d.text((XB, y - 10), f"Part B: DC test  {V_DC:g} V → {I_DC:g} mA → r = {R_MEAS:g} Ω", font=font(30, "Bold"), fill=BLUE)
+table(d, XB, y + 28, W - XB - m, ["V AC (V)", "I (mA)", "Z = V/I (Ω)"],
+      [[f"{v:g}", f"{i:.1f}", f"{z:.1f}"] for v, i, z in zip(V_AC, I_AC, Z_EACH)], f"Z (average) = {Z_AVG:g} Ω", size=30, rowh=66)
+scenes.append([(im, 30)])
+
+im, d, m, y = base(W, H, "Graphs: DC vs AC, XL vs f")
+paste(im, f"{OUT}/graph_dark.png", 120, 200, 1680)
+scenes.append([(im, 18)])
+
+reveal("Calculation & Result", [
+    f"r = {V_DC:g} / {I_DC:g} mA = {R_MEAS:g} Ω;   Z (avg) = {Z_AVG:g} Ω",
+    f"XL = √({Z_AVG:g}² − {R_MEAS:g}²) = {XL:g} Ω",
+    f"L = XL / 2πf = {XL:g} / (2π × 50) = {L_MEAS:g} H",
+    f"Phase angle φ = tan⁻¹(XL / r) = {PHI:g}°;  power factor = r / Z = {PF:.2f} lagging;  Q = XL / r = {QF:g}",
+    f"100 Hz pe XL = {XL100:.0f} Ω (double);  6 V DC pe energy E = ½ L I² = {E_DC * 1e3:.1f} mJ",
+    f"!Result: choke ka L = {L_MEAS:g} H, r = {R_MEAS:g} Ω — 6 V DC aur 60 V AC pe almost same current!"], 32, size=31)
+
+reveal("Precautions & Common Mistakes", [
+    "!Galti: choke ko seedha 230 V mains pe — current bahut badh jaata hai, core saturate; variac use karo",
+    "!Galti: AC test me DC meters (ya ulta) — galat ya zero reading; AC ke liye AC range",
+    f"!Galti: Z ko hi XL maan liya — yahan r chhota hai to farak kam ({L_WRONG:g} vs {L_MEAS:g} H), par high-r coil me bada error",
+    "!Galti: DC chalte hue taar kheench diya — L di/dt se spark / high voltage kick; pehle supply zero",
+    "Iron core ka L current ke saath thoda badalta hai — readings chhote current pe hi lo"], 28, size=32)
+
+reveal("Viva Questions", [
+    "Q1. Inductor DC pe short jaisa kyun?  → steady DC me di/dt = 0, sirf coil ka resistance",
+    "Q2. XL kis par depend?  → XL = 2πfL — frequency double, XL double",
+    "Q3. SMD inductor pe 4R7?  → 4.7 µH; R decimal point hai",
+    "Q4. Series inductors?  → L = L₁ + L₂ (resistor jaisa, mutual coupling na ho to)",
+    "Q5. Iron core kyun?  → permeability zyada → kam turns me bada L; laminations eddy loss kam karti hain"], 30, size=31)
+
+im, d, m, y = base(W, H, None)
+d.text((m, 330), "Full theory PDF → description link", font=font(72, "Bold"), fill=FG)
+d.text((m, 460), "Next: Diode, LED & Zener — pehchaan aur testing", font=font(50, "Medium"), fill=ACC)
+d.text((m, 560), "Components series chal rahi hai — subscribe kar lo", font=font(42, "Medium"), fill=MUT)
+scenes.append([(im, 7)])
+
+
+# ---------- SHORT (1080x1920)
+SW, SH = 1080, 1920
+short = []
+im, d, m, y = base(SW, SH, None, True)
+d.text((m, 440), "6 V DC = 60 V AC?", font=font(92, "Bold"), fill=FG)
+d.text((m, 570), "Same coil, same current!", font=font(68, "Bold"), fill=ACC)
+draw_types(d, lambda v: int(v * 1.05), 50, 930)
+d.text((m, 1260), "Inductor 60 sec me", font=font(60, "Medium"), fill=ACC)
+short.append([(im, 4)])
+
+im, d, m, y = base(SW, SH, "Formula", True)
+d.text((SW // 2, 500), "XL = 2πfL", font=font(110, "Bold"), fill=ACC, anchor="mm")
+d.text((SW // 2, 680), "Z = √(r² + XL²)", font=font(76, "Bold"), fill=FG, anchor="mm")
+d.text((SW // 2, 830), "DC: f = 0 → sirf r", font=font(68, "Bold"), fill=BLUE, anchor="mm")
+d.text((SW // 2, 960), "L = XL / 2πf", font=font(72, "Bold"), fill=BLUE, anchor="mm")
+d.text((SW // 2, 1110), "4R7 = 4.7 µH", font=font(56, "Medium"), fill=MUT, anchor="mm")
+short.append([(im, 8)])
+
+im, d, m, y = base(SW, SH, "Circuit", True)
+yy = paste(im, f"{OUT}/circuit_short.png", 30, 420, 1020)
+bullets(d, ["!Variac zero se shuru", "A series me, V choke ke across"], m, yy + 40, SW - 2 * m, size=46)
+short.append([(im, 9)])
+
+im, d, m, y = base(SW, SH, "Readings", True)
+SROWS = [[f"{V_DC:g} V DC", f"{I_DC:g} mA", f"r = {R_MEAS:g} Ω"]] + [[f"{V_AC[j]:g} V AC", f"{I_AC[j]:.1f} mA", f"Z = {Z_EACH[j]:.0f} Ω"] for j in (0, 2, 4)]
+table(d, 40, 380, SW - 80, ["Supply", "I", "V / I"], SROWS, "Sample readings", size=46, rowh=120)
+short.append([(im, 10)])
+
+im, d, m, y = base(SW, SH, "Graphs", True)
+paste(im, f"{OUT}/graph_dark_v.png", 20, 330, 1040)
+short.append([(im, 9)])
+
+im, d, m, y = base(SW, SH, "Result", True)
+d.text((m, 520), f"XL = √({Z_AVG:g}² − {R_MEAS:g}²)", font=font(58, "Medium"), fill=FG)
+d.text((m, 600), f"= {XL:g} Ω", font=font(120, "Bold"), fill=ACC)
+d.text((m, 810), "L = XL / 2π50", font=font(64, "Medium"), fill=FG)
+d.text((m, 900), f"= {L_MEAS:g} H", font=font(120, "Bold"), fill=ACC)
+d.text((m, 1090), f"r sirf {R_MEAS:.0f} Ω ✓", font=font(70, "Bold"), fill=(80, 220, 140))
+short.append([(im, 7)])
+
+im, d, m, y = base(SW, SH, "Viva me pucha jaata hai", True)
+d.text((m, 600), "Frequency double", font=font(70, "Bold"), fill=ACC)
+d.text((m, 690), "to XL?", font=font(70, "Bold"), fill=ACC)
+bullets(d, [f"Double — 50 Hz pe {XL:.0f} Ω, 100 Hz pe {XL100:.0f} Ω."], m, 840, SW - 2 * m, size=52)
+short.append([(im, 7)])
+
+im, d, m, y = base(SW, SH, None, True)
+d.text((m, 700), "Full video +", font=font(90, "Bold"), fill=FG)
+d.text((m, 820), "Theory PDF", font=font(90, "Bold"), fill=ACC)
+d.text((m, 980), "channel pe hai", font=font(60, "Medium"), fill=FG)
+d.text((m, 1100), "Next: Diode, LED & Zener", font=font(52, "Medium"), fill=MUT)
+short.append([(im, 4)])
+
+
+if os.environ.get("PREVIEW"):
+    pv = f"{OUT}/preview"; os.makedirs(pv, exist_ok=True)
+    for i, st in enumerate(scenes): st[-1][0].save(f"{pv}/long_{i:02d}.png")
+    for i, st in enumerate(short): st[-1][0].save(f"{pv}/short_{i:02d}.png")
+    sys.exit(0)
+
+
+def voice(texts, name, vname="hm_omega"):
+    from kokoro_onnx import Kokoro
+    import soundfile as sf, numpy as np
+    k = Kokoro(os.environ.get("TTS", "/home/claude/tts") + "/kokoro-v1.0.onnx", os.environ.get("TTS", "/home/claude/tts") + "/voices-v1.0.bin")
+    durs = []
+    for i, t in enumerate(texts):
+        a, sr = k.create(t, voice=vname, speed=1.0, lang="hi")
+        pad = np.zeros(int(sr * 0.5), dtype=a.dtype)
+        a = np.concatenate([pad, a, pad])
+        sf.write(f"{OUT}/{name}_v{i:02d}.wav", a, sr); durs.append(len(a) / sr)
+    return durs
+
+
+def render(scenes, name, texts, fps=30):
+    assert len(scenes) == len(texts), (len(scenes), len(texts))
+    durs = voice(texts, name)
+    tmp = f"{OUT}/{name}_parts"; os.makedirs(tmp, exist_ok=True)
+    files, auds = [], []
+    for si, steps in enumerate(scenes):
+        total = round(max(durs[si] + 0.3, 3) * fps) / fps
+        s0 = sum(t for _, t in steps); steps = [(im, t * total / s0) for im, t in steps]
+        lst = f"{tmp}/s{si}.txt"
+        with open(lst, "w") as fh:
+            for k, (im, t) in enumerate(steps):
+                p = f"{tmp}/s{si}_{k}.png"; im.save(p)
+                fh.write(f"file '{p}'\nduration {t:.3f}\n")
+            fh.write(f"file '{p}'\n")
+        out = f"{tmp}/s{si:02d}.mp4"; part = out[:-4] + ".tmp.mp4"
+        vf = f"fps={fps},format=yuv420p,fade=t=in:st=0:d=0.4,fade=t=out:st={total-0.4:.3f}:d=0.4,trim=duration={total:.3f}"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
+                        "-vf", vf, "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", part], check=True)
+        os.rename(part, out); files.append(out)
+        a = f"{tmp}/a{si:02d}.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{OUT}/{name}_v{si:02d}.wav",
+                        "-af", f"apad,atrim=duration={total:.3f}", "-ar", "44100", "-ac", "2", a], check=True)
+        auds.append(a)
+    with open(f"{tmp}/all.txt", "w") as fh:
+        for f in files: fh.write(f"file '{f}'\n")
+    with open(f"{tmp}/aud.txt", "w") as fh:
+        for f in auds: fh.write(f"file '{f}'\n")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/all.txt",
+                    "-f", "concat", "-safe", "0", "-i", f"{tmp}/aud.txt", "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-16:TP=-1.5", f"{OUT}/{name}.mp4"], check=True)
+
+from narration import LONG, SHORT
+if not os.environ.get("ONLY_SHORT"): render(scenes, f"{NAME}_long", LONG)
+if not os.environ.get("ONLY_LONG"): render(short, f"{NAME}_short", SHORT)

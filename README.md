@@ -41,5 +41,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 |---|-------|-------|
 | 1 | Resistor: Colour Code & Power Rating | [PDF](02-Electronic-Components/Comp01-Resistor.pdf) |
 | 2 | Capacitor: Types, Charging & Discharging | [PDF](02-Electronic-Components/Comp02-Capacitor.pdf) |
+| 3 | Inductor: Types, Reactance & L Measurement | [PDF](02-Electronic-Components/Comp03-Inductor.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

@@ -133,3 +133,6 @@ if __name__ == "__main__":
     print(make("Thumb_Comp02_Capacitor", "comp02_capacitor", "COMPONENTS • 02",
                "CAPACITOR", "CHARGING", "R × C = 47 SEC!", "VIVA + FREE PDF",
                ("+ LEG SUPPLY KI TARAF!", (800, 615), (580, 620)), ring=(860, 300, 60), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Comp03_Inductor", "comp03_inductor", "COMPONENTS • 03",
+               "INDUCTOR", "L = 1.2 H", "6 V DC = 60 V AC?!", "VIVA + FREE PDF",
+               ("DC PE SIRF 38 Ω!", (820, 615), (640, 620)), ring=(710, 310, 70), cx=650, s1=140, ckw={"label": False}))
