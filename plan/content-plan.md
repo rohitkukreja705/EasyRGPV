@@ -23,7 +23,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 
 ## 2. Electronic Components
 - [x] Resistor (colour code, power rating)
-- [ ] Capacitor (types, charging/discharging)
+- [x] Capacitor (types, charging/discharging)
 - [ ] Inductor
 - [ ] Diode / LED / Zener
 - [ ] BJT (NPN/PNP as switch)

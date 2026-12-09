@@ -130,3 +130,6 @@ if __name__ == "__main__":
     print(make("Thumb_Comp01_Resistor", "comp01_resistor", "COMPONENTS • 01",
                "RESISTOR", "COLOUR CODE", "4 RANG = 470 Ω!", "VIVA + FREE PDF",
                ("GOLD HAMESHA RIGHT!", (760, 610), (620, 620)), ring=(382, 270, 55), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Comp02_Capacitor", "comp02_capacitor", "COMPONENTS • 02",
+               "CAPACITOR", "CHARGING", "R × C = 47 SEC!", "VIVA + FREE PDF",
+               ("+ LEG SUPPLY KI TARAF!", (800, 615), (580, 620)), ring=(860, 300, 60), cx=650, s1=140, ckw={"label": False}))
