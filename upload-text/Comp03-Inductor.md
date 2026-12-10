@@ -1,7 +1,7 @@
 # Components 03 — Inductor (Types, Reactance & L Measurement)
 
 Files: Comp03_Inductor_long.mp4, Comp03_Inductor_short.mp4
-Playlist: RGPV Labs Explanation — https://www.youtube.com/playlist?list=PLBS53UKzgkro
+Playlist: Electronic Components Explained — https://www.youtube.com/playlist?list=PLDy8zszPBgGk
 
 ---
 
@@ -39,7 +39,7 @@ https://github.com/rohitkukreja705/EasyRGPV/blob/main/02-Electronic-Components/C
 ⚠️ Note: Video aur PDF ki readings sample hain. File me apne lab ki actual readings hi likhna.
 
 ▶️ Next: Components 04 – Diode, LED & Zener (pehchaan aur testing)
-📚 Full playlist: https://www.youtube.com/playlist?list=PLBS53UKzgkro
+📚 Full playlist: https://www.youtube.com/playlist?list=PLDy8zszPBgGk
 
 🔔 Har component ka practical isi series me — subscribe karo aur bell dabao!
 
@@ -56,7 +56,7 @@ inductor practical, measurement of inductance, inductive reactance xl 2πfl, ind
 • Altered or synthetic content: read YouTube's help text on this toggle. The narrator is an AI voice that doesn't imitate any real person, and nothing realistic is faked
 • Thumbnail: upload Thumb_Comp03_Inductor.jpg (sent with the videos)
 • End screen: Subscribe + "Best for viewer" video
-• Playlist: RGPV Labs Explanation (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
+• Playlist: Electronic Components Explained (https://www.youtube.com/playlist?list=PLDy8zszPBgGk)
 
 ---
 
@@ -74,7 +74,7 @@ Poori video + free theory PDF channel pe 👆
 
 ### Settings
 • Related video (in Short's upload screen): link the long Inductor Practical (XL & L by V-I Method) video
-• Playlist: RGPV Labs Explanation (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
+• Playlist: Electronic Components Explained (https://www.youtube.com/playlist?list=PLDy8zszPBgGk)
 
 ---
 

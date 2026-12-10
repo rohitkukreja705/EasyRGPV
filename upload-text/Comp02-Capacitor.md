@@ -1,7 +1,7 @@
 # Components 02 — Capacitor (Types, Charging & Discharging)
 
 Files: Comp02_Capacitor_long.mp4, Comp02_Capacitor_short.mp4
-Playlist: RGPV Labs Explanation — https://www.youtube.com/playlist?list=PLBS53UKzgkro
+Playlist: Electronic Components Explained — https://www.youtube.com/playlist?list=PLDy8zszPBgGk
 
 ---
 
@@ -39,7 +39,7 @@ https://github.com/rohitkukreja705/EasyRGPV/blob/main/02-Electronic-Components/C
 ⚠️ Note: Video aur PDF ki readings sample hain. File me apne lab ki actual readings hi likhna.
 
 ▶️ Next: Components 03 – Inductor (types, reactance & L measurement)
-📚 Full playlist: https://www.youtube.com/playlist?list=PLBS53UKzgkro
+📚 Full playlist: https://www.youtube.com/playlist?list=PLDy8zszPBgGk
 
 🔔 Components series roz aage badh rahi hai — subscribe karke bell on kar lo!
 
@@ -56,7 +56,7 @@ capacitor charging and discharging, capacitor charging discharging practical, rc
 • Altered or synthetic content: read YouTube's help text on this toggle. The narrator is an AI voice that doesn't imitate any real person, and nothing realistic is faked
 • Thumbnail: upload Thumb_Comp02_Capacitor.jpg (sent with the videos)
 • End screen: Subscribe + "Best for viewer" video
-• Playlist: RGPV Labs Explanation (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
+• Playlist: Electronic Components Explained (https://www.youtube.com/playlist?list=PLDy8zszPBgGk)
 
 ---
 
@@ -74,7 +74,7 @@ Poori video + free theory PDF channel pe 👆
 
 ### Settings
 • Related video (in Short's upload screen): link the long Capacitor Charging & Discharging video
-• Playlist: RGPV Labs Explanation (https://www.youtube.com/playlist?list=PLBS53UKzgkro)
+• Playlist: Electronic Components Explained (https://www.youtube.com/playlist?list=PLDy8zszPBgGk)
 
 ---
 
