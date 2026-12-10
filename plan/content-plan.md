@@ -3,7 +3,7 @@
 Two topics per day (from 2026-12-03). Each topic → 1 long video (3–5 min, 1920x1080) + 1 Short (≤60 s, 1080x1920) + 1 theory PDF.
 **Schedule rule (owner decision, 2026-12-10):**
 - Until every Electronic Components topic (section 2) is ticked: 2 component topics per day, as before.
-- After that, each day = **1 regular topic** (next unchecked in sections 3 → 4 → 5 → 6) **+ 1 Interesting Electronics topic** (next unchecked in section 7).
+- After that, each day = **1 regular topic** (next unchecked in sections 3 → 4 → 5 → 6) **+ 1 Interesting Tech topic** (next unchecked in section 7: Electronics, IT & CSE).
 
 Work top to bottom. Mark `[x]` when the PDF is pushed and videos are delivered.
 Before starting a new lab, check the current RGPV syllabus list for that subject and adjust.
@@ -63,26 +63,38 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [ ] IoT health monitoring wearable
 - [ ] Smart lane-based traffic management
 
-## 7. Interesting Electronics (1 per day after components are done)
-Electronics only. Curiosity title = surprising question or number first. Same long + Short + PDF + thumbnail format; the "aim / procedure / observation" structure becomes "question → how it works (circuit/block diagram) → real numbers → common myths → quick quiz".
-- [ ] Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS)
-- [ ] Bird bijli ke taar pe baithe to current kyu nahi lagta?
-- [ ] 9 W LED bulb 60 W jitni roshni kaise deta hai?
-- [ ] 10000 mAh power bank se phone sirf 2 baar hi kyu charge hota hai?
-- [ ] Fast charging (65 W) battery ko kaise nahi jalaati?
-- [ ] Touchscreen ungli ko kaise pehchanti hai? (capacitive sensing)
-- [ ] Remote ki IR light phone camera me dikhti hai, aankh me kyu nahi?
-- [ ] Wireless charging bina taar ke power kaise bhejti hai?
-- [ ] Inverter ka "pure sine wave" kya hai aur kitna zaroori hai?
-- [ ] Ceiling fan regulator speed kaise kam karta hai?
-- [ ] MCB khud trip kaise ho jaati hai?
-- [ ] Earthing nahi hogi to kya hoga?
-- [ ] Voltage stabilizer voltage kaise maintain karta hai?
-- [ ] Solar panel dhoop se bijli kaise banata hai?
-- [ ] Smartwatch heart rate kaise naapti hai? (PPG sensor)
-- [ ] Metal detector kaise kaam karta hai?
-- [ ] Inverter AC / fridge bijli kaise bachate hain?
-- [ ] USB-C cable me itni power kaise jaati hai? (USB Power Delivery)
-- [ ] Mobile charger raat bhar laga rahe to battery kharab hoti hai?
-- [ ] Electric shock 230 V se lagta hai ya current se?
-
+## 7. Interesting Tech — Electronics, IT & CSE (1 per day after components are done)
+Covers Electronics, IT and CSE. Take topics in order; the list already alternates the three areas.
+Curiosity title = surprising question or number first. Same long + Short + PDF + thumbnail format; the structure is
+"question → how it works (circuit / block diagram / flowchart / step animation) → real numbers → common myths → quick quiz".
+For IT/CSE topics, show the idea with diagrams and step-by-step animations (packets, bits, hashes, tables), not circuits. Keep security topics defensive (how to stay safe), never how to attack.
+- [ ] [ECE] Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS)
+- [ ] [IT] UPI payment 2 second me kaise ho jaata hai?
+- [ ] [CSE] 64 GB phone me sirf ~52 GB hi kyu dikhta hai? (GB vs GiB, system files)
+- [ ] [ECE] Bird bijli ke taar pe baithe to current kyu nahi lagta?
+- [ ] [IT] WhatsApp message end-to-end encrypted kaise hota hai?
+- [ ] [CSE] Computer sirf 0 aur 1 se photo kaise banata hai? (binary, pixels, RGB)
+- [ ] [ECE] 9 W LED bulb 60 W jitni roshni kaise deta hai?
+- [ ] [IT] India me internet samundar ke neeche cable se kaise aata hai?
+- [ ] [CSE] Google 0.5 second me arabon pages kaise search karta hai? (indexing)
+- [ ] [ECE] 10000 mAh power bank se phone sirf 2 baar hi kyu charge hota hai?
+- [ ] [IT] Website ka "https" lock asal me kya karta hai?
+- [ ] [CSE] QR code aadha phata ho phir bhi scan kyu ho jaata hai? (error correction)
+- [ ] [ECE] Touchscreen ungli ko kaise pehchanti hai? (capacitive sensing)
+- [ ] [IT] YouTube video buffer kyu hota hai aur quality khud kaise badalti hai? (adaptive streaming)
+- [ ] [CSE] ChatGPT jaisa AI agla shabd kaise predict karta hai?
+- [ ] [ECE] Fast charging (65 W) battery ko kaise nahi jalaati?
+- [ ] [IT] Incognito mode me sach me koi nahi dekhta?
+- [ ] [CSE] 8 GB RAM vs 128 GB storage — dono me farak kya hai?
+- [ ] [ECE] Remote ki IR light phone camera me dikhti hai, aankh me kyu nahi?
+- [ ] [IT] OTP kaise banta hai aur 5 minute me expire kyu hota hai?
+- [ ] [CSE] Strong password kitne saal me crack hoga vs "123456" kitne second me? (hashing, safe passwords)
+- [ ] [ECE] Smartwatch heart rate kaise naapti hai? (PPG sensor)
+- [ ] [IT] Wi-Fi ki speed router se door jaane pe kyu girti hai?
+- [ ] [CSE] Sorting: 1 crore numbers 1 second me kaise sort hote hain? (O(n log n))
+- [ ] [ECE] Wireless charging bina taar ke power kaise bhejti hai?
+- [ ] [IT] Cloud storage me aapki photo asal me kahan rakhi hoti hai?
+- [ ] [CSE] Computer virus khud ko copy kaise karta hai — aur antivirus kaise pakadta hai?
+- [ ] [ECE] MCB khud trip kaise ho jaati hai?
+- [ ] [IT] Domain name (google.com) se IP address kaise milta hai? (DNS)
+- [ ] [CSE] Game 60 FPS pe chalne ka matlab kya hai? (GPU, frame time)

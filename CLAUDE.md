@@ -1,10 +1,10 @@
 # EasyRGPV — how to make the daily videos
 
-Channel: RGPV lab practical explainers in **Hinglish**, then components → circuits → projects.
+Channel: RGPV lab practical explainers in **Hinglish**, then components → circuits → projects, plus Interesting Tech (Electronics, IT & CSE).
 Owner reviews, uploads to YouTube, and handles comments. Claude makes everything else.
 
 ## Each daily run
-Make **two topics per run** (2 per day), picked by the **Schedule rule** at the top of `plan/content-plan.md`: 2 Electronic Components topics until that section is done, then 1 regular topic (sections 3→6) + 1 Interesting Electronics topic (section 7). Do steps 1–10 fully for each topic. Each topic gets its own pipeline folder, PDF, README row, upload-text file and commits.
+Make **two topics per run** (2 per day), picked by the **Schedule rule** at the top of `plan/content-plan.md`: 2 Electronic Components topics until that section is done, then 1 regular topic (sections 3→6) + 1 Interesting Tech topic (section 7: Electronics, IT & CSE). Do steps 1–10 fully for each topic. Each topic gets its own pipeline folder, PDF, README row, upload-text file and commits.
 
 1. Open `plan/content-plan.md` and pick the topic per the Schedule rule. For section 7 topics, use the structure described there (question → how it works → real numbers → myths → quiz) and a thumbnail callout that states the surprising fact.
 2. Copy `pipeline/exp01_ohms_law/` to `pipeline/<slug>/` and rewrite it for the new topic:
