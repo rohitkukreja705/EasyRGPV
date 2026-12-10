@@ -43,7 +43,7 @@ Har video me: aim, apparatus, circuit diagram, procedure, observation table, gra
 📄 Har practical ki free theory PDF (practical file ke liye): https://github.com/rohitkukreja705/EasyRGPV
 #RGPV #BT104 #EngineeringPractical
 
-### 2. Electronic Components Explained (Hinglish)
+### 2. Electronic Components Explained (Hinglish)  (created: https://www.youtube.com/playlist?list=PLDy8zszPBgGk)
 Section 2: components
 Description:
 Electronics ke basic components ko asaan Hinglish me samjho ⚡
@@ -53,7 +53,7 @@ Engineering 1st year, diploma aur electronics hobbyists ke liye perfect start.
 📄 Free notes (PDF): https://github.com/rohitkukreja705/EasyRGPV
 #ElectronicComponents #ElectronicsInHindi #BasicElectronics
 
-### 3. Basic Electronic Circuits (Hinglish)
+### 3. Basic Electronic Circuits (Hinglish)  (created: https://www.youtube.com/playlist?list=PLYOzxCC8eyPc)
 Section 3: basic circuits
 Description:
 Components seekh liye? Ab unse real circuits banao 🔧
@@ -63,7 +63,7 @@ Mini aur minor projects banane se pehle yeh circuits zaroor samjho.
 📄 Free notes (PDF): https://github.com/rohitkukreja705/EasyRGPV
 #ElectronicsCircuits #555Timer #ElectronicsProjects
 
-### 4. Mini Projects for Engineering Students
+### 4. Mini Projects for Engineering Students  (created: https://www.youtube.com/playlist?list=PLdvY641kfM4c)
 Section 4: mini projects
 Description:
 Kam budget, simple components, kaam ka result: mini projects for engineering students 💡
@@ -72,7 +72,7 @@ Har project: circuit diagram, components list, working, step-by-step explanation
 📄 Project report notes (PDF): https://github.com/rohitkukreja705/EasyRGPV
 #MiniProject #ElectronicsProjects #EngineeringProjects
 
-### 5. Minor Projects (ESP32 / Arduino / IoT)
+### 5. Minor Projects (ESP32 / Arduino / IoT)  (created: https://www.youtube.com/playlist?list=PLUpC1EKNpjfs)
 Section 5: minor projects
 Description:
 ESP32 aur Arduino ke saath smart IoT minor projects 🌱📡
@@ -82,7 +82,7 @@ Har project: block diagram, circuit, code ka logic, working demo explanation, co
 📄 Notes (PDF): https://github.com/rohitkukreja705/EasyRGPV
 #MinorProject #ESP32 #IoTProjects
 
-### 6. Major Projects for Final Year
+### 6. Major Projects for Final Year  (created: https://www.youtube.com/playlist?list=PLaPZQ8qGm54E)
 Section 6: major projects
 Description:
 Final year major project ke liye strong IoT aur embedded ideas 🎓
@@ -91,7 +91,7 @@ Har project: problem statement, block diagram, hardware, software flow, results 
 📄 Notes (PDF): https://github.com/rohitkukreja705/EasyRGPV
 #MajorProject #FinalYearProject #IoT
 
-### 7. Interesting Tech: Electronics, IT & CSE
+### 7. Interesting Tech: Electronics, IT & CSE  (created: https://www.youtube.com/playlist?list=PLEtuzjdbBOVM)
 Section 7: interesting tech
 Description:
 Roz ki technology ke peeche ka science, Hinglish me 🤯
