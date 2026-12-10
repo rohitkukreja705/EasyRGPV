@@ -139,3 +139,6 @@ if __name__ == "__main__":
     print(make("Thumb_Comp04_Diode_LED_Zener", "comp04_diode_led_zener", "COMPONENTS • 04",
                "DIODE, LED", "& ZENER", "5 V PE KITNA R?", "VIVA + FREE PDF",
                ("220 Ω ZAROORI!", (820, 615), (640, 620)), ring=(555, 150, 70), cx=650, s1=130, ckw={"label": False}))
+    print(make("Thumb_Comp05_BJT_Switch", "comp05_bjt_switch", "COMPONENTS • 05",
+               "TRANSISTOR", "AS SWITCH", "4 mA → 100 mA!", "VIVA + FREE PDF",
+               ("BASE PE RB LAGAO!", (760, 615), (600, 620)), ring=(430, 250, 70), cx=650, s1=124, ckw={"label": False}))

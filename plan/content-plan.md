@@ -30,7 +30,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Capacitor (types, charging/discharging)
 - [x] Inductor
 - [x] Diode / LED / Zener
-- [ ] BJT (NPN/PNP as switch)
+- [x] BJT (NPN/PNP as switch)
 - [ ] MOSFET
 - [ ] Relay
 - [ ] Op-amp basics
