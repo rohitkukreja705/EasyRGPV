@@ -29,7 +29,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Resistor (colour code, power rating)
 - [x] Capacitor (types, charging/discharging)
 - [x] Inductor
-- [ ] Diode / LED / Zener
+- [x] Diode / LED / Zener
 - [ ] BJT (NPN/PNP as switch)
 - [ ] MOSFET
 - [ ] Relay
