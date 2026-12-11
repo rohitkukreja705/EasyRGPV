@@ -30,6 +30,7 @@ Make **two topics per run** (2 per day), picked by the **Schedule rule** at the 
    6 Major Projects → https://www.youtube.com/playlist?list=PLaPZQ8qGm54E
    7 Interesting Tech → https://www.youtube.com/playlist?list=PLEtuzjdbBOVM
 10. Thumbnail: add a `make(...)` call for the topic in `pipeline/thumbnail.py` (yellow topic name, white second line, red hook box, red ring + arrow on the key part of the circuit with a short callout like "SERIES ME LAGAO!"; only call something a "galti" if the ring is on a wrong connection), render 1280x720 JPG, look at it, and send it with the videos. Hooks must be true to the video: no fake claims.
+11. Ending CTA (owner approved 2026-12-11): the outro narration of every long video must (a) ask viewers to subscribe with a reason tied to the topic (e.g. "agar yeh practical aapki file me kaam aaya to subscribe kar lo, roz naya video aata hai"), and (b) name the next video's topic and say its link is on screen ("agla video: …, link screen pe hai"). The outro slide shows the next topic and a "Subscribe" box in its lower-right area, kept clear for YouTube's end screen (outro scene ≥ 8 s, which suits the 5–20 s end-screen window). Shorts end with one line: "poora video aur PDF channel pe, subscribe kar lo". Vary the wording every video; don't reuse the same sentence.
 
 ## Quality rules (YouTube "inauthentic content" policy)
 - Each video must fully solve one specific topic: real circuit, correct values, calculation, common mistakes, viva. No filler, no copy-paste narration between topics.
