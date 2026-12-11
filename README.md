@@ -44,5 +44,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 3 | Inductor: Types, Reactance & L Measurement | [PDF](02-Electronic-Components/Comp03-Inductor.pdf) |
 | 4 | Diode, LED & Zener: Identification, Testing & LED Resistor | [PDF](02-Electronic-Components/Comp04-Diode-LED-Zener.pdf) |
 | 5 | BJT: NPN / PNP as a Switch | [PDF](02-Electronic-Components/Comp05-BJT-Switch.pdf) |
+| 6 | MOSFET as a Switch: Logic-level, Gate Resistor & RDS(on) | [PDF](02-Electronic-Components/Comp06-MOSFET.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

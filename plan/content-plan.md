@@ -31,7 +31,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Inductor
 - [x] Diode / LED / Zener
 - [x] BJT (NPN/PNP as switch)
-- [ ] MOSFET
+- [x] MOSFET
 - [ ] Relay
 - [ ] Op-amp basics
 - [ ] 555 timer IC
