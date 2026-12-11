@@ -145,3 +145,6 @@ if __name__ == "__main__":
     print(make("Thumb_Comp06_MOSFET", "comp06_mosfet", "COMPONENTS • 06",
                "MOSFET", "AS SWITCH", "1 A LOAD, 25 mW!", "VIVA + FREE PDF",
                ("PULL-DOWN LAGAO!", (760, 615), (600, 620)), ring=(470, 365, 70), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Comp07_Relay", "comp07_relay", "COMPONENTS • 07",
+               "RELAY", "DRIVER", "COIL 71 mA, PIN 40!", "VIVA + FREE PDF",
+               ("FLYBACK DIODE ZAROORI!", (760, 615), (560, 620)), ring=(460, 250, 70), cx=650, s1=140, ckw={"label": False}))
