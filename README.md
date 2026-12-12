@@ -46,5 +46,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 5 | BJT: NPN / PNP as a Switch | [PDF](02-Electronic-Components/Comp05-BJT-Switch.pdf) |
 | 6 | MOSFET as a Switch: Logic-level, Gate Resistor & RDS(on) | [PDF](02-Electronic-Components/Comp06-MOSFET.pdf) |
 | 7 | Relay: Pins, Pick-up / Drop-out & Transistor Driver | [PDF](02-Electronic-Components/Comp07-Relay.pdf) |
+| 8 | Op-amp 741: Pins, Golden Rules & First Amplifier | [PDF](02-Electronic-Components/Comp08-OpAmp.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

@@ -148,3 +148,6 @@ if __name__ == "__main__":
     print(make("Thumb_Comp07_Relay", "comp07_relay", "COMPONENTS • 07",
                "RELAY", "DRIVER", "COIL 71 mA, PIN 40!", "VIVA + FREE PDF",
                ("FLYBACK DIODE ZAROORI!", (760, 615), (560, 620)), ring=(460, 250, 70), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Comp08_OpAmp", "comp08_opamp", "COMPONENTS • 08",
+               "OP-AMP 741", "BASICS", "GAIN 2 LAKH → 11?", "VIVA + FREE PDF",
+               ("Rf SE GAIN 11!", (820, 615), (640, 620)), ring=(835, 470, 58), cx=650, s1=130, ckw={"label": False}))

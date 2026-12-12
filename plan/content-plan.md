@@ -33,7 +33,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] BJT (NPN/PNP as switch)
 - [x] MOSFET
 - [x] Relay
-- [ ] Op-amp basics
+- [x] Op-amp basics
 - [ ] 555 timer IC
 - [ ] Voltage regulators (7805, LM317)
 - [ ] Sensors: LDR, thermistor, IR, ultrasonic, soil moisture
