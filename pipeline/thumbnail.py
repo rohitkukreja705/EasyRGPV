@@ -151,3 +151,6 @@ if __name__ == "__main__":
     print(make("Thumb_Comp08_OpAmp", "comp08_opamp", "COMPONENTS • 08",
                "OP-AMP 741", "BASICS", "GAIN 2 LAKH → 11?", "VIVA + FREE PDF",
                ("Rf SE GAIN 11!", (820, 615), (640, 620)), ring=(835, 470, 58), cx=650, s1=130, ckw={"label": False}))
+    print(make("Thumb_Comp09_555_Timer", "comp09_555_timer", "COMPONENTS • 09",
+               "555 TIMER", "ANDAR SE", "6 V OFF, 3 V ON!", "VIVA + FREE PDF",
+               ("2/3 VCC PE LOW!", (800, 615), (620, 620)), ring=(510, 195, 70), cx=650, s1=140, ckw={"label": False}))
