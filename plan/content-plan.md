@@ -36,7 +36,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Op-amp basics
 - [x] 555 timer IC
 - [x] Voltage regulators (7805, LM317)
-- [ ] Sensors: LDR, thermistor, IR, ultrasonic, soil moisture
+- [x] Sensors: LDR, thermistor, IR, ultrasonic, soil moisture
 
 ## 3. Basic Circuits
 - [ ] Voltage divider
