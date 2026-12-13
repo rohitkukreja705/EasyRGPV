@@ -154,3 +154,6 @@ if __name__ == "__main__":
     print(make("Thumb_Comp09_555_Timer", "comp09_555_timer", "COMPONENTS • 09",
                "555 TIMER", "ANDAR SE", "6 V OFF, 3 V ON!", "VIVA + FREE PDF",
                ("2/3 VCC PE LOW!", (800, 615), (620, 620)), ring=(510, 195, 70), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Comp10_Voltage_Regulators", "comp10_voltage_regulators", "COMPONENTS • 10",
+               "7805 & LM317", "REGULATOR", "20 V IN, 5 V OUT!", "VIVA + FREE PDF",
+               ("R2 SE VOLTAGE BADLO!", (800, 615), (600, 620)), ring=(905, 445, 58), cx=650, s1=124, ckw={"label": False}))

@@ -48,5 +48,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 7 | Relay: Pins, Pick-up / Drop-out & Transistor Driver | [PDF](02-Electronic-Components/Comp07-Relay.pdf) |
 | 8 | Op-amp 741: Pins, Golden Rules & First Amplifier | [PDF](02-Electronic-Components/Comp08-OpAmp.pdf) |
 | 9 | 555 Timer IC: Pins, Internal Circuit & 1/3–2/3 Rule | [PDF](02-Electronic-Components/Comp09-555-Timer.pdf) |
+| 10 | Voltage Regulators: 7805 (fixed 5 V) & LM317 (adjustable) | [PDF](02-Electronic-Components/Comp10-Voltage-Regulators.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
