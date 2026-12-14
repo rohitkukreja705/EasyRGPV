@@ -163,3 +163,6 @@ if __name__ == "__main__":
     print(make("Thumb_Ckt01_Voltage_Divider", "ckt01_voltage_divider", "BASIC CIRCUITS • 01",
                "VOLTAGE", "DIVIDER", "3.84 V → 2.91 V?!", "VIVA + FREE PDF",
                ("LOAD LAGA = V GIRA!", (800, 615), (600, 620)), ring=(955, 450, 72), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Tech01_Phone_Charger_SMPS", "tech01_phone_charger_smps", "INTERESTING TECH • 01",
+               "230 V → 5 V", "KAISE?", "CHARGER KA RAAZ!", "SMPS + FREE PDF",
+               ("1 SEC ME 65,000 BAAR!", (800, 615), (590, 620)), ring=(690, 245, 75), cx=650, s1=124, ckw={"label": False}))

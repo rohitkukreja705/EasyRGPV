@@ -68,7 +68,7 @@ Covers Electronics, IT and CSE. Take topics in order; the list already alternate
 Curiosity title = surprising question or number first. Same long + Short + PDF + thumbnail format; the structure is
 "question → how it works (circuit / block diagram / flowchart / step animation) → real numbers → common myths → quick quiz".
 For IT/CSE topics, show the idea with diagrams and step-by-step animations (packets, bits, hashes, tables), not circuits. Keep security topics defensive (how to stay safe), never how to attack.
-- [ ] [ECE] Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS)
+- [x] [ECE] Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?
 - [ ] [CSE] 64 GB phone me sirf ~52 GB hi kyu dikhta hai? (GB vs GiB, system files)
 - [ ] [ECE] Bird bijli ke taar pe baithe to current kyu nahi lagta?

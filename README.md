@@ -14,6 +14,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 4 | Mini Projects | [04-Mini-Projects](04-Mini-Projects) |
 | 5 | Minor Projects | [05-Minor-Projects](05-Minor-Projects) |
 | 6 | Major Projects | [06-Major-Projects](06-Major-Projects) |
+| 7 | Interesting Tech (Electronics, IT & CSE) | [07-Interesting-Tech](07-Interesting-Tech) |
 
 ## Lab Practicals — BT-104 Basic Electrical & Electronics
 
@@ -56,5 +57,11 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | # | Topic | Notes |
 |---|-------|-------|
 | 1 | Voltage Divider: Formula, Verification & Loading Effect | [PDF](03-Basic-Circuits/Ckt01-Voltage-Divider.pdf) |
+
+## Interesting Tech — Electronics, IT & CSE
+
+| # | Topic | Notes |
+|---|-------|-------|
+| 1 | Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS) | [PDF](07-Interesting-Tech/Tech01-Phone-Charger-SMPS.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
