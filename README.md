@@ -51,4 +51,10 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 10 | Voltage Regulators: 7805 (fixed 5 V) & LM317 (adjustable) | [PDF](02-Electronic-Components/Comp10-Voltage-Regulators.pdf) |
 | 11 | Sensors: LDR, Thermistor, IR, Ultrasonic & Soil Moisture | [PDF](02-Electronic-Components/Comp11-Sensors.pdf) |
 
+## Basic Circuits
+
+| # | Topic | Notes |
+|---|-------|-------|
+| 1 | Voltage Divider: Formula, Verification & Loading Effect | [PDF](03-Basic-Circuits/Ckt01-Voltage-Divider.pdf) |
+
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

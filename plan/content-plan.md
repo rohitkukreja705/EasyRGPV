@@ -39,7 +39,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Sensors: LDR, thermistor, IR, ultrasonic, soil moisture
 
 ## 3. Basic Circuits
-- [ ] Voltage divider
+- [x] Voltage divider
 - [ ] RC low-pass / high-pass filter
 - [ ] Transistor switch driving a relay
 - [ ] 555 astable LED blinker

@@ -160,3 +160,6 @@ if __name__ == "__main__":
     print(make("Thumb_Comp11_Sensors", "comp11_sensors", "COMPONENTS • 11",
                "5 SENSORS", "1 ARDUINO", "LDR SE SONAR TAK!", "VIVA + FREE PDF",
                ("10k SE DIVIDER BANAO!", (800, 615), (600, 620)), ring=(150, 222, 60), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Ckt01_Voltage_Divider", "ckt01_voltage_divider", "BASIC CIRCUITS • 01",
+               "VOLTAGE", "DIVIDER", "3.84 V → 2.91 V?!", "VIVA + FREE PDF",
+               ("LOAD LAGA = V GIRA!", (800, 615), (600, 620)), ring=(955, 450, 72), cx=650, s1=140, ckw={"label": False}))
