@@ -169,3 +169,6 @@ if __name__ == "__main__":
     print(make("Thumb_Ckt02_RC_Filter", "ckt02_rc_filter", "BASIC CIRCUITS • 02",
                "RC FILTER", "LOW & HIGH", "1592 Hz PE -3 dB!", "BODE + FREE PDF",
                ("OUTPUT C KE ACROSS!", (800, 615), (600, 620)), ring=(410, 350, 48), cx=760, s1=140, ckw={"label": False, "mode": "lp"}))
+    print(make("Thumb_Tech02_Fake_APK_OTP_Fraud", "tech02_fake_apk_otp_fraud", "INTERESTING TECH • 02",
+               "FAKE APK", "OTP CHORI!", "49 ARREST, 8 STATES", "SAFETY + FREE PDF",
+               ("SMS PERMISSION = KHATRA!", (800, 615), (560, 620)), ring=(935, 215, 72), cx=650, s1=140, ckw={"label": False}))

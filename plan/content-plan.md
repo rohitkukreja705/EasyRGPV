@@ -79,6 +79,7 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 
 ### Done (trend + evergreen)
 - [x] [ECE] Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS)
+- [x] [IT] Fake APK se bank account khaali kaise hota hai? (Android permissions & OTP chori) (trend: I4C raids 1–3 Dec 2026, 49 arrested in 8 states over fake govt-app APK fraud; announced 10 Dec 2026)
 
 ### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?

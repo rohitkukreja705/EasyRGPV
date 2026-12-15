@@ -64,5 +64,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | # | Topic | Notes |
 |---|-------|-------|
 | 1 | Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS) | [PDF](07-Interesting-Tech/Tech01-Phone-Charger-SMPS.pdf) |
+| 2 | Fake APK se bank account khaali kaise hota hai? (Android permissions & OTP chori) | [PDF](07-Interesting-Tech/Tech02-Fake-APK-OTP-Fraud.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
