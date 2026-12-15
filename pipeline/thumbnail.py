@@ -166,3 +166,6 @@ if __name__ == "__main__":
     print(make("Thumb_Tech01_Phone_Charger_SMPS", "tech01_phone_charger_smps", "INTERESTING TECH • 01",
                "230 V → 5 V", "KAISE?", "CHARGER KA RAAZ!", "SMPS + FREE PDF",
                ("1 SEC ME 65,000 BAAR!", (800, 615), (590, 620)), ring=(690, 245, 75), cx=650, s1=124, ckw={"label": False}))
+    print(make("Thumb_Ckt02_RC_Filter", "ckt02_rc_filter", "BASIC CIRCUITS • 02",
+               "RC FILTER", "LOW & HIGH", "1592 Hz PE -3 dB!", "BODE + FREE PDF",
+               ("OUTPUT C KE ACROSS!", (800, 615), (600, 620)), ring=(410, 350, 48), cx=760, s1=140, ckw={"label": False, "mode": "lp"}))

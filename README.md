@@ -57,6 +57,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | # | Topic | Notes |
 |---|-------|-------|
 | 1 | Voltage Divider: Formula, Verification & Loading Effect | [PDF](03-Basic-Circuits/Ckt01-Voltage-Divider.pdf) |
+| 2 | RC Low-pass & High-pass Filter: Frequency Response, Cut-off & Bode Plot | [PDF](03-Basic-Circuits/Ckt02-RC-Filter.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 
