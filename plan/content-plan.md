@@ -3,7 +3,7 @@
 Two topics per day (from 2026-12-03). Each topic → 1 long video (3–5 min, 1920x1080) + 1 Short (≤60 s, 1080x1920) + 1 theory PDF.
 **Schedule rule (owner decision, 2026-12-10):**
 - Until every Electronic Components topic (section 2) is ticked: 2 component topics per day, as before.
-- After that, each day = **1 regular topic** (next unchecked in sections 3 → 4 → 5 → 6) **+ 1 Interesting Tech topic** (next unchecked in section 7: Electronics, IT & CSE).
+- After that, each day = **1 regular topic** (next unchecked in sections 3 → 4 → 5 → 6) **+ 1 Trending Tech topic** (section 7: pick from current trends in ECE / IT / CSE, rotating; evergreen list as backup).
 
 Work top to bottom. Mark `[x]` when the PDF is pushed and videos are delivered.
 Before starting a new lab, check the current RGPV syllabus list for that subject and adjust.
@@ -63,12 +63,24 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [ ] IoT health monitoring wearable
 - [ ] Smart lane-based traffic management
 
-## 7. Interesting Tech — Electronics, IT & CSE (1 per day after components are done)
-Covers Electronics, IT and CSE. Take topics in order; the list already alternates the three areas.
-Curiosity title = surprising question or number first. Same long + Short + PDF + thumbnail format; the structure is
-"question → how it works (circuit / block diagram / flowchart / step animation) → real numbers → common myths → quick quiz".
-For IT/CSE topics, show the idea with diagrams and step-by-step animations (packets, bits, hashes, tables), not circuits. Keep security topics defensive (how to stay safe), never how to attack.
+## 7. Trending Tech — Electronics, IT & CSE (1 per day after components are done)
+**Trend-first (owner decision, 2026-12-15).** Each run picks a topic from what is trending *right now* in that day's area, rotating ECE → IT → CSE (continue from the last `[x]` entry's area).
+
+How to pick the trending topic each run:
+1. WebSearch (standard; extended only if thin) for news from the **last 14 days** in that area, India first, then global. Good sources: The Hindu / ET Tech / Business Standard / Mint / NDTV Gadgets, PIB & MeitY, NPCI, TRAI, ISRO, company blogs/press releases, IEEE Spectrum, The Verge, TechCrunch.
+   Areas: ECE = chips & semiconductors (India fabs, new processors), phones & gadgets, EVs & batteries, 5G/6G, satellites, wearables. IT = UPI & fintech, cyber-fraud & scams, cloud/data centres, telecom & internet rules, apps. CSE = AI models & tools, coding tools, big outages/bugs, algorithms in the news, quantum computing.
+2. Pick the story an engineering student would most want explained: big, recent, and with real tech underneath. Skip pure business/stock/politics stories, rumours, and anything only one low-quality site reports.
+3. The video is not a news read-out. Title = the trend hook (e.g. "India ki pehli chip fab: chip asal me banti kaise hai?"), body = **how the underlying technology works** (diagram/flowchart/animation), real numbers from the sources, what it means for students/jobs, myths vs facts, quick quiz.
+4. Verify every fact and number in **at least 2 reliable sources**, keep the dates exact, and list the sources (title + link) under "📰 Sources" in the upload-text description. No claims beyond what the sources say. Politics, if a story touches it: facts only, no opinion.
+5. Add the chosen topic to the list below as `- [x] [AREA] <title> (trend: <one-line news peg, date>)`.
+6. If nothing good is trending in that area, take the next unchecked evergreen topic from the backup list below instead.
+
+Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with diagrams and step-by-step animations (packets, bits, hashes, tables), not circuits. Security topics stay defensive (how to stay safe), never how to attack. Thumbnail callout states the surprising fact from the news.
+
+### Done (trend + evergreen)
 - [x] [ECE] Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS)
+
+### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?
 - [ ] [CSE] 64 GB phone me sirf ~52 GB hi kyu dikhta hai? (GB vs GiB, system files)
 - [ ] [ECE] Bird bijli ke taar pe baithe to current kyu nahi lagta?

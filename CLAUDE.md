@@ -1,12 +1,12 @@
 # EasyRGPV — how to make the daily videos
 
-Channel: RGPV lab practical explainers in **Hinglish**, then components → circuits → projects, plus Interesting Tech (Electronics, IT & CSE).
+Channel: RGPV lab practical explainers in **Hinglish**, then components → circuits → projects, plus Trending Tech (latest in Electronics, IT & CSE).
 Owner reviews, uploads to YouTube, and handles comments. Claude makes everything else.
 
 ## Each daily run
-Make **two topics per run** (2 per day), picked by the **Schedule rule** at the top of `plan/content-plan.md`: 2 Electronic Components topics until that section is done, then 1 regular topic (sections 3→6) + 1 Interesting Tech topic (section 7: Electronics, IT & CSE). Do steps 1–10 fully for each topic. Each topic gets its own pipeline folder, PDF, README row, upload-text file and commits.
+Make **two topics per run** (2 per day), picked by the **Schedule rule** at the top of `plan/content-plan.md`: 2 Electronic Components topics until that section is done, then 1 regular topic (sections 3→6) + 1 Trending Tech topic (section 7: latest trends in Electronics, IT & CSE, rotating). Do steps 1–10 fully for each topic. Each topic gets its own pipeline folder, PDF, README row, upload-text file and commits.
 
-1. Open `plan/content-plan.md` and pick the topic per the Schedule rule. For section 7 topics, use the structure described there (question → how it works → real numbers → myths → quiz) and a thumbnail callout that states the surprising fact.
+1. Open `plan/content-plan.md` and pick the topic per the Schedule rule. For section 7, follow its "How to pick the trending topic" steps: research what is trending in the last 14 days, verify facts in 2+ sources, explain the technology underneath, and list sources in the description.
 2. Copy `pipeline/exp01_ohms_law/` to `pipeline/<slug>/` and rewrite it for the new topic:
    - `common.py`: the topic's circuit drawing (PIL), graph (matplotlib) and sample data. Sample readings must be physically correct; compute derived values in code, never by hand.
    - `build.py`: scenes (title, aim & apparatus, theory, circuit, procedure, observation table, graph, calculation & result, precautions & common mistakes, viva, outro) and the Short (hook, formula, circuit, readings, graph, result, viva Q, CTA). Update `TAG` and the "Next:" line.
