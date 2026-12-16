@@ -80,6 +80,7 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 ### Done (trend + evergreen)
 - [x] [ECE] Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS)
 - [x] [IT] Fake APK se bank account khaali kaise hota hai? (Android permissions & OTP chori) (trend: I4C raids 1–3 Dec 2026, 49 arrested in 8 states over fake govt-app APK fraud; announced 10 Dec 2026)
+- [x] [CSE] HTTPS ka lock khatre me? AI, cryptography ki kamzori aur post-quantum crypto (key exchange, TLS 1.3, ML-KEM hybrid) (trend: OpenAI & Anthropic said on 5 Dec 2026 that AI model testing found weaknesses in some internet cryptography; CERT-In Critical advisory CIAD-2026-0063 on 4 Dec 2026; Chrome distrusts ECDSA P-256 CA keys from 15 Mar 2027)
 
 ### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?

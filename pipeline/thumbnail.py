@@ -175,3 +175,6 @@ if __name__ == "__main__":
     print(make("Thumb_Ckt03_Transistor_Relay", "ckt03_transistor_relay", "BASIC CIRCUITS • 03",
                "3.3 V → 12 V", "RELAY", "SIRF 1 BC547!", "RB CALC + FREE PDF",
                ("BAND +12 V KI TARAF!", (800, 615), (590, 620)), ring=(460, 250, 62), cx=650, s1=124, ckw={"label": False}))
+    print(make("Thumb_Tech03_HTTPS_Encryption_PQC", "tech03_https_encryption_pqc", "INTERESTING TECH • 03",
+               "HTTPS LOCK", "KHATRE ME?", "AI NE KAMZORI DHOONDHI", "PQC + FREE PDF",
+               ("P-256 CA: 15 MAR SE OUT!", (800, 615), (560, 620)), ring=(550, 385, 60), cx=650, s1=130, ckw={"label": False}))
