@@ -81,6 +81,7 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 - [x] [ECE] Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS)
 - [x] [IT] Fake APK se bank account khaali kaise hota hai? (Android permissions & OTP chori) (trend: I4C raids 1–3 Dec 2026, 49 arrested in 8 states over fake govt-app APK fraud; announced 10 Dec 2026)
 - [x] [CSE] HTTPS ka lock khatre me? AI, cryptography ki kamzori aur post-quantum crypto (key exchange, TLS 1.3, ML-KEM hybrid) (trend: OpenAI & Anthropic said on 5 Dec 2026 that AI model testing found weaknesses in some internet cryptography; CERT-In Critical advisory CIAD-2026-0063 on 4 Dec 2026; Chrome distrusts ECDSA P-256 CA keys from 15 Mar 2027)
+- [x] [ECE] Phone mehenga kyu? AI ne memory chips kaise kha li (DRAM 1T1C cell & refresh, NAND charge trap, HBM stacking/TSV, wafer trade-off) (trend: AI data-centre HBM demand tightened DRAM/NAND supply; India Jul–Sep 2026 smartphone shipments −20–23 % (IDC −23.3 %), price hikes — Business Standard 16 Dec 2026, BW Businessworld 15 Dec 2026)
 
 ### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?

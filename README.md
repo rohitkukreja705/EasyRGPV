@@ -68,5 +68,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 1 | Phone charger 230 V AC ko 5 V DC kaise banata hai? (SMPS) | [PDF](07-Interesting-Tech/Tech01-Phone-Charger-SMPS.pdf) |
 | 2 | Fake APK se bank account khaali kaise hota hai? (Android permissions & OTP chori) | [PDF](07-Interesting-Tech/Tech02-Fake-APK-OTP-Fraud.pdf) |
 | 3 | HTTPS ka lock khatre me? AI, cryptography ki kamzori aur post-quantum crypto | [PDF](07-Interesting-Tech/Tech03-HTTPS-Encryption-PQC.pdf) |
+| 4 | Phone mehenga kyu? AI ne memory chips kaise kha li (DRAM, NAND, HBM) | [PDF](07-Interesting-Tech/Tech04-AI-Memory-Crunch.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

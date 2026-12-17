@@ -181,3 +181,6 @@ if __name__ == "__main__":
     print(make("Thumb_Ckt04_555_Astable", "ckt04_555_astable", "BASIC CIRCUITS • 04",
                "555 LED", "BLINKER", "BINA CODE, 1 Hz!", "DESIGN + FREE PDF",
                ("RB = 68k → 1 BLINK/SEC", (800, 615), (560, 620)), ring=(320, 320, 62), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Tech04_AI_Memory_Crunch", "tech04_ai_memory_crunch", "INTERESTING TECH • 04",
+               "AI NE RAM", "KHA LI?", "PHONE MEHENGA KYU?", "DRAM + HBM + PDF",
+               ("HBM = 3× WAFER PER GB!", (800, 615), (560, 620)), ring=(920, 225, 75), cx=650, s1=140, ckw={"label": False}))
