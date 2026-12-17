@@ -178,3 +178,6 @@ if __name__ == "__main__":
     print(make("Thumb_Tech03_HTTPS_Encryption_PQC", "tech03_https_encryption_pqc", "INTERESTING TECH • 03",
                "HTTPS LOCK", "KHATRE ME?", "AI NE KAMZORI DHOONDHI", "PQC + FREE PDF",
                ("P-256 CA: 15 MAR SE OUT!", (800, 615), (560, 620)), ring=(550, 385, 60), cx=650, s1=130, ckw={"label": False}))
+    print(make("Thumb_Ckt04_555_Astable", "ckt04_555_astable", "BASIC CIRCUITS • 04",
+               "555 LED", "BLINKER", "BINA CODE, 1 Hz!", "DESIGN + FREE PDF",
+               ("RB = 68k → 1 BLINK/SEC", (800, 615), (560, 620)), ring=(320, 320, 62), cx=650, s1=140, ckw={"label": False}))

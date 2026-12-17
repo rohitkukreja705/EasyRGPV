@@ -42,7 +42,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Voltage divider
 - [x] RC low-pass / high-pass filter
 - [x] Transistor switch driving a relay
-- [ ] 555 astable LED blinker
+- [x] 555 astable LED blinker
 - [ ] 555 monostable timer
 - [ ] Op-amp inverting / non-inverting amplifier
 - [ ] H-bridge motor driver
