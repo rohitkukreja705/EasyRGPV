@@ -184,3 +184,6 @@ if __name__ == "__main__":
     print(make("Thumb_Tech04_AI_Memory_Crunch", "tech04_ai_memory_crunch", "INTERESTING TECH • 04",
                "AI NE RAM", "KHA LI?", "PHONE MEHENGA KYU?", "DRAM + HBM + PDF",
                ("HBM = 3× WAFER PER GB!", (800, 615), (560, 620)), ring=(920, 225, 75), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Ckt05_555_Monostable", "ckt05_555_monostable", "BASIC CIRCUITS • 05",
+               "555 TIMER", "MONOSTABLE", "1 PRESS = 10 SEC!", "DESIGN + FREE PDF",
+               ("R = 91k → 10 SEC", (800, 615), (620, 620)), ring=(235, 180, 62), cx=650, s1=140, ckw={"label": False}))

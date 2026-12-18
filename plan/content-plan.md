@@ -43,7 +43,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] RC low-pass / high-pass filter
 - [x] Transistor switch driving a relay
 - [x] 555 astable LED blinker
-- [ ] 555 monostable timer
+- [x] 555 monostable timer
 - [ ] Op-amp inverting / non-inverting amplifier
 - [ ] H-bridge motor driver
 - [ ] 5 V regulated power supply
