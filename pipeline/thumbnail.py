@@ -187,3 +187,6 @@ if __name__ == "__main__":
     print(make("Thumb_Ckt05_555_Monostable", "ckt05_555_monostable", "BASIC CIRCUITS • 05",
                "555 TIMER", "MONOSTABLE", "1 PRESS = 10 SEC!", "DESIGN + FREE PDF",
                ("R = 91k → 10 SEC", (800, 615), (620, 620)), ring=(235, 180, 62), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Tech05_SIM_Binding", "tech05_sim_binding", "INTERESTING TECH • 05",
+               "1 JAN SE", "SIM ZAROORI", "WHATSAPP NIYAM!", "OTP vs SIM + PDF",
+               ("OTP AB KAAFI NAHI!", (800, 615), (600, 620)), ring=(145, 495, 72), cx=650, s1=140, ckw={"label": False}))
