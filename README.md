@@ -72,5 +72,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 3 | HTTPS ka lock khatre me? AI, cryptography ki kamzori aur post-quantum crypto | [PDF](07-Interesting-Tech/Tech03-HTTPS-Encryption-PQC.pdf) |
 | 4 | Phone mehenga kyu? AI ne memory chips kaise kha li (DRAM, NAND, HBM) | [PDF](07-Interesting-Tech/Tech04-AI-Memory-Crunch.pdf) |
 | 5 | 1 Jan se WhatsApp bina SIM nahi? SIM binding kaise kaam karti hai (OTP vs SIM key, device check) | [PDF](07-Interesting-Tech/Tech05-SIM-Binding.pdf) |
+| 6 | WhatsApp, Instagram ek saath band kyun? Bade apps down kaise hote hain (DNS, BGP, retry storm, uptime 9s) | [PDF](07-Interesting-Tech/Tech06-App-Outage.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

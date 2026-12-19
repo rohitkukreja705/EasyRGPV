@@ -193,3 +193,6 @@ if __name__ == "__main__":
     print(make("Thumb_Ckt06_OpAmp_Amplifier", "ckt06_opamp_amplifier", "BASIC CIRCUITS • 06",
                "OP-AMP", "AMPLIFIER", "SAME R, ALAG GAIN!", "741 + FREE PDF",
                ("PIN 2 PE INPUT = ULTA!", (800, 615), (580, 620)), ring=(170, 255, 62), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Tech06_App_Outage", "tech06_app_outage", "INTERESTING TECH • 06",
+               "WHATSAPP", "BAND KYUN?", "14 DEC KA OUTAGE", "DNS + BGP + PDF",
+               ("12,000+ SHIKAYATEIN!", (800, 615), (590, 620)), ring=(380, 135, 70), cx=650, s1=140, ckw={"label": False, "mode": "shared"}))
