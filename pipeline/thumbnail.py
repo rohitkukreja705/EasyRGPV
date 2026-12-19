@@ -190,3 +190,6 @@ if __name__ == "__main__":
     print(make("Thumb_Tech05_SIM_Binding", "tech05_sim_binding", "INTERESTING TECH • 05",
                "1 JAN SE", "SIM ZAROORI", "WHATSAPP NIYAM!", "OTP vs SIM + PDF",
                ("OTP AB KAAFI NAHI!", (800, 615), (600, 620)), ring=(145, 495, 72), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Ckt06_OpAmp_Amplifier", "ckt06_opamp_amplifier", "BASIC CIRCUITS • 06",
+               "OP-AMP", "AMPLIFIER", "SAME R, ALAG GAIN!", "741 + FREE PDF",
+               ("PIN 2 PE INPUT = ULTA!", (800, 615), (580, 620)), ring=(170, 255, 62), cx=650, s1=140, ckw={"label": False}))

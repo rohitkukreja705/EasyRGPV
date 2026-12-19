@@ -61,6 +61,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 3 | Transistor Switch Driving a Relay: 3.3 V GPIO to 12 V Relay, RB Design & Flyback Diode | [PDF](03-Basic-Circuits/Ckt03-Transistor-Relay.pdf) |
 | 4 | 555 Astable LED Blinker: 1 Hz Design, tH/tL, Duty Cycle & Alternate Flasher | [PDF](03-Basic-Circuits/Ckt04-555-Astable.pdf) |
 | 5 | 555 Monostable Timer: 10 s One-shot Design, T = 1.1 RC, R/C Variation | [PDF](03-Basic-Circuits/Ckt05-555-Monostable.pdf) |
+| 6 | Op-Amp Inverting & Non-inverting Amplifier: 741, Gain −4.7 / 5.7, Phase, Clipping & Bandwidth | [PDF](03-Basic-Circuits/Ckt06-OpAmp-Amplifier.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 
