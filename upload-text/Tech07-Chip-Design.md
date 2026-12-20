@@ -8,7 +8,7 @@ Playlist: Interesting Tech: Electronics, IT & CSE — https://www.youtube.com/pl
 ## LONG VIDEO
 
 ### Title
-Chip Design Kaise Hota Hai? India ke 10 Desi Chips | RGPV ECE Hinglish
+Chip Design Kaise Hota Hai? 10 Desi Chips | RGPV ECE Hinglish
 
 ### Description
 Chip design kaise hota hai — yahi sawaal 18 Dec 2026 ki khabar ke peeche hai: New Delhi me IT minister Ashwini Vaishnaw ne Semicon 2.0 ka Design Pillar launch kiya, kam se kam 200 companies aur startups ko chip design me laane ka target rakha, aur lakshya bataya ki duniya ke chip-design workforce me India ka hissa ~20 % se 2032 tak 40 % ho. Saath me 10 Indian-designed chips dikhaye gaye (edge-AI, EV battery management, secure microcontroller, radar beamformer…). Ye video news read-out nahi hai — idea se silicon tak ke 8 steps samjhaata hai: spec → Verilog RTL → verification → synthesis → place & route → signoff → tape-out → fab. Ek chhota synthesis example (AND + OR = 12 transistors vs AOI21 + INV = 8), timing ka maths (20 gates × 40 ps → 1.25 GHz), 32-bit adder ko poora test karne me ~585 saal kyun, aur ek 300 mm wafer se kitni achhi chips nikalti hain (yield). Fabless vs foundry, myths vs sach, aur ECE students ke liye VLSI career + free tools. 🔬
