@@ -199,3 +199,6 @@ if __name__ == "__main__":
     print(make("Thumb_Ckt07_HBridge_Motor", "ckt07_hbridge_motor", "BASIC CIRCUITS • 07",
                "H-BRIDGE", "L293D", "MOTOR ULTI GHUMAO!", "TRUTH TABLE + PDF",
                ("S1 + S4 = FORWARD!", (800, 615), (600, 620)), ring=(260, 355, 70), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Tech07_Chip_Design", "tech07_chip_design", "INTERESTING TECH • 07",
+               "CHIP DESIGN", "KAISE?", "10 DESI CHIPS!", "RTL → GDS + PDF",
+               ("TARGET: 40% DESIGNERS", (800, 615), (560, 620)), ring=(407, 327, 75), cx=650, s1=124, ckw={"label": False}))
