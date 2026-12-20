@@ -45,7 +45,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] 555 astable LED blinker
 - [x] 555 monostable timer
 - [x] Op-amp inverting / non-inverting amplifier
-- [ ] H-bridge motor driver
+- [x] H-bridge motor driver
 - [ ] 5 V regulated power supply
 
 ## 4. Mini Projects

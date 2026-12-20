@@ -196,3 +196,6 @@ if __name__ == "__main__":
     print(make("Thumb_Tech06_App_Outage", "tech06_app_outage", "INTERESTING TECH • 06",
                "WHATSAPP", "BAND KYUN?", "14 DEC KA OUTAGE", "DNS + BGP + PDF",
                ("12,000+ SHIKAYATEIN!", (800, 615), (590, 620)), ring=(380, 135, 70), cx=650, s1=140, ckw={"label": False, "mode": "shared"}))
+    print(make("Thumb_Ckt07_HBridge_Motor", "ckt07_hbridge_motor", "BASIC CIRCUITS • 07",
+               "H-BRIDGE", "L293D", "MOTOR ULTI GHUMAO!", "TRUTH TABLE + PDF",
+               ("S1 + S4 = FORWARD!", (800, 615), (600, 620)), ring=(260, 355, 70), cx=650, s1=140, ckw={"label": False}))
