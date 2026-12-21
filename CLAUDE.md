@@ -1,6 +1,6 @@
 # EasyRGPV — how to make the daily videos
 
-Channel: RGPV lab practical explainers in **Hinglish**, then components → circuits → projects, plus Trending Tech (latest in Electronics, IT & CSE).
+Channel: RGPV lab practical explainers in **English** (switched from Hinglish on 2026-12-21; all new videos, PDFs and upload text are English), then components → circuits → projects, plus Trending Tech (latest in Electronics, IT & CSE).
 Owner reviews, uploads to YouTube, and handles comments. Claude makes everything else.
 
 ## Each daily run
@@ -10,16 +10,16 @@ Make **two topics per run** (2 per day), picked by the **Schedule rule** at the 
 2. Copy `pipeline/exp01_ohms_law/` to `pipeline/<slug>/` and rewrite it for the new topic:
    - `common.py`: the topic's circuit drawing (PIL), graph (matplotlib) and sample data. Sample readings must be physically correct; compute derived values in code, never by hand.
    - `build.py`: scenes (title, aim & apparatus, theory, circuit, procedure, observation table, graph, calculation & result, precautions & common mistakes, viva, outro) and the Short (hook, formula, circuit, readings, graph, result, viva Q, CTA). Update `TAG` and the "Next:" line.
-   - `narration.py`: one narration per scene, same count as scenes. Write in **Devanagari**, with English technical terms transliterated (वोल्टेज, एमीटर, रेज़िस्टेंस). Numbers in words. Captions on screen stay in Roman Hinglish.
-   - `pdf.py`: theory notes in Roman Hinglish: aim, apparatus, theory, circuit, procedure, observation table (marked as sample readings), graph, calculation, result, precautions, viva Q&A.
-3. Voice: Kokoro ONNX, voice **hm_omega** (owner approved — keep it), `lang="hi"`, speed 1.0.
+   - `narration.py`: one narration per scene, same count as scenes. Write in **simple, clear English** for Indian engineering students: short sentences, no slang. Write numbers and units in words where the voice could misread them ("fifty nine point seven milliamperes", "one hundred ohms"). On-screen captions are English too.
+   - `pdf.py`: theory notes in English: aim, apparatus, theory, circuit, procedure, observation table (marked as sample readings), graph, calculation, result, precautions, viva Q&A.
+3. Voice: Kokoro ONNX, voice **hm_omega** with `lang="en-us"` (the same "professor" voice, now speaking English), speed 1.0. Use `VOICE`/`LANG` constants at the top of `build.py` so they can be swapped if the owner picks another voice.
    Setup: `pip install --break-system-packages kokoro-onnx soundfile`, then download
    `kokoro-v1.0.onnx` and `voices-v1.0.bin` from
    `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/` into `$TTS`.
 4. Before the full render, draw preview frames of the busiest scenes and look at them.
 5. Render: `OUT=<dir> TTS=<dir> python3 build.py` and `python3 pdf.py`. Check both videos have audio (volumedetect) and that audio and video lengths match.
 6. Push the PDF to the right playlist folder (e.g. `01-Lab-Practicals/BT-104/Exp02-KVL-KCL.pdf`), add a row to README, tick the plan, commit the pipeline folder. Do **not** commit videos or model files.
-7. Write `upload-text/<ExpNN-Topic>.md` following `upload-text/Exp01-Ohms-Law.md` exactly (same sections, emoji style, length). Required: keyword-first title (<70 chars, topic + RGPV + subject code + Hinglish), description opening with the main keyword in the first line, PDF link, **chapters computed from the narration wav durations** (first chapter 0:00), "Is video me aap seekhoge" bullets, sample-readings note, Next topic, 3 hashtags on one line (they show above the title) + up to 7 more (max 10 total), 12-16 tags, settings block; Short block with title containing #shorts, description, related-video note. Vary wording from previous files; no copy-paste.
+7. Write `upload-text/<ExpNN-Topic>.md` following `upload-text/Exp01-Ohms-Law.md` exactly (same sections, emoji style, length). Required: keyword-first English title (<70 chars, topic + RGPV + subject code where relevant), description opening with the main keyword in the first line, PDF link, **chapters computed from the narration wav durations** (first chapter 0:00), "What you'll learn" bullets, sample-readings note, Next topic, 3 hashtags on one line (they show above the title) + up to 7 more (max 10 total), 12-16 tags, settings block; Short block with title containing #shorts, description, related-video note. Vary wording from previous files; no copy-paste.
 8. Commit the upload-text file, then send the owner both MP4s and the PDF, and in the message paste the upload text (or point to the file in the repo). The owner uploads weekly in batches and schedules: long videos 6:00 PM and 8:00 PM, Shorts 1:00 PM and 4:00 PM.
 9. Playlists: every section has its own playlist. Exact titles and links are in `upload-text/00-Channel-Setup.md`; put the topic's playlist title and link in the "Full playlist" line and Settings → Playlist of both the long video and the Short.
    1 Labs → RGPV Labs Explanation https://www.youtube.com/playlist?list=PLBS53UKzgkro
@@ -30,7 +30,7 @@ Make **two topics per run** (2 per day), picked by the **Schedule rule** at the 
    6 Major Projects → https://www.youtube.com/playlist?list=PLaPZQ8qGm54E
    7 Interesting Tech → https://www.youtube.com/playlist?list=PLEtuzjdbBOVM
 10. Thumbnail: add a `make(...)` call for the topic in `pipeline/thumbnail.py` (yellow topic name, white second line, red hook box, red ring + arrow on the key part of the circuit with a short callout like "SERIES ME LAGAO!"; only call something a "galti" if the ring is on a wrong connection), render 1280x720 JPG, look at it, and send it with the videos. Hooks must be true to the video: no fake claims.
-11. Ending CTA (owner approved 2026-12-11): the outro narration of every long video must (a) ask viewers to subscribe with a reason tied to the topic (e.g. "agar yeh practical aapki file me kaam aaya to subscribe kar lo, roz naya video aata hai"), and (b) name the next video's topic and say its link is on screen ("agla video: …, link screen pe hai"). The outro slide shows the next topic and a "Subscribe" box in its lower-right area, kept clear for YouTube's end screen (outro scene ≥ 8 s, which suits the 5–20 s end-screen window). Shorts end with one line: "poora video aur PDF channel pe, subscribe kar lo". Vary the wording every video; don't reuse the same sentence.
+11. Ending CTA (owner approved 2026-12-11): the outro narration of every long video must (a) ask viewers to subscribe with a reason tied to the topic (e.g. "If this helped with your practical file, subscribe, there's a new video every day"), and (b) name the next video's topic and say its link is on screen ("Next up: …, the link is on screen"). The outro slide shows the next topic and a "Subscribe" box in its lower-right area, kept clear for YouTube's end screen (outro scene ≥ 8 s, which suits the 5–20 s end-screen window). Shorts end with one line, e.g. "Full video and free PDF on the channel, subscribe!". Vary the wording every video; don't reuse the same sentence.
 
 ## Quality rules (YouTube "inauthentic content" policy)
 - Each video must fully solve one specific topic: real circuit, correct values, calculation, common mistakes, viva. No filler, no copy-paste narration between topics.
