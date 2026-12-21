@@ -76,5 +76,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 5 | 1 Jan se WhatsApp bina SIM nahi? SIM binding kaise kaam karti hai (OTP vs SIM key, device check) | [PDF](07-Interesting-Tech/Tech05-SIM-Binding.pdf) |
 | 6 | WhatsApp, Instagram ek saath band kyun? Bade apps down kaise hote hain (DNS, BGP, retry storm, uptime 9s) | [PDF](07-Interesting-Tech/Tech06-App-Outage.pdf) |
 | 7 | India ke 10 desi chips: chip design asal me hota kaise hai? (RTL → synthesis → layout → tape-out, timing, yield) | [PDF](07-Interesting-Tech/Tech07-Chip-Design.pdf) |
+| 8 | Bank Down for a Day: How Does a UPI Payment Really Work? (PSP, NPCI switch, debit/credit, T+1 refund rule, idempotency) | [PDF](07-Interesting-Tech/Tech08-Bank-Outage-UPI.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

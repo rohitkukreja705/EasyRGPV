@@ -205,3 +205,6 @@ if __name__ == "__main__":
     print(make("Thumb_Ckt08_5V_Power_Supply", "ckt08_5v_power_supply", "BASIC CIRCUITS • 08",
                "230 V → 5 V", "POWER SUPPLY", "RIPPLE 2.3 V → 0.7 mV", "7805 + FREE PDF",
                ("2200 µF, NOT 1000!", (800, 615), (600, 620)), ring=(580, 335, 62), cx=650, s1=124, ckw={"label": False}))
+    print(make("Thumb_Tech08_Bank_Outage_UPI", "tech08_bank_outage_upi", "INTERESTING TECH • 08",
+               "BANK DOWN", "UPI STUCK?", "14 DEC: KOTAK PAUSED", "UPI FLOW + PDF",
+               ("NO DEBIT = NO PAYMENT", (800, 615), (560, 620)), ring=(960, 138, 75), cx=650, s1=140, ckw={"label": False, "mode": "down"}))
