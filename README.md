@@ -63,6 +63,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 5 | 555 Monostable Timer: 10 s One-shot Design, T = 1.1 RC, R/C Variation | [PDF](03-Basic-Circuits/Ckt05-555-Monostable.pdf) |
 | 6 | Op-Amp Inverting & Non-inverting Amplifier: 741, Gain −4.7 / 5.7, Phase, Clipping & Bandwidth | [PDF](03-Basic-Circuits/Ckt06-OpAmp-Amplifier.pdf) |
 | 7 | H-Bridge Motor Driver (L293D): Forward, Reverse, Brake & Coast, 2.4 V Drop & Stall Current | [PDF](03-Basic-Circuits/Ckt07-HBridge-Motor.pdf) |
+| 8 | 5 V Regulated Power Supply: Transformer, Bridge, 2200 µF Filter & 7805, Ripple, Dropout & Load Regulation | [PDF](03-Basic-Circuits/Ckt08-5V-Power-Supply.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 

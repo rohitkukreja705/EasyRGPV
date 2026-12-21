@@ -46,7 +46,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] 555 monostable timer
 - [x] Op-amp inverting / non-inverting amplifier
 - [x] H-bridge motor driver
-- [ ] 5 V regulated power supply
+- [x] 5 V regulated power supply
 
 ## 4. Mini Projects
 - [ ] Automatic street light (LDR)

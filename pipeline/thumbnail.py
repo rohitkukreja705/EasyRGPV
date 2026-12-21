@@ -202,3 +202,6 @@ if __name__ == "__main__":
     print(make("Thumb_Tech07_Chip_Design", "tech07_chip_design", "INTERESTING TECH • 07",
                "CHIP DESIGN", "KAISE?", "10 DESI CHIPS!", "RTL → GDS + PDF",
                ("TARGET: 40% DESIGNERS", (800, 615), (560, 620)), ring=(407, 327, 75), cx=650, s1=124, ckw={"label": False}))
+    print(make("Thumb_Ckt08_5V_Power_Supply", "ckt08_5v_power_supply", "BASIC CIRCUITS • 08",
+               "230 V → 5 V", "POWER SUPPLY", "RIPPLE 2.3 V → 0.7 mV", "7805 + FREE PDF",
+               ("2200 µF, NOT 1000!", (800, 615), (600, 620)), ring=(580, 335, 62), cx=650, s1=124, ckw={"label": False}))
