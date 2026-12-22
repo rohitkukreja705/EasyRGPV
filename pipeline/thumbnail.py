@@ -211,3 +211,6 @@ if __name__ == "__main__":
     print(make("Thumb_Mini01_Street_Light", "mini01_street_light", "MINI PROJECTS • 01",
                "STREET LIGHT", "AUTO ON / OFF", "ON AT 8 LUX!", "LDR + FREE PDF",
                ("DARK = HIGH R", (800, 615), (600, 620)), ring=(110, 200, 70), cx=650, s1=124, ckw={"label": False}))
+    print(make("Thumb_Tech09_MoE_Mistral5", "tech09_moe_mistral5", "INTERESTING TECH • 09",
+               "422B AI MODEL", "USES ONLY 6%?", "MISTRAL 5: 17 DEC", "MoE + FREE PDF",
+               ("ONLY 24B WORKS!", (800, 615), (590, 620)), ring=(605, 202, 62), cx=650, s1=124, ckw={"label": False, "mode": "full"}))
