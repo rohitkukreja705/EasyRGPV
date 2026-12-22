@@ -49,7 +49,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] 5 V regulated power supply
 
 ## 4. Mini Projects
-- [ ] Automatic street light (LDR)
+- [x] Automatic street light (LDR)
 - [ ] Water level indicator
 - [ ] Fire alarm (thermistor)
 - [ ] IR obstacle detector

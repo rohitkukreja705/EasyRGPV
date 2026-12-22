@@ -65,6 +65,12 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 7 | H-Bridge Motor Driver (L293D): Forward, Reverse, Brake & Coast, 2.4 V Drop & Stall Current | [PDF](03-Basic-Circuits/Ckt07-HBridge-Motor.pdf) |
 | 8 | 5 V Regulated Power Supply: Transformer, Bridge, 2200 µF Filter & 7805, Ripple, Dropout & Load Regulation | [PDF](03-Basic-Circuits/Ckt08-5V-Power-Supply.pdf) |
 
+## Mini Projects
+
+| # | Topic | Notes |
+|---|-------|-------|
+| 1 | Automatic Street Light: LDR + LM358 Comparator with Hysteresis, BC547 Relay Driver (ON 8.3 lux / OFF 13.3 lux) | [PDF](04-Mini-Projects/Mini01-Automatic-Street-Light.pdf) |
+
 ## Interesting Tech — Electronics, IT & CSE
 
 | # | Topic | Notes |

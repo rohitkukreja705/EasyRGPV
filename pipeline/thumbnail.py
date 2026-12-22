@@ -208,3 +208,6 @@ if __name__ == "__main__":
     print(make("Thumb_Tech08_Bank_Outage_UPI", "tech08_bank_outage_upi", "INTERESTING TECH • 08",
                "BANK DOWN", "UPI STUCK?", "14 DEC: KOTAK PAUSED", "UPI FLOW + PDF",
                ("NO DEBIT = NO PAYMENT", (800, 615), (560, 620)), ring=(960, 138, 75), cx=650, s1=140, ckw={"label": False, "mode": "down"}))
+    print(make("Thumb_Mini01_Street_Light", "mini01_street_light", "MINI PROJECTS • 01",
+               "STREET LIGHT", "AUTO ON / OFF", "ON AT 8 LUX!", "LDR + FREE PDF",
+               ("DARK = HIGH R", (800, 615), (600, 620)), ring=(110, 200, 70), cx=650, s1=124, ckw={"label": False}))
