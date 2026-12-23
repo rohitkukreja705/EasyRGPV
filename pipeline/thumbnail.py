@@ -217,3 +217,6 @@ if __name__ == "__main__":
     print(make("Thumb_Mini02_Water_Level", "mini02_water_level", "MINI PROJECTS • 02",
                "WATER LEVEL", "INDICATOR", "TANK FULL = BEEP!", "NO CODE + FREE PDF",
                ("COM WIRE AT THE BOTTOM", (800, 615), (560, 620)), ring=(60, 400, 60), cx=650, s1=130, ckw={"label": False, "level": 39}))
+    print(make("Thumb_Tech10_Quantum_Chip", "tech10_quantum_chip", "INTERESTING TECH • 10",
+               "INDIA'S FIRST", "QUANTUM CHIP", "COLDER THAN SPACE!", "10 QUBITS + PDF",
+               ("THIS MAKES A QUBIT", (800, 615), (590, 620)), ring=(455, 302, 58), cx=650, s1=124, ckw={"label": False, "mode": "jj"}))
