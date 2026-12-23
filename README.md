@@ -70,6 +70,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | # | Topic | Notes |
 |---|-------|-------|
 | 1 | Automatic Street Light: LDR + LM358 Comparator with Hysteresis, BC547 Relay Driver (ON 8.3 lux / OFF 13.3 lux) | [PDF](04-Mini-Projects/Mini01-Automatic-Street-Light.pdf) |
+| 2 | Water Level Indicator: 4 × BC547 Transistor Switches, LEDs at 25/50/75 % + Full-Tank Buzzer (0.52 mA base, 62 kΩ / 27 kΩ water limits) | [PDF](04-Mini-Projects/Mini02-Water-Level-Indicator.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 

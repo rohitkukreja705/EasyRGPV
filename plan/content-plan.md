@@ -52,7 +52,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 
 ## 4. Mini Projects
 - [x] Automatic street light (LDR)
-- [ ] Water level indicator
+- [x] Water level indicator
 - [ ] Fire alarm (thermistor)
 - [ ] IR obstacle detector
 - [ ] Rain alarm (water sensor + BC547 + buzzer)

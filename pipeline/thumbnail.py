@@ -214,3 +214,6 @@ if __name__ == "__main__":
     print(make("Thumb_Tech09_MoE_Mistral5", "tech09_moe_mistral5", "INTERESTING TECH • 09",
                "422B AI MODEL", "USES ONLY 6%?", "MISTRAL 5: 17 DEC", "MoE + FREE PDF",
                ("ONLY 24B WORKS!", (800, 615), (590, 620)), ring=(605, 202, 62), cx=650, s1=124, ckw={"label": False, "mode": "full"}))
+    print(make("Thumb_Mini02_Water_Level", "mini02_water_level", "MINI PROJECTS • 02",
+               "WATER LEVEL", "INDICATOR", "TANK FULL = BEEP!", "NO CODE + FREE PDF",
+               ("COM WIRE AT THE BOTTOM", (800, 615), (560, 620)), ring=(60, 400, 60), cx=650, s1=130, ckw={"label": False, "level": 39}))
