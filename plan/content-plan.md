@@ -5,6 +5,8 @@ Two topics per day (from 2026-12-03). Each topic → 1 long video (3–5 min, 19
 - Until every Electronic Components topic (section 2) is ticked: 2 component topics per day, as before.
 - After that, each day = **1 regular topic** (next unchecked in sections 3 → 4 → 5 → 6) **+ 1 Trending Tech topic** (section 7: pick from current trends in ECE / IT / CSE, rotating; evergreen list as backup).
 
+**Update 2026-12-23 (owner):** Mini-project Shorts and the Kotak bank/UPI outage video performed best. So: finish all of section 4 (Mini Projects, now 14 topics) before minor/major projects, and in section 7 prefer stories that touch students' money, phone or safety (UPI/banking, scams, phone prices, app outages) when choosing between trends of similar size.
+
 Work top to bottom. Mark `[x]` when the PDF is pushed and videos are delivered.
 Before starting a new lab, check the current RGPV syllabus list for that subject and adjust.
 
@@ -53,6 +55,16 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [ ] Water level indicator
 - [ ] Fire alarm (thermistor)
 - [ ] IR obstacle detector
+- [ ] Rain alarm (water sensor + BC547 + buzzer)
+- [ ] Clap switch (mic + transistor + relay)
+- [ ] Touch-free hand sanitizer / tap (IR + relay pump)
+- [ ] Dark-activated night lamp with auto-off timer (LDR + 555)
+- [ ] Mobile charger from 9 V battery (7805, heat & current limits)
+- [ ] Burglar / door-open alarm (reed switch + 555)
+- [ ] Automatic plant watering without microcontroller (soil probe + transistor + pump)
+- [ ] Gas leak alarm (MQ-2 + comparator + buzzer)
+- [ ] Line-follower robot without code (2 IR + 2 transistors + motors)
+- [ ] Smart doorbell with LED + buzzer and 10 s timer (555 monostable)
 
 ## 5. Minor Projects
 - [ ] ESP32 automatic plant watering system
