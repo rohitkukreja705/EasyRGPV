@@ -220,3 +220,6 @@ if __name__ == "__main__":
     print(make("Thumb_Tech10_Quantum_Chip", "tech10_quantum_chip", "INTERESTING TECH • 10",
                "INDIA'S FIRST", "QUANTUM CHIP", "COLDER THAN SPACE!", "10 QUBITS + PDF",
                ("THIS MAKES A QUBIT", (800, 615), (590, 620)), ring=(455, 302, 58), cx=650, s1=124, ckw={"label": False, "mode": "jj"}))
+    print(make("Thumb_Mini03_Fire_Alarm", "mini03_fire_alarm", "MINI PROJECTS • 03",
+               "FIRE ALARM", "THERMISTOR", "BEEPS AT 57.7 °C!", "NO CODE + FREE PDF",
+               ("HOT = LOW R!", (800, 615), (600, 620)), ring=(150, 145, 66), cx=650, s1=140, ckw={"label": False, "temp": 60}))

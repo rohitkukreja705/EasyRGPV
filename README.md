@@ -71,6 +71,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 |---|-------|-------|
 | 1 | Automatic Street Light: LDR + LM358 Comparator with Hysteresis, BC547 Relay Driver (ON 8.3 lux / OFF 13.3 lux) | [PDF](04-Mini-Projects/Mini01-Automatic-Street-Light.pdf) |
 | 2 | Water Level Indicator: 4 × BC547 Transistor Switches, LEDs at 25/50/75 % + Full-Tank Buzzer (0.52 mA base, 62 kΩ / 27 kΩ water limits) | [PDF](04-Mini-Projects/Mini02-Water-Level-Indicator.pdf) |
+| 3 | Fire (Heat) Alarm: 10 kΩ NTC Thermistor Divider + LM358 Comparator + BC547 Buzzer Driver (trip 57.7 °C where R_NTC = R1 = 2.7 kΩ) | [PDF](04-Mini-Projects/Mini03-Fire-Alarm.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 
