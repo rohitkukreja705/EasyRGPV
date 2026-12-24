@@ -223,3 +223,6 @@ if __name__ == "__main__":
     print(make("Thumb_Mini03_Fire_Alarm", "mini03_fire_alarm", "MINI PROJECTS • 03",
                "FIRE ALARM", "THERMISTOR", "BEEPS AT 57.7 °C!", "NO CODE + FREE PDF",
                ("HOT = LOW R!", (800, 615), (600, 620)), ring=(150, 145, 66), cx=650, s1=140, ckw={"label": False, "temp": 60}))
+    print(make("Thumb_Tech11_UPI_Fraud_Locks", "tech11_upi_fraud_locks", "INTERESTING TECH • 11",
+               "UPI FRAUD", "₹1,701 CRORE", "IN JUST 8 MONTHS!", "3 LOCKS + PDF",
+               ("NO PIN TO RECEIVE!", (800, 615), (560, 620)), ring=(512, 290, 64), cx=650, s1=140, ckw={"label": False}))

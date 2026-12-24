@@ -87,5 +87,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 8 | Bank Down for a Day: How Does a UPI Payment Really Work? (PSP, NPCI switch, debit/credit, T+1 refund rule, idempotency) | [PDF](07-Interesting-Tech/Tech08-Bank-Outage-UPI.pdf) |
 | 9 | Mistral 5: How Can a 422B AI Model Use Only 24B per Word? (Mixture of Experts: router, top-k, active vs total parameters, GPU memory) | [PDF](07-Interesting-Tech/Tech09-MoE-Mistral5.pdf) |
 | 10 | India's First Quantum Chip: How Does a Superconducting Qubit Work? (Josephson junction, millikelvin cooling, 2ⁿ amplitudes, errors) | [PDF](07-Interesting-Tech/Tech10-Quantum-Chip.pdf) |
+| 11 | UPI Fraud ₹1,701 Crore in 8 Months: How UPI's 3 Security Locks Work (device binding, UPI PIN 2FA, AI/ML risk check, social-engineering tricks) | [PDF](07-Interesting-Tech/Tech11-UPI-Fraud-Locks.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
