@@ -1,3 +1,4 @@
+import sys
 """YouTube thumbnail (1280x720) for EasyRGPV videos.  python3 thumbnail.py <out_dir>"""
 import os, sys, importlib.util
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -14,6 +15,18 @@ def F(p, s): return ImageFont.truetype(p, s)
 
 
 def load(folder):
+    """folder = old pipeline folder (has common.py with circuit()), or an engine topic file like
+    "topics/mini04_rain_alarm.py" (uses its draw() + SPOTS via engine/schem.py)."""
+    if folder.endswith(".py"):
+        sys.path.insert(0, f"{ROOT}/engine")
+        import schem
+        spec = importlib.util.spec_from_file_location("t", f"{ROOT}/{folder}")
+        t = importlib.util.module_from_spec(spec); spec.loader.exec_module(t)
+        class A:  # adapter with the old circuit(path, scale=..., **kw) shape; ring drawn by make()
+            @staticmethod
+            def circuit(path, scale=1.0, **kw):
+                schem._cache.clear(); schem.render(t.draw, path, getattr(t, "SPOTS", {}), scale=scale, **kw)
+        return A
     spec = importlib.util.spec_from_file_location("c", f"{ROOT}/{folder}/common.py")
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 
