@@ -8,7 +8,6 @@ RED = (255, 107, 107); GRN = (80, 220, 140)
 TAG = "INTERESTING TECH  •  11  •  UPI FRAUD & THE 3 LOCKS OF UPI SECURITY"
 STAG = "INTERESTING TECH • 11"
 NAME = "Tech11_UPI_Fraud_Locks"
-VOICE, LANG = "hm_omega", "hi"      # Kokoro fallback only
 
 circuit(f"{OUT}/locks_dark.png")
 circuit(f"{OUT}/trick_dark.png", mode="trick")
@@ -298,21 +297,11 @@ if os.environ.get("PREVIEW"):
 
 
 def voice(texts, texts_dv, name):
-    """Owner's cloned voice when VOICE_REF is set (pipeline/voice_clone.py); otherwise the Kokoro fallback."""
-    if os.environ.get("VOICE_REF"):
-        sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-        from voice_clone import synth_scenes
-        return synth_scenes(texts, out_prefix=f"{OUT}/{name}_v")
-    from kokoro_onnx import Kokoro
-    import soundfile as sf, numpy as np
-    tts = os.environ.get("TTS", "/home/claude/tts")
-    k = Kokoro(tts + "/kokoro-v1.0.onnx", tts + "/voices-v1.0.bin")
-    durs = []
-    for i, t in enumerate(texts_dv):
-        a, sr = k.create(t, voice=VOICE, speed=1.0, lang=LANG)
-        pad = np.zeros(int(sr * 0.5), dtype=a.dtype); a = np.concatenate([pad, a, pad])
-        sf.write(f"{OUT}/{name}_v{i:02d}.wav", a, sr); durs.append(len(a) / sr)
-    return durs
+    """Owner's cloned voice only (pipeline/voice_clone.py). No fallback: fails if VOICE_REF is missing.
+    texts_dv is unused and kept only so older call sites still work; new topics can drop it."""
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    from voice_clone import synth_scenes
+    return synth_scenes(texts, out_prefix=f"{OUT}/{name}_v")
 
 
 def render(scenes, name, texts, texts_dv, fps=30):

@@ -5,23 +5,21 @@ Usage from a topic's build.py:
     durs = synth_scenes(LONG_TEXTS, out_prefix=f"{OUT}/{name}_v")   # writes <prefix>00.wav ... returns seconds per scene
 
 Env:
-    VOICE_REF  path to ref15_clean.wav (denoised 15 s clip, 24 kHz mono) from the private repo
+    VOICE_REF  path to ref15.wav (owner-approved 15 s clip, 24 kHz mono) from the private repo
                rohitkukreja705/EasyRGPV-voice (never commit it to this public repo)
 Text: plain English in normal Latin spelling. Write numbers/units in words.
 """
 import os, re, subprocess, tempfile
 import numpy as np, soundfile as sf
 
-# 2026-12-25: viewers found the voice irritating. Time-stretching (atempo) caused warble, so pacing now
-# comes from the model (low cfg_weight = slower, calmer delivery) plus longer pauses. No stretching.
-EXAGGERATION = 0.45
-CFG_WEIGHT = 0.3
-TEMPERATURE = 0.7
-GAP_S = 0.35          # pause between sentences
-# Voice cleanup: denoise, rumble cut, less mud, a bit of presence, de-ess, gentle compression, YouTube loudness
-CLEAN = ("afftdn=nf=-30,highpass=f=80,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3000:t=q:w=1:g=2,"
-         "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=10:release=200,loudnorm=I=-14:TP=-1.5")
+# Owner-approved settings (2026-12-25: "Voice A is clear and can be used"). Do not change without the owner.
+SPEED = 0.85          # 0.85x via ffmpeg atempo (pitch kept)
+EXAGGERATION = 0.5
+CFG_WEIGHT = 0.5
+TEMPERATURE = 0.8
+GAP_S = 0.25          # pause between sentences
 PAD_S = 0.5           # silence at scene start/end
+CLEAN = "loudnorm=I=-16:TP=-1.5"
 _model = None
 
 
@@ -45,7 +43,9 @@ def _sentences(text, maxlen=260):
 
 
 def synth(text, path, ref=None):
-    ref = ref or os.environ["VOICE_REF"]
+    ref = ref or os.environ.get("VOICE_REF")
+    if not ref or not os.path.exists(ref):
+        raise SystemExit("VOICE_REF is not set or missing: the owner's cloned voice is required, no fallback voice allowed")
     m = _load(); sr = m.sr
     chunks = []
     for s in _sentences(text):
@@ -56,7 +56,7 @@ def synth(text, path, ref=None):
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tf:
         sf.write(tf.name, raw, sr)
     pad = f"adelay={int(PAD_S*1000)}:all=1,apad=pad_dur={PAD_S}"
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tf.name, "-af", f"{CLEAN},{pad}",
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tf.name, "-af", f"atempo={SPEED},{CLEAN},{pad}",
                     "-ar", "44100", "-ac", "1", path], check=True)
     os.remove(tf.name)
     return sf.info(path).duration
