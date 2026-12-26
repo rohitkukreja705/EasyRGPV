@@ -1,9 +1,9 @@
 # Content plan
 
 Two topics per day (from 2026-12-03). Each topic → 1 long video (3–5 min, 1920x1080) + 1 Short (≤60 s, 1080x1920) + 1 theory PDF.
-**Schedule rule (owner decision, 2026-12-10):**
-- Until every Electronic Components topic (section 2) is ticked: 2 component topics per day, as before.
-- After that, each day = **1 regular topic** (next unchecked in sections 3 → 4 → 5 → 6) **+ 1 Trending Tech topic** (section 7: pick from current trends in ECE / IT / CSE, rotating; evergreen list as backup).
+**Schedule rule (owner decision 2026-12-26: ONE topic per day, to cut usage):**
+- Alternate one topic per run: a **regular** topic (next unchecked in sections 3 → 4 → 5 → 6; all of section 4 Mini Projects first) on one day, a **Trending Tech** topic (section 7) the next day.
+- To decide, look at the most recent topic committed to `pipeline/topics/`: if it was a Trending Tech topic (`tech*`), make a regular one today; otherwise make Trending Tech.
 
 **Update 2026-12-23 (owner):** Mini-project Shorts and the Kotak bank/UPI outage video performed best. So: finish all of section 4 (Mini Projects, now 14 topics) before minor/major projects, and in section 7 prefer stories that touch students' money, phone or safety (UPI/banking, scams, phone prices, app outages) when choosing between trends of similar size.
 

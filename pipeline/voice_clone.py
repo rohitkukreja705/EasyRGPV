@@ -84,3 +84,35 @@ def synth_scenes(texts, out_prefix, ref=None):
 if __name__ == "__main__":
     import sys
     print(synth(sys.argv[1], sys.argv[2]))
+
+
+# ---------- Hindi audio track (YouTube "multi-language audio"), owner approved 2026-12-26
+_mtl = None
+
+
+def synth_hi_fit(text, path, target_s, ref=None):
+    """Hindi/Hinglish narration (Devanagari) in the owner's cloned voice, fitted to exactly target_s seconds
+    so it lines up with the English video's scene. Speed is nudged (0.8x–1.3x, pitch kept) and then padded/trimmed."""
+    global _mtl
+    ref = ref or os.environ.get("VOICE_REF")
+    if not ref or not os.path.exists(ref):
+        raise SystemExit("VOICE_REF is not set or missing: the owner's cloned voice is required")
+    import torch, gc
+    if _mtl is None:
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        _mtl = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+    sr = _mtl.sr; chunks = []
+    for s in _sentences(text.replace("।", ".")):
+        with torch.inference_mode():
+            w = _mtl.generate(s, language_id="hi", audio_prompt_path=ref, exaggeration=EXAGGERATION, cfg_weight=CFG_WEIGHT).squeeze(0).numpy()
+        chunks += [w, np.zeros(int(sr * GAP_S), dtype=w.dtype)]
+    raw = np.concatenate(chunks[:-1]); gc.collect()
+    raw_s = len(raw) / sr * (1 / SPEED)                     # length after the usual 0.85x
+    room = max(target_s - 2 * PAD_S, 1.0)
+    tempo = SPEED * min(max(raw_s / room, 0.8), 1.3)        # fit into the scene
+    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tf:
+        sf.write(tf.name, raw, sr)
+    af = f"atempo={tempo:.4f},{CLEAN},adelay={int(PAD_S * 1000)}:all=1,apad,atrim=duration={target_s:.3f}"
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tf.name, "-af", af, "-ar", "44100", "-ac", "1", path], check=True)
+    os.remove(tf.name)
+    return sf.info(path).duration
