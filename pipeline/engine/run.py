@@ -59,6 +59,8 @@ if what == "hindi":
     lst = f"{OUT}/{M['name']}_hi.txt"
     open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
     track = f"{OUT}/{M['name']}_Hindi_audio.m4a"
+    vd = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                               f"{OUT}/{M['name']}_long.mp4"], capture_output=True, text=True).stdout)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-ac", "2", "-ar", "44100",
-                    "-af", "loudnorm=I=-16:TP=-1.5", "-c:a", "aac", "-b:a", "160k", track], check=True)
+                    "-af", f"loudnorm=I=-16:TP=-1.5,apad,atrim=duration={vd:.3f}", "-c:a", "aac", "-b:a", "160k", track], check=True)
     print("hindi track:", track)
