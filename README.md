@@ -74,6 +74,8 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 3 | Fire (Heat) Alarm: 10 kΩ NTC Thermistor Divider + LM358 Comparator + BC547 Buzzer Driver (trip 57.7 °C where R_NTC = R1 = 2.7 kΩ) | [PDF](04-Mini-Projects/Mini03-Fire-Alarm.pdf) |
 | 4 | IR Obstacle Detector: IR LED + Reverse-Biased Photodiode + LM358 Comparator, pot-set range (≈12 cm), no code | [PDF](04-Mini-Projects/Mini04-IR-Obstacle.pdf) |
 | 5 | Rain Alarm: Rain Sensor Plate + BC547 Switch + 9 V Buzzer (1 kΩ base, 100 kΩ pull-down, 125 µA → 25 mA), no code | [PDF](04-Mini-Projects/Mini05-Rain-Alarm.pdf) |
+| 6 | Clap Switch: Electret Mic + BC547 Pulse + CD4027 Toggle Flip-Flop + BC547 Relay Driver (11.3 µA bias, gain ≈ 76, ~92 mV trigger, 1N4007 flyback), no code | [PDF](04-Mini-Projects/Mini06-Clap-Switch.pdf) |
+| 7 | Touch-Free Hand Sanitizer: IR LED + Photodiode + LM358 + Edge-Triggered 555 One-Shot + Relay Pump (range ≈ 8 cm, T = 1.1RC = 1.1 s), no code | [PDF](04-Mini-Projects/Mini07-Touchfree-Sanitizer.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 
@@ -92,5 +94,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 11 | UPI Fraud ₹1,701 Crore in 8 Months: How UPI's 3 Security Locks Work (device binding, UPI PIN 2FA, AI/ML risk check, social-engineering tricks) | [PDF](07-Interesting-Tech/Tech11-UPI-Fraud-Locks.pdf) |
 | 12 | Microsoft Azure Outage: Why 287 IndiGo Flights Were Cancelled (cloud storage, copies vs shared failure, uptime "nines", independent redundancy, failover) | [PDF](07-Interesting-Tech/Tech12-Azure-IndiGo.pdf) |
 | 13 | Why Don't Birds on Power Lines Get a Shock? (potential difference, R = ρL/A, current divider, 11 kV ÷ √3, live-line work, kite-string safety) | [PDF](07-Interesting-Tech/Tech13-Bird-On-Wire.pdf) |
+| 14 | No Network for a Day? TRAI's Outage Rules from 1 Jan 2027 & How a Mobile Network Works (cells, backhaul, core, handover, NOC, 10 %/4 h test, 12-hour rule, validity & rebate maths) | [PDF](07-Interesting-Tech/Tech14-Network-Outage-TRAI.pdf) |
+| 15 | Why Does a 64 GB Phone Show Only ~52 GB? (GB vs GiB, 2^n addressing, system partition, 4 KB blocks, size on disk) | [PDF](07-Interesting-Tech/Tech15-Storage-GB-GiB.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

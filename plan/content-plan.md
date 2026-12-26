@@ -56,8 +56,8 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Fire alarm (thermistor)
 - [x] IR obstacle detector
 - [x] Rain alarm (water sensor + BC547 + buzzer)
-- [ ] Clap switch (mic + transistor + relay)
-- [ ] Touch-free hand sanitizer / tap (IR + relay pump)
+- [x] Clap switch (mic + transistor + relay)
+- [x] Touch-free hand sanitizer / tap (IR + relay pump)
 - [ ] Dark-activated night lamp with auto-off timer (LDR + 555)
 - [ ] Mobile charger from 9 V battery (7805, heat & current limits)
 - [ ] Burglar / door-open alarm (reed switch + 555)
@@ -103,10 +103,12 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 - [x] [IT] UPI Fraud ₹1,701 Crore in 8 Months: How UPI Security Works (3 locks: device binding via SMS from own SIM, UPI PIN encrypted & checked by own bank = 2FA, NPCI AI/ML risk check; toy risk score; social engineering: 'enter PIN to receive' collect request, fake payment screen, fake APK/screen-share with SMS/accessibility permission; ₹8,747/case, ≈7,971 cases/day) (trend: Finance Ministry written reply in Lok Sabha, 21 Dec 2026 — 19.45 lakh UPI fraud cases worth ₹1,701.29 crore in Apr–Nov 2026 vs 17.25 lakh / ₹1,300.43 crore in all of FY26 — Inc42, IANS/Free Press Journal 21 Dec 2026, The420, Aaj Tak 22 Dec 2026)
 - [x] [CSE] Microsoft Azure outage: why 287 IndiGo flights got cancelled (app → airline systems → cloud storage; copies vs shared failure across regions; uptime nines 99.9% = 8.8 h/yr; two independent systems = 99.9999%; failover & graceful degradation; myths) (trend: Azure Storage issue from ~17:30 UTC 13 Dec 2026 across multiple regions; IndiGo cancelled 287 of 2,253 flights, 812 delayed, ~51,264 passengers on 14 Dec; restored ~6 AM IST — YourStory, IBTimes UK, The News (MoCA), Travel Tomorrow, Newsgram 14 Dec 2026)
 - [x] [ECE] Why don't birds on power lines get a shock? (Tech13, evergreen backup: no ECE trend in the last 14 days had enough verified detail; potential difference, R = ρL/A for 50 mm² Al, 23 µΩ / 4.5 mV / 4.5 µA, current divider, 11 kV ÷ √3 = 6.35 kV, live-line bonding, kite-manja safety)
+- [x] [IT] No Network for a Day? TRAI's outage rules & how a mobile network works (cell/sector, base station, fibre backhaul, core, handover, NOC; significant outage = district > 4 h or > 10 % of a circle's cells > 4 h continuous; compensation after 24 h; > 12 h in a day = 1 day; prepaid validity + days, postpaid proportional rebate; coverage maps, typical 4G/5G speeds) (trend: TRAI amended QoS rules, reported 2 Dec 2026, effective 1 Jan 2027 (some parts 1 Apr 2027) — Beebom & The Hans India 2 Dec 2026, Gizbot 14 Dec 2026)
+- [x] [CSE] Why does a 64 GB phone show only ~52 GB? (Tech15, evergreen backup: no CSE trend in the last 14 days had enough verified detail; 64×10^9 ÷ 2^30 = 59.6, gap 2.3/6.9/9.1 % at K/G/T, 2^n addressing, system partition, 4 KB blocks & size on disk)
 
 ### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?
-- [ ] [CSE] 64 GB phone me sirf ~52 GB hi kyu dikhta hai? (GB vs GiB, system files)
+- [x] [CSE] 64 GB phone me sirf ~52 GB hi kyu dikhta hai? (GB vs GiB, system files) — used as Tech15 on 27 Dec 2026
 - [x] [ECE] Bird bijli ke taar pe baithe to current kyu nahi lagta? (done as Tech13, 2026-12-26)
 - [ ] [IT] WhatsApp message end-to-end encrypted kaise hota hai?
 - [ ] [CSE] Computer sirf 0 aur 1 se photo kaise banata hai? (binary, pixels, RGB)
