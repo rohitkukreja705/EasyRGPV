@@ -245,3 +245,9 @@ if __name__ == "__main__":
     print(make("Thumb_Tech12_Azure_IndiGo", "topics/tech12_azure_indigo.py", "TRENDING TECH • CSE",
                "287 FLIGHTS", "CANCELLED", "BY ONE CLOUD GLITCH", "HOW + FIX",
                ("STORAGE DOWN!", (800, 615), (590, 620)), ring=(825, 160, 115), cx=650, s1=140, ckw={"label": False, "stage": "outage"}))
+    print(make("Thumb_Mini05_Rain_Alarm", "topics/mini05_rain_alarm.py", "MINI PROJECTS • 05",
+               "RAIN ALARM", "1 TRANSISTOR", "3 DROPS = BEEP!", "FREE PDF",
+               ("DON'T SKIP 1 kΩ!", (800, 615), (600, 620)), ring=(440, 330, 60), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Tech13_Bird_On_Wire", "topics/tech13_bird_on_wire.py", "INTERESTING TECH • ECE",
+               "11,000 VOLTS", "BIRD IS FINE?", "BUT ONE TOUCH = DEAD", "WHY?",
+               ("SAME WIRE!", (800, 615), (560, 620)), ring=(500, 200, 110), cx=650, s1=140, ckw={"label": False}))

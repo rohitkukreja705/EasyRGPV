@@ -73,6 +73,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 2 | Water Level Indicator: 4 × BC547 Transistor Switches, LEDs at 25/50/75 % + Full-Tank Buzzer (0.52 mA base, 62 kΩ / 27 kΩ water limits) | [PDF](04-Mini-Projects/Mini02-Water-Level-Indicator.pdf) |
 | 3 | Fire (Heat) Alarm: 10 kΩ NTC Thermistor Divider + LM358 Comparator + BC547 Buzzer Driver (trip 57.7 °C where R_NTC = R1 = 2.7 kΩ) | [PDF](04-Mini-Projects/Mini03-Fire-Alarm.pdf) |
 | 4 | IR Obstacle Detector: IR LED + Reverse-Biased Photodiode + LM358 Comparator, pot-set range (≈12 cm), no code | [PDF](04-Mini-Projects/Mini04-IR-Obstacle.pdf) |
+| 5 | Rain Alarm: Rain Sensor Plate + BC547 Switch + 9 V Buzzer (1 kΩ base, 100 kΩ pull-down, 125 µA → 25 mA), no code | [PDF](04-Mini-Projects/Mini05-Rain-Alarm.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 
@@ -90,5 +91,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 10 | India's First Quantum Chip: How Does a Superconducting Qubit Work? (Josephson junction, millikelvin cooling, 2ⁿ amplitudes, errors) | [PDF](07-Interesting-Tech/Tech10-Quantum-Chip.pdf) |
 | 11 | UPI Fraud ₹1,701 Crore in 8 Months: How UPI's 3 Security Locks Work (device binding, UPI PIN 2FA, AI/ML risk check, social-engineering tricks) | [PDF](07-Interesting-Tech/Tech11-UPI-Fraud-Locks.pdf) |
 | 12 | Microsoft Azure Outage: Why 287 IndiGo Flights Were Cancelled (cloud storage, copies vs shared failure, uptime "nines", independent redundancy, failover) | [PDF](07-Interesting-Tech/Tech12-Azure-IndiGo.pdf) |
+| 13 | Why Don't Birds on Power Lines Get a Shock? (potential difference, R = ρL/A, current divider, 11 kV ÷ √3, live-line work, kite-string safety) | [PDF](07-Interesting-Tech/Tech13-Bird-On-Wire.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
