@@ -4,7 +4,7 @@ Channel: RGPV lab practical explainers in **English** (switched from Hinglish on
 Owner reviews, uploads to YouTube, and handles comments. Claude makes everything else.
 
 ## Each daily run
-Make **ONE topic per run** (1 per day, owner decision 2026-12-26 to cut usage), picked by the **Schedule rule** at the top of `plan/content-plan.md` (alternate regular topic / Trending Tech). Do steps 1–12 fully. The topic gets its own topic file, PDF, README row, upload-text file and commits.
+**How many topics:** runs dated up to and including **2027-01-03** (IST, during Claude's 2x usage offer) make **TWO topics**: one regular + one Trending Tech. From **2027-01-04** make **ONE topic per run**, alternating regular / Trending Tech (owner decision 2026-12-26). Pick by the **Schedule rule** at the top of `plan/content-plan.md`. Do steps 1–12 fully for each topic. Each topic gets its own topic file, PDF, README row, upload-text file, commits and message.
 
 1. Open `plan/content-plan.md` and pick the topic per the Schedule rule. For section 7, follow its "How to pick the trending topic" steps: research what is trending in the last 14 days, verify facts in 2+ sources, explain the technology underneath, and list sources in the description.
 2. **Write ONE topic file with the shared engine** (since 2026-12-25; ~5x fewer tokens than the old per-topic folders):
