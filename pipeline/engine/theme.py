@@ -14,9 +14,9 @@ BLUE = (88, 166, 255); RED = (255, 107, 107); GRN = (80, 220, 140); RING = (255,
 ROW = (32, 44, 64); ROW2 = (22, 32, 48)
 
 # schematic palettes
-DARK = dict(bg=None, fg=FG, acc=ACC, meter=BLUE, red=(255, 90, 90), mut=MUT, ring=RING)
+DARK = dict(bg=None, fg=FG, acc=ACC, meter=BLUE, red=(255, 90, 90), mut=MUT, ring=RING, grn=GRN)
 LIGHT = dict(bg=(255, 255, 255, 255), fg=(20, 30, 50), acc=(200, 70, 10), meter=(31, 111, 209),
-             red=(200, 40, 40), mut=(90, 100, 120), ring=(220, 30, 30))
+             red=(200, 40, 40), mut=(90, 100, 120), ring=(220, 30, 30), grn=(30, 140, 70))
 
 # matplotlib
 MPL_DARK = dict(fg="#E6ECF5", bg="#0F1724", acc="#FFC43D", line="#58A6FF", red="#FF6B6B", grn="#50DC8C")

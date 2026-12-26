@@ -107,7 +107,7 @@ class Video:
             im, d, _ = self.base(title)
             yy = paste(im, path, x, y0, w)
             if note: notes.append(note)
-            self.bullets(d, notes, self.m, yy - 20, self.W - 2 * self.m, size, gap=2)
+            self.bullets(d, notes, self.m, yy + 8, self.W - 2 * self.m, size, gap=2)
             frames.append((im, 1.6 if k == len(steps) - 1 else 1))
         self._add(narr, frames)
 

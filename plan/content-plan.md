@@ -54,7 +54,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Automatic street light (LDR)
 - [x] Water level indicator
 - [x] Fire alarm (thermistor)
-- [ ] IR obstacle detector
+- [x] IR obstacle detector
 - [ ] Rain alarm (water sensor + BC547 + buzzer)
 - [ ] Clap switch (mic + transistor + relay)
 - [ ] Touch-free hand sanitizer / tap (IR + relay pump)
@@ -101,6 +101,7 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 - [x] [CSE] Mistral 5: how can a 422B AI model use only 24B per word? (Mixture of Experts: dense FFN vs experts, router softmax + top-k, weighted sum, compute ∝ active params (≈17.5× less), memory ∝ total params (844 GB bf16 / 422 GB 8-bit → 8×H100), load-balancing loss, per-token pricing, licence myth) (trend: Mistral AI released open-weight MoE previews Mistral 5 Flash (422.1B total / 24.1B active) and Nano (95B / 6.7B), 1M context, on 17 Dec 2026 — Mistral docs release note 17 Dec 2026; DataCamp, InfoWorld, Analytics India Magazine 18 Dec 2026)
 - [x] [ECE] India's first quantum chip: how does a superconducting qubit work? (bit vs qubit & measurement, 2^n amplitudes (10 q = 16 KB, 50 q = 18 PB), LC oscillator → Josephson junction transmon (unequal levels, ≈5 GHz), hf vs kT: room heat ≈1,240× a qubit step, 10 mK → ≈1 in 31 billion, dilution fridge & cryogenic wiring, microwave control/readout, coherence ≈2,000 ops & error correction, NQM 50–1000 qubits, myths) (trend: 10-qubit superconducting processor designed & packaged in India by Srsti Quantum + SRMIST, unveiled at Quantum Leap Day, Vijayawada (Amaravati Quantum Valley) on 21 Dec 2026, with control system, power systems and export-bound cryogenic wiring — Business Standard 20 Dec, Business Today & Hans India 21 Dec, Indian Defence News 22 Dec 2026)
 - [x] [IT] UPI Fraud ₹1,701 Crore in 8 Months: How UPI Security Works (3 locks: device binding via SMS from own SIM, UPI PIN encrypted & checked by own bank = 2FA, NPCI AI/ML risk check; toy risk score; social engineering: 'enter PIN to receive' collect request, fake payment screen, fake APK/screen-share with SMS/accessibility permission; ₹8,747/case, ≈7,971 cases/day) (trend: Finance Ministry written reply in Lok Sabha, 21 Dec 2026 — 19.45 lakh UPI fraud cases worth ₹1,701.29 crore in Apr–Nov 2026 vs 17.25 lakh / ₹1,300.43 crore in all of FY26 — Inc42, IANS/Free Press Journal 21 Dec 2026, The420, Aaj Tak 22 Dec 2026)
+- [x] [CSE] Microsoft Azure outage: why 287 IndiGo flights got cancelled (app → airline systems → cloud storage; copies vs shared failure across regions; uptime nines 99.9% = 8.8 h/yr; two independent systems = 99.9999%; failover & graceful degradation; myths) (trend: Azure Storage issue from ~17:30 UTC 13 Dec 2026 across multiple regions; IndiGo cancelled 287 of 2,253 flights, 812 delayed, ~51,264 passengers on 14 Dec; restored ~6 AM IST — YourStory, IBTimes UK, The News (MoCA), Travel Tomorrow, Newsgram 14 Dec 2026)
 
 ### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?

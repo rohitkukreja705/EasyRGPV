@@ -49,7 +49,9 @@ def synth(text, path, ref=None):
     m = _load(); sr = m.sr
     chunks = []
     for s in _sentences(text):
-        w = m.generate(s, audio_prompt_path=ref, exaggeration=EXAGGERATION, cfg_weight=CFG_WEIGHT,
+        import torch
+        with torch.inference_mode():
+            w = m.generate(s, audio_prompt_path=ref, exaggeration=EXAGGERATION, cfg_weight=CFG_WEIGHT,
                        temperature=TEMPERATURE).squeeze(0).numpy()
         chunks += [w, np.zeros(int(sr * GAP_S), dtype=w.dtype)]
     raw = np.concatenate(chunks[:-1]) if chunks else np.zeros(sr, dtype=np.float32)
@@ -63,7 +65,20 @@ def synth(text, path, ref=None):
 
 
 def synth_scenes(texts, out_prefix, ref=None):
-    return [synth(t, f"{out_prefix}{i:02d}.wav", ref) for i, t in enumerate(texts)]
+    """Resumable: a scene whose wav already exists (and whose .txt matches) is reused, so a crashed or killed
+    run can simply be started again. Frees memory after each scene (long runs otherwise grow until killed)."""
+    import gc
+    durs = []
+    for i, t in enumerate(texts):
+        path, tp = f"{out_prefix}{i:02d}.wav", f"{out_prefix}{i:02d}.txt"
+        if os.path.exists(path) and os.path.exists(tp) and open(tp).read() == t:
+            durs.append(sf.info(path).duration); continue
+        durs.append(synth(t, path, ref)); open(tp, "w").write(t)
+        gc.collect()
+        try:
+            import torch; torch.cuda.empty_cache() if torch.cuda.is_available() else None
+        except Exception: pass
+    return durs
 
 
 if __name__ == "__main__":

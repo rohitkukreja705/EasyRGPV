@@ -34,6 +34,11 @@ class Sch:
     def wire(self, *pts, color="fg"):
         self.d.line([self.P(*p) for p in pts], fill=self.c(color), width=self.lw)
 
+    def hop(self, x0, x1, y, xc, color="fg"):
+        """horizontal wire from x0 to x1 at y that jumps over a vertical wire at xc (not connected)"""
+        r = 14; self.wire((x0, y), (xc - r, y), color=color); self.wire((xc + r, y), (x1, y), color=color)
+        self.d.arc([*self.P(xc - r, y - r), *self.P(xc + r, y + r)], 180, 360, fill=self.c(color), width=self.lw)
+
     def dot(self, x, y, color="fg"):
         r = self.s(6); X, Y = self.P(x, y); self.d.ellipse([X - r, Y - r, X + r, Y + r], fill=self.c(color))
 

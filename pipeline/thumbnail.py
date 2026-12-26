@@ -239,3 +239,9 @@ if __name__ == "__main__":
     print(make("Thumb_Tech11_UPI_Fraud_Locks", "tech11_upi_fraud_locks", "INTERESTING TECH • 11",
                "UPI FRAUD", "₹1,701 CRORE", "IN JUST 8 MONTHS!", "3 LOCKS + PDF",
                ("NO PIN TO RECEIVE!", (800, 615), (560, 620)), ring=(512, 290, 64), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Mini04_IR_Obstacle", "topics/mini04_ir_obstacle.py", "MINI PROJECTS • 04",
+               "IR SENSOR", "OBSTACLE ALARM", "NO CODE, NO ARDUINO!", "FREE PDF",
+               ("POT = RANGE!", (800, 615), (600, 620)), ring=(540, 350, 70), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Tech12_Azure_IndiGo", "topics/tech12_azure_indigo.py", "TRENDING TECH • CSE",
+               "287 FLIGHTS", "CANCELLED", "BY ONE CLOUD GLITCH", "HOW + FIX",
+               ("STORAGE DOWN!", (800, 615), (590, 620)), ring=(825, 160, 115), cx=650, s1=140, ckw={"label": False, "stage": "outage"}))
