@@ -4,7 +4,7 @@ Channel: RGPV lab practical explainers in **English** (switched from Hinglish on
 Owner reviews, uploads to YouTube, and handles comments. Claude makes everything else.
 
 ## Each daily run
-**How many topics:** runs dated up to and including **2027-01-03** (IST, during Claude's 2x usage offer) make **TWO topics**: one regular + one Trending Tech. From **2027-01-04** make **ONE topic per run**, alternating regular / Trending Tech (owner decision 2026-12-26). Pick by the **Schedule rule** at the top of `plan/content-plan.md`. Do steps 1–12 fully for each topic. Each topic gets its own topic file, PDF, README row, upload-text file, commits and message.
+**How many topics:** runs dated up to and including **2027-01-03** (IST, during Claude's 2x usage offer) make **FOUR topics**: two regular + two Trending Tech (different areas, e.g. ECE + IT), to build a stock of videos. From **2027-01-04** make **ONE topic per run**, alternating regular / Trending Tech (owner decision 2026-12-26). Pick by the **Schedule rule** at the top of `plan/content-plan.md`. Do steps 1–12 fully for each topic. Each topic gets its own topic file, PDF, README row, upload-text file, commits and message.
 
 1. Open `plan/content-plan.md` and pick the topic per the Schedule rule. For section 7, follow its "How to pick the trending topic" steps: research what is trending in the last 14 days, verify facts in 2+ sources, explain the technology underneath, and list sources in the description.
 2. **Write ONE topic file with the shared engine** (since 2026-12-25; ~5x fewer tokens than the old per-topic folders):
@@ -29,7 +29,7 @@ Owner reviews, uploads to YouTube, and handles comments. Claude makes everything
    **Short description:**       ``` <full Short description with PDF link and hashtags> ```
    Voice: Rohit's cloned voice ✅  •  Set "Altered or synthetic content" to Yes  •  Tags/settings: upload-text/<file>.md
    ```
-   The description in the message must be identical to the one in the upload-text file. The owner uploads weekly in batches and schedules: long videos 6:00 PM and 8:00 PM, Shorts 1:00 PM and 4:00 PM.
+   The description in the message must be identical to the one in the upload-text file. The owner posts 2 long + 2 Shorts per day (extras are kept as stock) and schedules: long videos 6:00 PM and 8:00 PM, Shorts 1:00 PM and 4:00 PM.
 9. Playlists: every section has its own playlist. Exact titles and links are in `upload-text/00-Channel-Setup.md`; put the topic's playlist title and link in the "Full playlist" line and Settings → Playlist of both the long video and the Short.
    1 Labs → RGPV Labs Explanation https://www.youtube.com/playlist?list=PLBS53UKzgkro
    2 Components → https://www.youtube.com/playlist?list=PLDy8zszPBgGk

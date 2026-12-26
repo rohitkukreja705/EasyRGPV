@@ -2,7 +2,7 @@
 
 Two topics per day (from 2026-12-03). Each topic → 1 long video (3–5 min, 1920x1080) + 1 Short (≤60 s, 1080x1920) + 1 theory PDF.
 **Schedule rule (owner decision 2026-12-26):**
-- **Until 2027-01-03 (IST) — 2 topics per run:** one **regular** topic (next unchecked in sections 3 → 4 → 5 → 6; all of section 4 Mini Projects first) + one **Trending Tech** topic (section 7).
+- **Until 2027-01-03 (IST) — 4 topics per run:** the next two **regular** topics (next unchecked in sections 3 → 4 → 5 → 6; all of section 4 Mini Projects first) + two **Trending Tech** topics (section 7, two different areas in the ECE → IT → CSE rotation).
 - **From 2027-01-04 — 1 topic per run:** alternate. If the most recent topic committed to `pipeline/topics/` is a Trending Tech topic (`tech*`), make a regular one; otherwise make Trending Tech.
 
 **Update 2026-12-23 (owner):** Mini-project Shorts and the Kotak bank/UPI outage video performed best. So: finish all of section 4 (Mini Projects, now 14 topics) before minor/major projects, and in section 7 prefer stories that touch students' money, phone or safety (UPI/banking, scams, phone prices, app outages) when choosing between trends of similar size.
