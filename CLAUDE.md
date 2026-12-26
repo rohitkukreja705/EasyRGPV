@@ -4,7 +4,7 @@ Channel: RGPV lab practical explainers in **English** (switched from Hinglish on
 Owner reviews, uploads to YouTube, and handles comments. Claude makes everything else.
 
 ## Each daily run
-Make **ONE topic per run** (1 per day, owner decision 2026-12-26 to cut usage), picked by the **Schedule rule** at the top of `plan/content-plan.md` (alternate regular topic / Trending Tech). Do steps 1–13 fully. The topic gets its own topic file, PDF, README row, upload-text file and commits.
+Make **ONE topic per run** (1 per day, owner decision 2026-12-26 to cut usage), picked by the **Schedule rule** at the top of `plan/content-plan.md` (alternate regular topic / Trending Tech). Do steps 1–12 fully. The topic gets its own topic file, PDF, README row, upload-text file and commits.
 
 1. Open `plan/content-plan.md` and pick the topic per the Schedule rule. For section 7, follow its "How to pick the trending topic" steps: research what is trending in the last 14 days, verify facts in 2+ sources, explain the technology underneath, and list sources in the description.
 2. **Write ONE topic file with the shared engine** (since 2026-12-25; ~5x fewer tokens than the old per-topic folders):
@@ -45,7 +45,7 @@ Make **ONE topic per run** (1 per day, owner decision 2026-12-26 to cut usage), 
    - **Short (25–40 s, not 55+)**: no title card. Second 0–2 = the payoff on screen + spoken: the surprising number/result or the question ("Twelve volts in, three point eight four out, with just two resistors"). Then the shortest path to the answer, one idea only, big on-screen text, a visual change every 2–3 s. Last line flows back into the first so it loops. CTA is one short spoken line at the very end.
    - **Long video, first 20 s**: open with the result and why it matters ("By the end you'll have the full observation table and the five viva questions examiners ask"), then the circuit. Move "Aim & Apparatus" after the circuit, as one quick slide. Keep scenes ≤ 20 s and change something on screen every ~5 s (bullet reveal, highlight, zoom on the circuit part being discussed).
    - Long-video titles: the exact phrase students type in search first ("Ohm's Law Practical", "Zener Diode Voltage Regulator Experiment"), then RGPV + code. No Hinglish words.
-13. Hindi audio track (owner approved 2026-12-26): add `HINDI = [...]` at the end of the topic file, one line per long-video scene (same count), in Devanagari Hinglish, same meaning and about the same length as the English line (technical terms transliterated: एल ई डी, रेज़िस्टर, ट्रांज़िस्टर; numbers in words). After `long` is rendered, run `run.py <topic> hindi` (own process, ~25 min; re-run if killed). It writes `OUT/<NAME>_Hindi_audio.m4a`, timed scene by scene to the English video. Send it with the videos and add to the message: "Hindi audio: Studio → Languages → Add language → Hindi → Audio → upload <NAME>_Hindi_audio.m4a". No Hindi track for Shorts.
+No Hindi audio track (owner decision 2026-12-26: don't make it).
 
 ## Cost rules (owner wants low token use)
 - Keep each topic file around 10–15 KB. Reuse engine scene types; don't write custom drawing code unless the topic needs a new part (then add it to `engine/schem.py` once, for all topics).
