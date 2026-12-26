@@ -20,7 +20,16 @@ Make **two topics per run** (2 per day), picked by the **Schedule rule** at the 
 5. Render with the voice, **one video per process** (the voice model's memory grows and the 7 GB workspace can kill a long run): `run.py <topic> long`, then `run.py <topic> short`, then `run.py <topic> pdf`, each with `OUT=<dir> VOICE_REF=<ref15.wav>`. If a step is killed, just run the same command again: finished voice scenes are reused automatically. After a visual-only fix, re-render with `REUSE_AUDIO=1` (never re-generate the voice). Check both videos have audio (volumedetect) and the expected length. Chapter start times are in `OUT/<NAME>_chapters.json`. Never deliver anything rendered with `DRY_AUDIO=1` (testing only).
 6. Push the PDF to the right playlist folder (e.g. `01-Lab-Practicals/BT-104/Exp02-KVL-KCL.pdf`), add a row to README, tick the plan, commit the pipeline folder. Do **not** commit videos or model files.
 7. Write `upload-text/<ExpNN-Topic>.md` following `upload-text/Exp01-Ohms-Law.md` exactly (same sections, emoji style, length). Required: keyword-first English title (<70 chars, topic + RGPV + subject code where relevant), description opening with the main keyword in the first line, PDF link, **chapters computed from the narration wav durations** (first chapter 0:00), "What you'll learn" bullets, sample-readings note, Next topic, 3 hashtags on one line (they show above the title) + up to 7 more (max 10 total), 12-16 tags, settings block (include "Altered or synthetic content: Yes — AI voice clone of the creator's own voice"); Short block with title containing #shorts, description, related-video note. Vary wording from previous files; no copy-paste.
-8. Commit the upload-text file, then send the owner both MP4s and the PDF, and in the message paste the upload text (or point to the file in the repo). The owner uploads weekly in batches and schedules: long videos 6:00 PM and 8:00 PM, Shorts 1:00 PM and 4:00 PM.
+8. Commit the upload-text file, then send the owner the MP4s, PDF and thumbnail, and **always** send one message per topic in exactly this layout (owner request 2026-12-26: never point to the file instead, never skip the chapters). Each block is a separate copy-paste code block:
+   ```
+   ## <Topic name>
+   **Long video title:**        ``` <title> ```
+   **Long video description:**  ``` <full description: opening paragraph, 📄 PDF link, ⏱️ Chapters (every chapter line, first 0:00), ✅ What you'll learn, ⚠️ Note, 📰 Sources (Trending Tech), ▶️ Next, 📚 Full playlist, 🔔 subscribe line, hashtags> ```
+   **Short title:**             ``` <title with #shorts> ```
+   **Short description:**       ``` <full Short description with PDF link and hashtags> ```
+   Voice: Rohit's cloned voice ✅  •  Set "Altered or synthetic content" to Yes  •  Tags/settings: upload-text/<file>.md
+   ```
+   The description in the message must be identical to the one in the upload-text file. The owner uploads weekly in batches and schedules: long videos 6:00 PM and 8:00 PM, Shorts 1:00 PM and 4:00 PM.
 9. Playlists: every section has its own playlist. Exact titles and links are in `upload-text/00-Channel-Setup.md`; put the topic's playlist title and link in the "Full playlist" line and Settings → Playlist of both the long video and the Short.
    1 Labs → RGPV Labs Explanation https://www.youtube.com/playlist?list=PLBS53UKzgkro
    2 Components → https://www.youtube.com/playlist?list=PLDy8zszPBgGk
