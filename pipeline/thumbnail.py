@@ -251,3 +251,15 @@ if __name__ == "__main__":
     print(make("Thumb_Tech13_Bird_On_Wire", "topics/tech13_bird_on_wire.py", "INTERESTING TECH • ECE",
                "11,000 VOLTS", "BIRD IS FINE?", "BUT ONE TOUCH = DEAD", "WHY?",
                ("SAME WIRE!", (800, 615), (560, 620)), ring=(500, 200, 110), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Mini06_Clap_Switch", "topics/mini06_clap_switch.py", "MINI PROJECTS • 06",
+               "CLAP SWITCH", "NO CODE", "1 CLAP ON, 1 CLAP OFF", "FREE PDF",
+               ("FLIP-FLOP = MEMORY!", (800, 615), (600, 620)), ring=(585, 230, 125), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Mini07_Touchfree_Sanitizer", "topics/mini07_touchfree_sanitizer.py", "MINI PROJECTS • 07",
+               "TOUCH-FREE", "SANITIZER", "1 HAND = 1 SPRAY", "FREE PDF",
+               ("10 nF = 1 DOSE!", (800, 615), (600, 620)), ring=(520, 270, 50), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Tech14_Network_Outage_TRAI", "topics/tech14_network_outage_trai.py", "TRENDING TECH • IT",
+               "NO NETWORK?", "GET DAYS BACK", "TRAI RULE FROM 1 JAN", "HOW?",
+               ("1 FIBRE CUT!", (800, 615), (600, 620)), ring=(565, 255, 105), cx=650, s1=140, ckw={"label": False, "stage": "fibre"}))
+    print(make("Thumb_Tech15_Storage_GB_GiB", "topics/tech15_storage_gb_gib.py", "TRENDING TECH • CSE",
+               "64 GB PHONE", "ONLY ~52 GB?", "NOBODY STOLE IT", "WHY?",
+               ("1000 vs 1024!", (800, 615), (600, 620)), ring=(560, 250, 120), cx=650, s1=140, ckw={"label": False, "view": "units"}))

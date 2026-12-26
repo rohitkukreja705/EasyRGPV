@@ -77,6 +77,43 @@ class Sch:
         self.wire((x - 20, m - 6), (x + 20, m - 6), color=color); self.wire((x - 20, m + 6), (x + 20, m + 6), color=color)
         if label: self.text(x + 26, m, label, 14)
 
+    def capacitor_h(self, x0, x1, y, label=None, color="fg"):
+        m = (x0 + x1) / 2; self.wire((x0, y), (m - 6, y), color=color); self.wire((m + 6, y), (x1, y), color=color)
+        self.wire((m - 6, y - 20), (m - 6, y + 20), color=color); self.wire((m + 6, y - 20), (m + 6, y + 20), color=color)
+        if label: self.text(m, y - 28, label, 14, "fg", "mb")
+
+    def mic_v(self, x, y0, y1, label="Mic", color="fg"):
+        """electret microphone: circle with a bar on its left, leads at top/bottom"""
+        m = (y0 + y1) / 2; r = 26; self.wire((x, y0), (x, m - r), color=color); self.wire((x, m + r), (x, y1), color=color)
+        X, Y = self.P(x, m); R = self.s(r)
+        self.d.ellipse([X - R, Y - R, X + R, Y + R], outline=self.c(color), width=self.lw)
+        self.wire((x - r, m - r), (x - r, m + r), color=color)
+        if label: self.text(x - r - 10, m, label, 14, color, "rm")
+
+    def relay(self, x, y0, y1, xs, on=False, label="Relay"):
+        """coil from (x, y0) to (x, y1); its switch contact is drawn by switch_v at xs (dashed link shows the coupling)"""
+        m = (y0 + y1) / 2; c = "acc" if on else "fg"
+        self.wire((x, y0), (x, m - 30)); self.wire((x, m + 30), (x, y1))
+        self.d.rectangle([*self.P(x - 20, m - 30), *self.P(x + 20, m + 30)], outline=self.c(c), width=self.lw)
+        self.wire((x - 20, m + 30), (x + 20, m - 30), color=c)
+        for xx in range(int(x + 30), int(xs - 20), 18): self.wire((xx, m), (xx + 9, m), color="mut")
+        self.text(x, m - 42, label, 14, c, "mb")
+
+    def switch_v(self, x, y0, y1, closed=False, color="fg"):
+        m = (y0 + y1) / 2; c = "acc" if closed else color
+        self.wire((x, y0), (x, m - 25), color=c); self.wire((x, m + 25), (x, y1), color=c)
+        self.dot(x, m - 25, c); self.dot(x, m + 25, c)
+        self.wire((x, m + 25), (x, m - 25) if closed else (x - 28, m - 18), color=c)
+
+    def lamp_v(self, x, y0, y1, on=False, label="Lamp"):
+        m = (y0 + y1) / 2; r = 26; c = "acc" if on else "fg"
+        self.wire((x, y0), (x, m - r)); self.wire((x, m + r), (x, y1))
+        X, Y = self.P(x, m); R = self.s(r)
+        self.d.ellipse([X - R, Y - R, X + R, Y + R], outline=self.c(c), width=self.lw, fill=self.c(c) if on else None)
+        k = r * 0.7; self.wire((x - k, m - k), (x + k, m + k), color="fg" if not on else (20, 20, 20))
+        self.wire((x - k, m + k), (x + k, m - k), color="fg" if not on else (20, 20, 20))
+        if label: self.text(x + r + 10, m, label, 14, c)
+
     def diode(self, a, b, color="fg", fill=None):
         """anode a -> cathode b (any direction)"""
         (x0, y0), (x1, y1) = a, b; ang = math.atan2(y1 - y0, x1 - x0); L = math.hypot(x1 - x0, y1 - y0)
