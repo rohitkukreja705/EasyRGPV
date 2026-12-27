@@ -99,5 +99,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 14 | No Network for a Day? TRAI's Outage Rules from 1 Jan 2027 & How a Mobile Network Works (cells, backhaul, core, handover, NOC, 10 %/4 h test, 12-hour rule, validity & rebate maths) | [PDF](07-Interesting-Tech/Tech14-Network-Outage-TRAI.pdf) |
 | 15 | Why Does a 64 GB Phone Show Only ~52 GB? (GB vs GiB, 2^n addressing, system partition, 4 KB blocks, size on disk) | [PDF](07-Interesting-Tech/Tech15-Storage-GB-GiB.pdf) |
 | 16 | India's Chip Exports Jump 7x: How Is a Memory Chip Packaged & Tested? (ATMP: probe test, thin & dice, die stacking, wire bond, mould, final test; known-good-die yield 0.99^16 = 85 %) | [PDF](07-Interesting-Tech/Tech16-Chip-Exports-ATMP.pdf) |
+| 17 | Up to ₹25,000 Back After Online Fraud: RBI's Rule from 1 Jan 2027 & How 1930 Freezes the Money Trail (85 % / ₹25,000 cap, 5-day reporting, mule-account layers, CFCFRMS, lien, break-even ₹29,412) | [PDF](07-Interesting-Tech/Tech17-Fraud-Compensation-1930.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
