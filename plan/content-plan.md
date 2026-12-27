@@ -59,7 +59,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Clap switch (mic + transistor + relay)
 - [x] Touch-free hand sanitizer / tap (IR + relay pump)
 - [x] Dark-activated night lamp with auto-off timer (LDR + 555)
-- [ ] Mobile charger from 9 V battery (7805, heat & current limits)
+- [x] Mobile charger from 9 V battery (7805, heat & current limits)
 - [ ] Burglar / door-open alarm (reed switch + 555)
 - [ ] Automatic plant watering without microcontroller (soil probe + transistor + pump)
 - [ ] Gas leak alarm (MQ-2 + comparator + buzzer)
