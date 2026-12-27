@@ -263,3 +263,15 @@ if __name__ == "__main__":
     print(make("Thumb_Tech15_Storage_GB_GiB", "topics/tech15_storage_gb_gib.py", "TRENDING TECH • CSE",
                "64 GB PHONE", "ONLY ~52 GB?", "NOBODY STOLE IT", "WHY?",
                ("1000 vs 1024!", (800, 615), (600, 620)), ring=(560, 250, 120), cx=650, s1=140, ckw={"label": False, "view": "units"}))
+    print(make("Thumb_Mini08_Night_Lamp_Timer", "topics/mini08_night_lamp_timer.py", "MINI PROJECTS • 08",
+               "NIGHT LAMP", "AUTO-OFF", "LIGHT OFF → 4 MIN GLOW", "FREE PDF",
+               ("10 µF = AUTO-OFF!", (800, 615), (600, 620)), ring=(260, 230, 50), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Mini09_9V_Mobile_Charger", "topics/mini09_9v_mobile_charger.py", "MINI PROJECTS • 09",
+               "9V BATTERY", "PHONE CHARGER", "ONLY ~11% CHARGE?", "FREE PDF",
+               ("2 W OF HEAT!", (800, 615), (600, 620)), ring=(530, 120, 110), cx=650, s1=140, ckw={"label": False, "hot": True}))
+    print(make("Thumb_Tech16_Chip_Exports_ATMP", "topics/tech16_chip_exports_atmp.py", "TRENDING TECH • ECE",
+               "CHIP EXPORTS", "UP 7X", "BUT NO SILICON MADE?", "HOW?",
+               ("WAFERS: ABROAD!", (800, 615), (600, 620)), ring=(135, 140, 125), cx=690, s1=112, ckw={"label": False}))
+    print(make("Thumb_Tech17_Fraud_Compensation_1930", "topics/tech17_fraud_compensation_1930.py", "TRENDING TECH • IT",
+               "FRAUD? GET", "₹25,000 BACK", "REPORT IN 5 DAYS", "1 JAN",
+               ("FREEZE IT FAST!", (800, 615), (600, 620)), ring=(380, 140, 90), cx=650, s1=140, ckw={"label": False, "stage": "hold"}))

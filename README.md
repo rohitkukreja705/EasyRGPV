@@ -76,6 +76,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 5 | Rain Alarm: Rain Sensor Plate + BC547 Switch + 9 V Buzzer (1 kΩ base, 100 kΩ pull-down, 125 µA → 25 mA), no code | [PDF](04-Mini-Projects/Mini05-Rain-Alarm.pdf) |
 | 6 | Clap Switch: Electret Mic + BC547 Pulse + CD4027 Toggle Flip-Flop + BC547 Relay Driver (11.3 µA bias, gain ≈ 76, ~92 mV trigger, 1N4007 flyback), no code | [PDF](04-Mini-Projects/Mini06-Clap-Switch.pdf) |
 | 7 | Touch-Free Hand Sanitizer: IR LED + Photodiode + LM358 + Edge-Triggered 555 One-Shot + Relay Pump (range ≈ 8 cm, T = 1.1RC = 1.1 s), no code | [PDF](04-Mini-Projects/Mini07-Touchfree-Sanitizer.pdf) |
+| 8 | Dark-Activated Night Lamp with Auto-Off Timer: LDR divider + capacitor-coupled edge trigger + 555 monostable + 3 white LEDs (pin 2 dips to 1.6 V, T = 1.1 × 1 MΩ × 220 µF = 242 s ≈ 4 min) | [PDF](04-Mini-Projects/Mini08-Night-Lamp-Timer.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 
