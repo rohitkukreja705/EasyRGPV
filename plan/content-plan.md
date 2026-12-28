@@ -60,8 +60,8 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Touch-free hand sanitizer / tap (IR + relay pump)
 - [x] Dark-activated night lamp with auto-off timer (LDR + 555)
 - [x] Mobile charger from 9 V battery (7805, heat & current limits)
-- [ ] Burglar / door-open alarm (reed switch + 555)
-- [ ] Automatic plant watering without microcontroller (soil probe + transistor + pump)
+- [x] Burglar / door-open alarm (reed switch + 555)
+- [x] Automatic plant watering without microcontroller (soil probe + transistor + pump)
 - [ ] Gas leak alarm (MQ-2 + comparator + buzzer)
 - [ ] Line-follower robot without code (2 IR + 2 transistors + motors)
 - [ ] Smart doorbell with LED + buzzer and 10 s timer (555 monostable)
@@ -107,6 +107,8 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 - [x] [CSE] Why does a 64 GB phone show only ~52 GB? (Tech15, evergreen backup: no CSE trend in the last 14 days had enough verified detail; 64×10^9 ÷ 2^30 = 59.6, gap 2.3/6.9/9.1 % at K/G/T, 2^n addressing, system partition, 4 KB blocks & size on disk)
 - [x] [ECE] India's chip exports jump 7x: how is a memory chip packaged & tested? (ATMP: wafer probe, back-grind & dicing, die attach/stacking, wire bond, mould & mark, final test; known good die: 0.99^8 = 92.3 %, 0.99^16 = 85.1 %; exports ×7.4, memory ×24, ≈ 3 % of electronics exports; myth: not fabricated in India) (trend: semiconductor exports ≈ US$989.7 M in Apr–Sep 2026 vs US$133.6 M a year earlier, memory ICs US$23.1 M → 562.4 M, from assembly/test plants such as Micron Sanand — Lapaas Voice 17 Dec 2026, Dataquest 26 Dec 2026)
 - [x] [IT] Online fraud? Up to ₹25,000 back from 1 Jan: RBI's rule & how 1930 freezes the money trail (mule-account layers, 1930/NCRP → CFCFRMS → banks in the trail, lien on remaining balance, speed matters; min(85 % × net loss, ₹25,000), losses ≤ ₹50,000, break-even ₹29,412, once in a lifetime, report to bank + 1930 within 5 calendar days, 45-day settlement; ₹11,158 crore saved in 32.8 lakh complaints to 30 Jun 2026) (trend: RBI customer-protection framework for digital fraud takes effect 1 Jan 2027 — CIOL 22 Dec 2026, Business Today 23 Dec 2026; Inc42 25 Jun 2026; PIB 28 Jul 2026)
+- [x] [CSE] The PyMilvus hack: how one pip install can steal your passwords (software supply chain: CI bot account → GitHub release → trusted-publishing workflow → PyPI; pip picks newest match (pymilvus, >=3.0, ~=3.0.5 → 3.0.6; ==3.0.5 safe); import runs __init__.py → hidden thread reads env / cloud / Git / AI-tool keys; two bugs blocked exfiltration; live 26–35 min; ≈ 79 downloads/min → ≈ 2,000 even-spread estimate; SHA-256 hash pins, lockfiles, release age, rotate secrets) (trend: malicious pymilvus 3.0.6 released 07:24 UTC 22 Dec 2026, removed ≈ 07:50–07:59 — StepSecurity 22 Dec 2026, CSO Online 23 Dec 2026, Socket)
+- [x] [ECE] Why does a 9 W LED give as much light as a 60 W bulb? (Tech19, evergreen backup: no ECE trend in the last 14 days had enough verified detail; lumens vs watts, ≈ 13 vs ≈ 90 lm/W, 2700 K blackbody → 8.4 % visible (Planck, computed), Wien peak 1,073 nm, InGaN band gap 2.76 eV, phosphor white & Stokes loss, driver, 109.5 vs 16.4 kWh/yr → ≈ ₹650/yr)
 
 ### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?
@@ -114,7 +116,7 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 - [x] [ECE] Bird bijli ke taar pe baithe to current kyu nahi lagta? (done as Tech13, 2026-12-26)
 - [ ] [IT] WhatsApp message end-to-end encrypted kaise hota hai?
 - [ ] [CSE] Computer sirf 0 aur 1 se photo kaise banata hai? (binary, pixels, RGB)
-- [ ] [ECE] 9 W LED bulb 60 W jitni roshni kaise deta hai?
+- [x] [ECE] 9 W LED bulb 60 W jitni roshni kaise deta hai?
 - [ ] [IT] India me internet samundar ke neeche cable se kaise aata hai?
 - [ ] [CSE] Google 0.5 second me arabon pages kaise search karta hai? (indexing)
 - [ ] [ECE] 10000 mAh power bank se phone sirf 2 baar hi kyu charge hota hai?

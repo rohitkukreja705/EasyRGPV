@@ -78,6 +78,8 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 7 | Touch-Free Hand Sanitizer: IR LED + Photodiode + LM358 + Edge-Triggered 555 One-Shot + Relay Pump (range ≈ 8 cm, T = 1.1RC = 1.1 s), no code | [PDF](04-Mini-Projects/Mini07-Touchfree-Sanitizer.pdf) |
 | 8 | Dark-Activated Night Lamp with Auto-Off Timer: LDR divider + capacitor-coupled edge trigger + 555 monostable + 3 white LEDs (pin 2 dips to 1.6 V, T = 1.1 × 1 MΩ × 220 µF = 242 s ≈ 4 min) | [PDF](04-Mini-Projects/Mini08-Night-Lamp-Timer.pdf) |
 | 9 | Mobile Charger from a 9 V Battery: 7805 + 0.33/0.1/100 µF + LED + USB-A, with honest limits (2 W heat, 56 % efficient, 160 °C bare vs 70 °C with heatsink, needs ≥ 7 V, ≈ 11 % of a 5000 mAh phone at best) | [PDF](04-Mini-Projects/Mini09-9V-Mobile-Charger.pdf) |
+| 10 | Door-Open Burglar Alarm: NO Reed Switch + Magnet on 555 RESET (10 kΩ pull-up) + 555 Astable Beeper (10 kΩ / 33 kΩ / 10 µF → 1.9 Hz, first beep 0.47 s), fail-safe on wire cut, no code | [PDF](04-Mini-Projects/Mini10-Door-Alarm.pdf) |
+| 11 | Automatic Plant Watering without a Microcontroller: Soil-Probe Divider + 2 × BC547 Inverter + 9 V Relay + 5 V Pump (switch point Rs ≈ 59 kΩ with 4.7 kΩ preset, Q2 base 0.57 mA vs 0.20 mA needed, 1N4007 flyback) | [PDF](04-Mini-Projects/Mini11-Plant-Watering.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 
@@ -100,5 +102,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 15 | Why Does a 64 GB Phone Show Only ~52 GB? (GB vs GiB, 2^n addressing, system partition, 4 KB blocks, size on disk) | [PDF](07-Interesting-Tech/Tech15-Storage-GB-GiB.pdf) |
 | 16 | India's Chip Exports Jump 7x: How Is a Memory Chip Packaged & Tested? (ATMP: probe test, thin & dice, die stacking, wire bond, mould, final test; known-good-die yield 0.99^16 = 85 %) | [PDF](07-Interesting-Tech/Tech16-Chip-Exports-ATMP.pdf) |
 | 17 | Up to ₹25,000 Back After Online Fraud: RBI's Rule from 1 Jan 2027 & How 1930 Freezes the Money Trail (85 % / ₹25,000 cap, 5-day reporting, mule-account layers, CFCFRMS, lien, break-even ₹29,412) | [PDF](07-Interesting-Tech/Tech17-Fraud-Compensation-1930.pdf) |
+| 18 | The PyMilvus Hack (22 Dec 2026): How One pip install Can Steal Your Passwords — software supply-chain attacks, pip version resolution (>=3.0 and ~=3.0.5 pulled 3.0.6), import-time code, pins + SHA-256 hashes + release age | [PDF](07-Interesting-Tech/Tech18-PyMilvus-Supply-Chain.pdf) |
+| 19 | Why Does a 9 W LED Give as Much Light as a 60 W Bulb? (evergreen: lumens vs watts, 2700 K blackbody → 8.4 % visible, Wien peak 1,073 nm, InGaN band gap 2.76 eV, phosphor white, driver, ≈ ₹650/year saved) | [PDF](07-Interesting-Tech/Tech19-LED-vs-Bulb.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

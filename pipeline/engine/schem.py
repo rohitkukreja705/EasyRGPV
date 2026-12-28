@@ -105,6 +105,36 @@ class Sch:
         self.dot(x, m - 25, c); self.dot(x, m + 25, c)
         self.wire((x, m + 25), (x, m - 25) if closed else (x - 28, m - 18), color=c)
 
+    def reed_v(self, x, y0, y1, closed=False, label="Reed switch", magnet=None):
+        """reed switch: switch_v inside a glass capsule; magnet='near' / 'far' draws the N-S bar magnet beside it"""
+        m = (y0 + y1) / 2; self.switch_v(x, y0, y1, closed)
+        self.d.rounded_rectangle([*self.P(x - 40, m - 42), *self.P(x + 16, m + 42)], self.s(20), outline=self.c("mut"), width=max(2, self.lw - 2))
+        if label: self.text(x + 26, m, label, 14, "acc" if closed else "fg")
+        if magnet:
+            mx = x - 70 if magnet == "near" else x - 150
+            self.d.rectangle([*self.P(mx - 12, m - 40), *self.P(mx + 12, m)], fill=self.c("red"))
+            self.d.rectangle([*self.P(mx - 12, m), *self.P(mx + 12, m + 40)], fill=self.c("blue"))
+            self.text(mx, m - 20, "N", 13, (255, 255, 255), "mm", "Bold"); self.text(mx, m + 20, "S", 13, (255, 255, 255), "mm", "Bold")
+            self.text(mx, m + 58, "magnet", 12, "mut", "mm")
+
+    def probe_v(self, x, y0, y1, wet=False, label="Soil probe"):
+        """two-plate soil/water probe in a soil box; wet=True tints the soil blue (low resistance)"""
+        m = (y0 + y1) / 2
+        self.wire((x, y0), (x, m - 22)); self.wire((x, m + 22), (x, y1))
+        self.d.rectangle([*self.P(x - 42, m - 34), *self.P(x + 42, m + 34)], fill=(40, 70, 120) if wet else (92, 64, 40))
+        for yy in (m - 22, m + 22): self.d.line([self.P(x - 28, yy), self.P(x + 28, yy)], fill=self.c("fg"), width=self.lw + 2)
+        for i in range(7): self.dot(x - 24 + i * 8, m + (4 if i % 2 else -4), "mut")
+        if label: self.text(x + 50, m, label, 14, "fg")
+
+    def motor_v(self, x, y0, y1, on=False, label="Pump"):
+        """DC motor / pump: circle with M"""
+        m = (y0 + y1) / 2; r = 28; c = "acc" if on else "fg"
+        self.wire((x, y0), (x, m - r)); self.wire((x, m + r), (x, y1))
+        X, Y = self.P(x, m); R = self.s(r)
+        self.d.ellipse([X - R, Y - R, X + R, Y + R], outline=self.c(c), width=self.lw)
+        self.text(x, m, "M", 22, c, "mm", "Bold")
+        if label: self.text(x - r - 10, m, label, 14, c, "rm")
+
     def lamp_v(self, x, y0, y1, on=False, label="Lamp"):
         m = (y0 + y1) / 2; r = 26; c = "acc" if on else "fg"
         self.wire((x, y0), (x, m - r)); self.wire((x, m + r), (x, y1))

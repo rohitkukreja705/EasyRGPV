@@ -275,3 +275,15 @@ if __name__ == "__main__":
     print(make("Thumb_Tech17_Fraud_Compensation_1930", "topics/tech17_fraud_compensation_1930.py", "TRENDING TECH • IT",
                "FRAUD? GET", "₹25,000 BACK", "REPORT IN 5 DAYS", "1 JAN",
                ("FREEZE IT FAST!", (800, 615), (600, 620)), ring=(380, 140, 90), cx=650, s1=140, ckw={"label": False, "stage": "hold"}))
+    print(make("Thumb_Mini10_Door_Alarm", "topics/mini10_door_alarm.py", "MINI PROJECTS • 10",
+               "DOOR OPEN?", "IT BEEPS!", "MAGNET + 555, NO CODE", "FREE PDF",
+               ("REED ON PIN 4!", (800, 615), (600, 620)), ring=(190, 330, 65), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Mini11_Plant_Watering", "topics/mini11_plant_watering.py", "MINI PROJECTS • 11",
+               "POT WATERS", "ITSELF", "NO ARDUINO, NO CODE", "FREE PDF",
+               ("DRY SOIL = PUMP ON", (800, 615), (600, 620)), ring=(150, 125, 65), cx=650, s1=140, ckw={"label": False}))
+    print(make("Thumb_Tech18_PyMilvus_Supply_Chain", "topics/tech18_pymilvus_supply_chain.py", "TRENDING TECH • CSE",
+               "PIP INSTALL", "STOLE KEYS?", "OFFICIAL PACKAGE, 30 MIN", "22 DEC",
+               ("IMPORT = RUN CODE!", (800, 615), (600, 620)), ring=(680, 270, 85), cx=650, s1=130, ckw={"label": False}))
+    print(make("Thumb_Tech19_LED_vs_Bulb", "topics/tech19_led_vs_bulb.py", "TRENDING TECH • ECE",
+               "9 W = 60 W?", "SAME LIGHT", "92% OF BULB = HEAT", "HOW?",
+               ("NO HOT WIRE!", (800, 615), (600, 620)), ring=(620, 330, 85), cx=650, s1=125, ckw={"label": False}))
