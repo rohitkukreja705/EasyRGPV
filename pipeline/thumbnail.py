@@ -287,3 +287,15 @@ if __name__ == "__main__":
     print(make("Thumb_Tech19_LED_vs_Bulb", "topics/tech19_led_vs_bulb.py", "TRENDING TECH • ECE",
                "9 W = 60 W?", "SAME LIGHT", "92% OF BULB = HEAT", "HOW?",
                ("NO HOT WIRE!", (800, 615), (600, 620)), ring=(620, 330, 85), cx=650, s1=125, ckw={"label": False}))
+    print(make("Thumb_Mini12_Gas_Leak_Alarm", "topics/mini12_gas_leak_alarm.py", "MINI PROJECTS • 12",
+               "GAS LEAK", "ALARM", "0.46 V → 2.84 V = BEEP", "FREE PDF",
+               ("GAS → Rs DROPS!", (800, 615), (600, 620)), ring=(290, 145, 70), cx=650, s1=140, ckw={"label": False, "gas": True}))
+    print(make("Thumb_Mini13_Line_Follower", "topics/mini13_line_follower.py", "MINI PROJECTS • 13",
+               "LINE FOLLOWER", "NO CODE", "JUST 2 TRANSISTORS", "FREE PDF",
+               ("LINE = WHEEL STOPS", (800, 615), (600, 620)), ring=(100, 295, 55), cx=650, s1=120, ckw={"label": False, "left": "BLACK"}))
+    print(make("Thumb_Tech20_Jio_Bank_IMPS", "topics/tech20_jio_bank_imps.py", "TRENDING TECH • IT",
+               "₹3.6 CRORE", "IN 110 IMPS", "NO PASSWORD GUESSED", "19 DEC",
+               ("VENDOR HACKED!", (800, 615), (600, 620)), ring=(330, 90, 105), cx=650, s1=130, ckw={"label": False, "stage": "attack"}))
+    print(make("Thumb_Tech21_Ransomware_Rajasthan", "topics/tech21_ransomware_rajasthan.py", "TRENDING TECH • CSE",
+               "100+ GOVT SITES", "SWITCHED OFF", "SUSPECTED RANSOMWARE", "WHY?",
+               ("PULL THE PLUG!", (800, 615), (600, 620)), ring=(550, 280, 110), cx=650, s1=110, ckw={"label": False, "stage": "contain"}))

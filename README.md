@@ -80,6 +80,8 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 9 | Mobile Charger from a 9 V Battery: 7805 + 0.33/0.1/100 µF + LED + USB-A, with honest limits (2 W heat, 56 % efficient, 160 °C bare vs 70 °C with heatsink, needs ≥ 7 V, ≈ 11 % of a 5000 mAh phone at best) | [PDF](04-Mini-Projects/Mini09-9V-Mobile-Charger.pdf) |
 | 10 | Door-Open Burglar Alarm: NO Reed Switch + Magnet on 555 RESET (10 kΩ pull-up) + 555 Astable Beeper (10 kΩ / 33 kΩ / 10 µF → 1.9 Hz, first beep 0.47 s), fail-safe on wire cut, no code | [PDF](04-Mini-Projects/Mini10-Door-Alarm.pdf) |
 | 11 | Automatic Plant Watering without a Microcontroller: Soil-Probe Divider + 2 × BC547 Inverter + 9 V Relay + 5 V Pump (switch point Rs ≈ 59 kΩ with 4.7 kΩ preset, Q2 base 0.57 mA vs 0.20 mA needed, 1N4007 flyback) | [PDF](04-Mini-Projects/Mini11-Plant-Watering.pdf) |
+| 12 | LPG Gas Leak Alarm: MQ-2 Sensor + 10 kΩ Load Divider + LM358 Comparator (2.5 V reference) + BC547 Buzzer/LED Driver (clean air 0.46 V vs 2.84 V at 1,000 ppm, alarm ≈ 558 ppm ≈ 3 % of LPG's LEL, heater 152 mA / 0.76 W) | [PDF](04-Mini-Projects/Mini12-Gas-Leak-Alarm.pdf) |
+| 13 | Line-Follower Robot without Code: 2 IR Reflective Sensors + 2 × TIP122 Darlington + 2 BO Motors (same-side feedback steering, switch point 0.14 mA × 10 kΩ = 1.4 V, white 0.33 mA base → 0.33 A capability vs 0.15 A motor, truth table) | [PDF](04-Mini-Projects/Mini13-Line-Follower.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 
@@ -104,5 +106,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 17 | Up to ₹25,000 Back After Online Fraud: RBI's Rule from 1 Jan 2027 & How 1930 Freezes the Money Trail (85 % / ₹25,000 cap, 5-day reporting, mule-account layers, CFCFRMS, lien, break-even ₹29,412) | [PDF](07-Interesting-Tech/Tech17-Fraud-Compensation-1930.pdf) |
 | 18 | The PyMilvus Hack (22 Dec 2026): How One pip install Can Steal Your Passwords — software supply-chain attacks, pip version resolution (>=3.0 and ~=3.0.5 pulled 3.0.6), import-time code, pins + SHA-256 hashes + release age | [PDF](07-Interesting-Tech/Tech18-PyMilvus-Supply-Chain.pdf) |
 | 19 | Why Does a 9 W LED Give as Much Light as a 60 W Bulb? (evergreen: lumens vs watts, 2700 K blackbody → 8.4 % visible, Wien peak 1,073 nm, InGaN band gap 2.76 eV, phosphor white, driver, ≈ ₹650/year saved) | [PDF](07-Interesting-Tech/Tech19-LED-vs-Bulb.pdf) |
+| 20 | ₹3.6 Crore Gone in 110 IMPS Transfers (Jio Payments Bank, 19 Dec 2026): How IMPS Works and Why a Hacked Vendor Is So Dangerous — third-party risk, ≈ ₹3.3 lakh per transfer under the ₹5 lakh limit, ≈ 18.7 % frozen, velocity limits, mule accounts | [PDF](07-Interesting-Tech/Tech20-Jio-Bank-IMPS.pdf) |
+| 21 | Why Rajasthan Switched Off 100+ Government Websites (24 Dec 2026): How Ransomware Works — foothold → spread → AES file keys wrapped with RSA, 2¹²⁸ keys ≈ 1.1 × 10¹⁹ years to guess, containment, 3-2-1 backups | [PDF](07-Interesting-Tech/Tech21-Ransomware-Rajasthan.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

@@ -62,8 +62,8 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Mobile charger from 9 V battery (7805, heat & current limits)
 - [x] Burglar / door-open alarm (reed switch + 555)
 - [x] Automatic plant watering without microcontroller (soil probe + transistor + pump)
-- [ ] Gas leak alarm (MQ-2 + comparator + buzzer)
-- [ ] Line-follower robot without code (2 IR + 2 transistors + motors)
+- [x] Gas leak alarm (MQ-2 + comparator + buzzer)
+- [x] Line-follower robot without code (2 IR + 2 transistors + motors)
 - [ ] Smart doorbell with LED + buzzer and 10 s timer (555 monostable)
 
 ## 5. Minor Projects
@@ -109,6 +109,8 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 - [x] [IT] Online fraud? Up to ₹25,000 back from 1 Jan: RBI's rule & how 1930 freezes the money trail (mule-account layers, 1930/NCRP → CFCFRMS → banks in the trail, lien on remaining balance, speed matters; min(85 % × net loss, ₹25,000), losses ≤ ₹50,000, break-even ₹29,412, once in a lifetime, report to bank + 1930 within 5 calendar days, 45-day settlement; ₹11,158 crore saved in 32.8 lakh complaints to 30 Jun 2026) (trend: RBI customer-protection framework for digital fraud takes effect 1 Jan 2027 — CIOL 22 Dec 2026, Business Today 23 Dec 2026; Inc42 25 Jun 2026; PIB 28 Jul 2026)
 - [x] [CSE] The PyMilvus hack: how one pip install can steal your passwords (software supply chain: CI bot account → GitHub release → trusted-publishing workflow → PyPI; pip picks newest match (pymilvus, >=3.0, ~=3.0.5 → 3.0.6; ==3.0.5 safe); import runs __init__.py → hidden thread reads env / cloud / Git / AI-tool keys; two bugs blocked exfiltration; live 26–35 min; ≈ 79 downloads/min → ≈ 2,000 even-spread estimate; SHA-256 hash pins, lockfiles, release age, rotate secrets) (trend: malicious pymilvus 3.0.6 released 07:24 UTC 22 Dec 2026, removed ≈ 07:50–07:59 — StepSecurity 22 Dec 2026, CSO Online 23 Dec 2026, Socket)
 - [x] [ECE] Why does a 9 W LED give as much light as a 60 W bulb? (Tech19, evergreen backup: no ECE trend in the last 14 days had enough verified detail; lumens vs watts, ≈ 13 vs ≈ 90 lm/W, 2700 K blackbody → 8.4 % visible (Planck, computed), Wien peak 1,073 nm, InGaN band gap 2.76 eV, phosphor white & Stokes loss, driver, 109.5 vs 16.4 kWh/yr → ≈ ₹650/yr)
+- [x] [IT] ₹3.6 crore gone in 110 IMPS transfers: how IMPS works & why a hacked vendor is so dangerous (Tech20; IMPS flow app → bank → NPCI switch → beneficiary bank, ₹5 lakh/txn limit; third-party/vendor risk: trusted channel sends legit-looking orders; ≈ ₹3.3 lakh avg, 18.7 % frozen; per-channel velocity cap illustration ₹20 lakh → trips on transfer 7; least privilege, kill switch, maker-checker; never rent your account = mule) (trend: Jio Payments Bank, 110 unauthorised IMPS transfers ≈ ₹3.63 crore on 19 Dec 2026 via a compromised third-party software vendor serving its BC agents; complaint 24 Dec, Navi Mumbai cyber police, ≈ ₹68 lakh frozen — Digit/The420 26 Dec 2026, Inc42/TOI 27 Dec 2026)
+- [x] [CSE] Why Rajasthan switched off 100+ govt websites: how ransomware works (Tech21; way in → foothold → lateral spread → AES file key wrapped by RSA public key → ransom note; 2^128 / 10^12 per s ≈ 1.08 × 10^19 years; doubling-every-10-min illustration 64 vs 8 when shut at 30 min; contain → check → phased restore; patch, segmentation, MFA, 3-2-1 offline backups) (trend: suspected ransomware detected at Bhamashah State Data Centre on 24 Dec 2026; 100+ websites across 58 departments taken offline incl. e-Panjiyan, e-Mitra kept working; minister: no data stolen; linked to global wave on Microsoft-based platforms; phased restoration — Outlook India/PTI 25 Dec, YourStory 26 Dec, The420 26 Dec 2026)
 
 ### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?

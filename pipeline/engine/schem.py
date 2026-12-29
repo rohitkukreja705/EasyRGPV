@@ -126,6 +126,19 @@ class Sch:
         for i in range(7): self.dot(x - 24 + i * 8, m + (4 if i % 2 else -4), "mut")
         if label: self.text(x + 50, m, label, 14, "fg")
 
+    def gas_v(self, x, y0, y1, gas=False, label="MQ-2"):
+        """gas sensor (MQ-x sensing element): variable resistor in a circle; gas=True draws a gas cloud beside it"""
+        m = (y0 + y1) / 2; r = 36; c = "acc" if gas else "fg"
+        self.wire((x, y0), (x, m - r)); self.wire((x, m + r), (x, y1))
+        self._zig((x, m - r), (x, m + r), False, c, n=4, amp=9)
+        X, Y = self.P(x, m); R = self.s(r)
+        self.d.ellipse([X - R, Y - R, X + R, Y + R], outline=self.c(c), width=max(2, self.lw - 1))
+        self.arrow((x - 26, m + 26), (x + 26, m - 26), c)
+        if gas:
+            for dx, dy, rr in ((58, -20, 12), (74, 4, 15), (60, 26, 10), (88, -14, 9)):
+                Xg, Yg = self.P(x + dx, m + dy); Rg = self.s(rr); self.d.ellipse([Xg - Rg, Yg - Rg, Xg + Rg, Yg + Rg], fill=(120, 170, 90))
+        if label: self.text(x + r + 8, m + r + 10, label, 14, c)
+
     def motor_v(self, x, y0, y1, on=False, label="Pump"):
         """DC motor / pump: circle with M"""
         m = (y0 + y1) / 2; r = 28; c = "acc" if on else "fg"
