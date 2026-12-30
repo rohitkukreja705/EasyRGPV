@@ -64,7 +64,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Automatic plant watering without microcontroller (soil probe + transistor + pump)
 - [x] Gas leak alarm (MQ-2 + comparator + buzzer)
 - [x] Line-follower robot without code (2 IR + 2 transistors + motors)
-- [ ] Smart doorbell with LED + buzzer and 10 s timer (555 monostable)
+- [x] Smart doorbell with LED + buzzer and 10 s timer (555 monostable)
 
 ## 5. Minor Projects
 - [ ] ESP32 automatic plant watering system

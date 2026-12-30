@@ -82,6 +82,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 11 | Automatic Plant Watering without a Microcontroller: Soil-Probe Divider + 2 × BC547 Inverter + 9 V Relay + 5 V Pump (switch point Rs ≈ 59 kΩ with 4.7 kΩ preset, Q2 base 0.57 mA vs 0.20 mA needed, 1N4007 flyback) | [PDF](04-Mini-Projects/Mini11-Plant-Watering.pdf) |
 | 12 | LPG Gas Leak Alarm: MQ-2 Sensor + 10 kΩ Load Divider + LM358 Comparator (2.5 V reference) + BC547 Buzzer/LED Driver (clean air 0.46 V vs 2.84 V at 1,000 ppm, alarm ≈ 558 ppm ≈ 3 % of LPG's LEL, heater 152 mA / 0.76 W) | [PDF](04-Mini-Projects/Mini12-Gas-Leak-Alarm.pdf) |
 | 13 | Line-Follower Robot without Code: 2 IR Reflective Sensors + 2 × TIP122 Darlington + 2 BO Motors (same-side feedback steering, switch point 0.14 mA × 10 kΩ = 1.4 V, white 0.33 mA base → 0.33 A capability vs 0.15 A motor, truth table) | [PDF](04-Mini-Projects/Mini13-Line-Follower.pdf) |
+| 14 | Smart Doorbell with a 10 s Ring: Bell Push on 555 TRIGGER (10 kΩ pull-up, < 3 V trigger) + 555 Monostable (91 kΩ × 100 µF → T = 1.1 RC = 10.01 s, not retriggerable) + LED & Active Buzzer + STOP Button on RESET | [PDF](04-Mini-Projects/Mini14-Smart-Doorbell.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 

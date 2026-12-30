@@ -299,3 +299,15 @@ if __name__ == "__main__":
     print(make("Thumb_Tech21_Ransomware_Rajasthan", "topics/tech21_ransomware_rajasthan.py", "TRENDING TECH • CSE",
                "100+ GOVT SITES", "SWITCHED OFF", "SUSPECTED RANSOMWARE", "WHY?",
                ("PULL THE PLUG!", (800, 615), (600, 620)), ring=(550, 280, 110), cx=650, s1=110, ckw={"label": False, "stage": "contain"}))
+    print(make("Thumb_Mini14_Smart_Doorbell", "topics/mini14_smart_doorbell.py", "MINI PROJECTS • 14",
+               "SMART DOORBELL", "1 TAP = 10 s", "ONE 555, NO CODE", "FREE PDF",
+               ("T = 1.1 RC!", (800, 615), (600, 620)), ring=(740, 290, 60), cx=650, s1=104, ckw={"label": False, "mode": "press"}))
+    print(make("Thumb_Minor01_ESP32_Plant_Watering", "topics/minor01_esp32_plant_watering.py", "MINOR PROJECTS • 01",
+               "ESP32 PLANT", "WATERING", "WATERS ITSELF + WI-FI", "FREE PDF",
+               ("ADC1 PIN: GPIO34!", (800, 615), (600, 620)), ring=(320, 232, 55), cx=650, s1=112, ckw={"label": False}))
+    print(make("Thumb_Tech22_Starlink_LEO", "topics/tech22_starlink_leo.py", "TRENDING TECH • ECE",
+               "STARLINK", "65X CLOSER", "NO SPECTRUM YET", "24 DEC",
+               ("UP + DOWN: 3.7 ms", (800, 615), (600, 620)), ring=(420, 170, 100), cx=650, s1=130, ckw={"label": False, "stage": "path"}))
+    print(make("Thumb_Tech23_Crypto_Trail_Blockchain", "topics/tech23_crypto_trail_blockchain.py", "TRENDING TECH • IT",
+               "₹8,000 CRORE", "CRYPTO TRAIL", "CRYPTO IS NOT ANONYMOUS", "30 DEC",
+               ("EXIT = KYC!", (800, 615), (600, 620)), ring=(900, 450, 110), cx=650, s1=100, ckw={"label": False, "stage": "trace"}))
