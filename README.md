@@ -84,6 +84,12 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 13 | Line-Follower Robot without Code: 2 IR Reflective Sensors + 2 × TIP122 Darlington + 2 BO Motors (same-side feedback steering, switch point 0.14 mA × 10 kΩ = 1.4 V, white 0.33 mA base → 0.33 A capability vs 0.15 A motor, truth table) | [PDF](04-Mini-Projects/Mini13-Line-Follower.pdf) |
 | 14 | Smart Doorbell with a 10 s Ring: Bell Push on 555 TRIGGER (10 kΩ pull-up, < 3 V trigger) + 555 Monostable (91 kΩ × 100 µF → T = 1.1 RC = 10.01 s, not retriggerable) + LED & Active Buzzer + STOP Button on RESET | [PDF](04-Mini-Projects/Mini14-Smart-Doorbell.pdf) |
 
+## Minor Projects
+
+| # | Project | Notes |
+|---|---------|-------|
+| 1 | ESP32 Automatic Plant Watering System: Capacitive Soil Sensor on GPIO34 (ADC1, works with Wi-Fi) + Two-Point Calibration (air 2950 / water 1250) + Hysteresis 35 % ON / 60 % OFF + 8 s Burst & 60 s Soak + BC547 Relay Driver (2.6 mA base vs 71 mA coil, 1N4007) + Wi-Fi Status Page | [PDF](05-Minor-Projects/Minor01-ESP32-Plant-Watering.pdf) |
+
 ## Interesting Tech — Electronics, IT & CSE
 
 | # | Topic | Notes |

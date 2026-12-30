@@ -67,7 +67,7 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Smart doorbell with LED + buzzer and 10 s timer (555 monostable)
 
 ## 5. Minor Projects
-- [ ] ESP32 automatic plant watering system
+- [x] ESP32 automatic plant watering system
 - [ ] Arduino/ESP32 home automation (relay + app)
 - [ ] Ultrasonic smart dustbin
 
