@@ -115,5 +115,6 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 19 | Why Does a 9 W LED Give as Much Light as a 60 W Bulb? (evergreen: lumens vs watts, 2700 K blackbody → 8.4 % visible, Wien peak 1,073 nm, InGaN band gap 2.76 eV, phosphor white, driver, ≈ ₹650/year saved) | [PDF](07-Interesting-Tech/Tech19-LED-vs-Bulb.pdf) |
 | 20 | ₹3.6 Crore Gone in 110 IMPS Transfers (Jio Payments Bank, 19 Dec 2026): How IMPS Works and Why a Hacked Vendor Is So Dangerous — third-party risk, ≈ ₹3.3 lakh per transfer under the ₹5 lakh limit, ≈ 18.7 % frozen, velocity limits, mule accounts | [PDF](07-Interesting-Tech/Tech20-Jio-Bank-IMPS.pdf) |
 | 21 | Why Rajasthan Switched Off 100+ Government Websites (24 Dec 2026): How Ransomware Works — foothold → spread → AES file keys wrapped with RSA, 2¹²⁸ keys ≈ 1.1 × 10¹⁹ years to guess, containment, 3-2-1 backups | [PDF](07-Interesting-Tech/Tech21-Ransomware-Rajasthan.pdf) |
+| 22 | Starlink Has a Licence but No Spectrum Yet (Rajya Sabha, 24 Dec 2026): How Satellite Internet Works — LEO 550 km vs GEO 35,786 km (3.7 vs 239 ms one way), 7.59 km/s & ≈ 4-minute passes, phased-array beam steering (90° steps → 30°), 36 dB less path loss | [PDF](07-Interesting-Tech/Tech22-Starlink-LEO.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
