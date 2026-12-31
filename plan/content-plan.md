@@ -68,8 +68,8 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 
 ## 5. Minor Projects
 - [x] ESP32 automatic plant watering system
-- [ ] Arduino/ESP32 home automation (relay + app)
-- [ ] Ultrasonic smart dustbin
+- [x] Arduino/ESP32 home automation (relay + app)
+- [x] Ultrasonic smart dustbin
 
 ## 6. Major Projects
 - [ ] IoT health monitoring wearable
@@ -114,6 +114,9 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 - [x] [ECE] Starlink has a licence but no spectrum yet: how satellite internet works (Tech22; signal path dish → LEO satellite → gateway in India → fibre; light time 2h/c: 3.67 ms at 550 km vs 238.7 ms at 35,786 km, round trip 7.3 vs 477 ms; 65× closer → 36.3 dB / ≈ 4,234× less path loss; v = √(GM/r) = 7.59 km/s, 96 min orbit, ≈ 4.4 min pass above 25°, ≥ ≈ 184 satellites just to cover Earth once; phased array λ = 2.5 cm at 12 GHz, 90° phase step → 30° beam; myths) (trend: Rajya Sabha written reply 24 Dec 2026 by MoS Pemmasani Chandra Sekhar to MP John Brittas — Starlink, Jio Satellite, OneWeb licensed with security compliance, spectrum not assigned, administrative assignment needs Cabinet approval, no price; TRAI dish estimate ₹20,000–50,000 — Gizbot 31 Dec 2026, The Tech Portal 30 Dec 2026, Deccan Herald)
 - [x] [IT] The ₹8,000 crore crypto trail: how a blockchain records every transfer (Tech23; mule accounts → layering → cash → USDT → wallets; block + previous-hash chain with real SHA-256, avalanche 116/256 bits for a one-digit change, tamper breaks the next block's prev link; private key signs, public address verifies; pseudonymous not anonymous, exits via KYC exchanges / real-name banks; crypto legal but taxed 30 % + 1 % TDS; never rent your account, 1930) (trend: Delhi Police IFSO arrested 23 across 10 states/UTs over a suspected ≈ ₹8,096 crore (≈ 88 crore USDT) trail from cyber-fraud money, 30 Dec 2026 — PTI/Free Press Journal, Crypto Times, Oneindia 30 Dec 2026)
 
+- [x] [CSE] One employee login, Gemini 4 code copied: how passwords, 2FA & passkeys work (Tech24; credential = know/have/are, 2FA = two kinds; brute force at 10^10 guesses/s: 8 lowercase 21 s, 8 mixed ≈ 7 days, 12 mixed ≈ 1.5 million years; OTP 10^6 space but relayed live by a fake page within 30 s; passkey: challenge + domain signed by private key on phone, public key verifies, fake domain gets nothing; blast radius & least privilege; myths; 5 stay-safe steps) (trend: Google said an attacker exploited a vulnerability involving an employee credential to reach a standalone cloud testing environment and copied code of Gemini 4 Hydrogen and Carbon on 24–25 Dec 2026; no sign of access to customer, user or training data or other models; credential type and weights not disclosed — BleepingComputer, 9to5Google 29 Dec 2026)
+- [x] [ECE] Why does a 10,000 mAh power bank charge your phone only ~1.5–2 times? (Tech25, evergreen backup: the only fresh ECE story, MHI's National Battery Roadmap 2047 (Autocar Professional 29 Dec 2026), had a single source; mAh × V = Wh: 37 Wh vs 19.35 Wh, boost 90 %, cable I²R 0.1 Ω → 96 % (0.4 Ω → 84 %), phone IC 92 % → 29.4 Wh ≈ 79.5 %, 1.52 full / 1.90 from 20 %, rated capacity ≈ 6,660 mAh at 5 V, 100 Wh cabin limit ≈ 27,027 mAh)
+
 ### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?
 - [x] [CSE] 64 GB phone me sirf ~52 GB hi kyu dikhta hai? (GB vs GiB, system files) — used as Tech15 on 27 Dec 2026
@@ -123,7 +126,7 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 - [x] [ECE] 9 W LED bulb 60 W jitni roshni kaise deta hai?
 - [ ] [IT] India me internet samundar ke neeche cable se kaise aata hai?
 - [ ] [CSE] Google 0.5 second me arabon pages kaise search karta hai? (indexing)
-- [ ] [ECE] 10000 mAh power bank se phone sirf 2 baar hi kyu charge hota hai?
+- [x] [ECE] 10000 mAh power bank se phone sirf 2 baar hi kyu charge hota hai? — used as Tech25 on 1 Jan 2027
 - [ ] [IT] Website ka "https" lock asal me kya karta hai?
 - [ ] [CSE] QR code aadha phata ho phir bhi scan kyu ho jaata hai? (error correction)
 - [ ] [ECE] Touchscreen ungli ko kaise pehchanti hai? (capacitive sensing)

@@ -89,6 +89,8 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | # | Project | Notes |
 |---|---------|-------|
 | 1 | ESP32 Automatic Plant Watering System: Capacitive Soil Sensor on GPIO34 (ADC1, works with Wi-Fi) + Two-Point Calibration (air 2950 / water 1250) + Hysteresis 35 % ON / 60 % OFF + 8 s Burst & 60 s Soak + BC547 Relay Driver (2.6 mA base vs 71 mA coil, 1N4007) + Wi-Fi Status Page | [PDF](05-Minor-Projects/Minor01-ESP32-Plant-Watering.pdf) |
+| 2 | ESP32 Home Automation: Phone Browser → Wi-Fi → ESP32 Web Server (/L1/on) → GPIO26/27 → BC547 + 5 V Relays (2.6 mA base vs 71 mA coil, 1N4007) → 230 V Bulb & Fan, State Saved in Flash, Relay 10 A Rating vs Load Current (keep ≤ 8 A ≈ 1,840 W), 5 V / 230 V Isolation | [PDF](05-Minor-Projects/Minor02-ESP32-Home-Automation.pdf) |
+| 3 | Ultrasonic Smart Dustbin: HC-SR04 (10 µs TRIG, 8 × 40 kHz burst, ECHO width) + Arduino Uno + SG90 Servo Lid — d = v·t/2 (343 m/s at 20 °C → 58.2 µs per cm, 25 cm ↔ 1,456 µs), Open on 2 Readings, 3 s Hold, Servo Pulse 544–2400 µs (100° → 1,575 µs), 470 µF Across Servo Supply | [PDF](05-Minor-Projects/Minor03-Ultrasonic-Smart-Dustbin.pdf) |
 
 ## Interesting Tech — Electronics, IT & CSE
 
@@ -117,5 +119,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 21 | Why Rajasthan Switched Off 100+ Government Websites (24 Dec 2026): How Ransomware Works — foothold → spread → AES file keys wrapped with RSA, 2¹²⁸ keys ≈ 1.1 × 10¹⁹ years to guess, containment, 3-2-1 backups | [PDF](07-Interesting-Tech/Tech21-Ransomware-Rajasthan.pdf) |
 | 22 | Starlink Has a Licence but No Spectrum Yet (Rajya Sabha, 24 Dec 2026): How Satellite Internet Works — LEO 550 km vs GEO 35,786 km (3.7 vs 239 ms one way), 7.59 km/s & ≈ 4-minute passes, phased-array beam steering (90° steps → 30°), 36 dB less path loss | [PDF](07-Interesting-Tech/Tech22-Starlink-LEO.pdf) |
 | 23 | The ₹8,000 Crore Crypto Trail (Delhi Police, 30 Dec 2026): How a Blockchain Records Every Transfer — mule accounts → layering → USDT, SHA-256 hash-linked blocks (116 of 256 bits flip for a one-digit change), signatures, why crypto is pseudonymous not anonymous, never rent your account | [PDF](07-Interesting-Tech/Tech23-Crypto-Trail-Blockchain.pdf) |
+| 24 | One Employee Login, Gemini 4 Code Copied (Google, 29 Dec 2026): How Passwords, 2FA & Passkeys Work — know/have/are, brute-force times at 10^10 guesses/s (8 lowercase 21 s vs 12 mixed ≈ 1.5 million years), why OTP can be relayed by a fake page, passkey challenge-response bound to the domain, blast radius | [PDF](07-Interesting-Tech/Tech24-Gemini-Login-Passkeys.pdf) |
+| 25 | Why a 10,000 mAh Power Bank Charges Your Phone Only ~1.5 Times: mAh × V = Wh (37 Wh vs 19.35 Wh), Boost 3.7 → 5 V (90 %), Cable I²R, Phone Charger IC (92 %) → 29.4 Wh ≈ 1.52 Full Charges / 1.9 from 20 %, Rated Capacity ≈ 6,660 mAh at 5 V | [PDF](07-Interesting-Tech/Tech25-Power-Bank-mAh.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.

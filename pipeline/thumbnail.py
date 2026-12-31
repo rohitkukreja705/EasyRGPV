@@ -311,3 +311,15 @@ if __name__ == "__main__":
     print(make("Thumb_Tech23_Crypto_Trail_Blockchain", "topics/tech23_crypto_trail_blockchain.py", "TRENDING TECH • IT",
                "₹8,000 CRORE", "CRYPTO TRAIL", "CRYPTO IS NOT ANONYMOUS", "30 DEC",
                ("EXIT = KYC!", (800, 615), (600, 620)), ring=(900, 450, 110), cx=650, s1=100, ckw={"label": False, "stage": "trace"}))
+    print(make("Thumb_Minor02_ESP32_Home_Automation", "topics/minor02_esp32_home_automation.py", "MINOR PROJECTS • 02",
+               "ESP32 HOME", "AUTOMATION", "PHONE TAP = BULB ON", "FREE PDF",
+               ("RELAY: KEEP ≤ 8 A!", (800, 615), (600, 620)), ring=(455, 110, 55), cx=650, s1=118, ckw={"label": False}))
+    print(make("Thumb_Minor03_Ultrasonic_Smart_Dustbin", "topics/minor03_ultrasonic_dustbin.py", "MINOR PROJECTS • 03",
+               "SMART DUSTBIN", "NO TOUCH", "HAND NEAR = LID OPENS", "FREE PDF",
+               ("58 µs PER cm!", (800, 615), (600, 620)), ring=(135, 200, 100), cx=650, s1=112, ckw={"label": False}))
+    print(make("Thumb_Tech24_Gemini_Login_Passkeys", "topics/tech24_gemini_login_passkeys.py", "TRENDING TECH • CSE",
+               "ONE LOGIN", "GEMINI CODE", "OTP CAN BE PHISHED", "24-25 DEC",
+               ("PASSKEY STOPS THIS", (800, 615), (600, 620)), ring=(550, 390, 120), cx=650, s1=130, ckw={"label": False, "stage": "phish"}))
+    print(make("Thumb_Tech25_Power_Bank_mAh", "topics/tech25_power_bank_mah.py", "TRENDING TECH • ECE",
+               "10,000 mAh", "= 1.5 CHARGES?", "20% LOST AS HEAT", "WHY?",
+               ("3.7 V → 5 V BOOST", (800, 615), (600, 620)), ring=(330, 230, 100), cx=650, s1=125, ckw={"label": False}))
