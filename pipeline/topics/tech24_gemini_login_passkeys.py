@@ -227,5 +227,5 @@ def pdf(out):
                                     ("8 lowercase letters at 10^10 guesses/s?", f"About {human(T8L)}."),
                                     ("What is blast radius?", "How far one compromised credential can reach.")]),
         ("h", "Sources"), ("bullets", ["BleepingComputer — Google confirms hackers stole Gemini 4 AI model code in breach (29 Dec 2026)",
-                                      "9to5Google — Google intrusion: Gemini model code copied (29 Dec 2026)"]),
+                                      "9to5Google — report on the Gemini model code intrusion (29 Dec 2026): 9to5google.com/2026/12/29/google-intrusion-gemini-copied"]),
     ]

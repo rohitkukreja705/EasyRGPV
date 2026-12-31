@@ -40,7 +40,7 @@ https://github.com/rohitkukreja705/EasyRGPV/blob/main/07-Interesting-Tech/Tech24
 
 📰 Sources
 • BleepingComputer — "Google confirms hackers stole Gemini 4 AI model code in breach" (29 Dec 2026): https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach
-• 9to5Google — "Google intrusion: Gemini model code copied" (29 Dec 2026): https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/
+• 9to5Google — report on the Gemini model code intrusion (29 Dec 2026): https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/
 
 ▶️ Next: Trending Tech 25 – Why does a 10,000 mAh power bank charge your phone only about twice?
 📚 Full playlist (Interesting Tech: Electronics, IT & CSE): https://www.youtube.com/playlist?list=PLEtuzjdbBOVM
