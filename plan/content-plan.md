@@ -72,8 +72,8 @@ Before starting a new lab, check the current RGPV syllabus list for that subject
 - [x] Ultrasonic smart dustbin
 
 ## 6. Major Projects
-- [ ] IoT health monitoring wearable
-- [ ] Smart lane-based traffic management
+- [x] IoT health monitoring wearable
+- [x] Smart lane-based traffic management
 
 ## 7. Trending Tech — Electronics, IT & CSE (1 per day after components are done)
 **Trend-first (owner decision, 2026-12-15).** Each run picks a topic from what is trending *right now* in that day's area, rotating ECE → IT → CSE (continue from the last `[x]` entry's area).
@@ -116,6 +116,8 @@ Format: same long + Short + PDF + thumbnail. For IT/CSE topics, show ideas with 
 
 - [x] [CSE] One employee login, Gemini 4 code copied: how passwords, 2FA & passkeys work (Tech24; credential = know/have/are, 2FA = two kinds; brute force at 10^10 guesses/s: 8 lowercase 21 s, 8 mixed ≈ 7 days, 12 mixed ≈ 1.5 million years; OTP 10^6 space but relayed live by a fake page within 30 s; passkey: challenge + domain signed by private key on phone, public key verifies, fake domain gets nothing; blast radius & least privilege; myths; 5 stay-safe steps) (trend: Google said an attacker exploited a vulnerability involving an employee credential to reach a standalone cloud testing environment and copied code of Gemini 4 Hydrogen and Carbon on 24–25 Dec 2026; no sign of access to customer, user or training data or other models; credential type and weights not disclosed — BleepingComputer, 9to5Google 29 Dec 2026)
 - [x] [ECE] Why does a 10,000 mAh power bank charge your phone only ~1.5–2 times? (Tech25, evergreen backup: the only fresh ECE story, MHI's National Battery Roadmap 2047 (Autocar Professional 29 Dec 2026), had a single source; mAh × V = Wh: 37 Wh vs 19.35 Wh, boost 90 %, cable I²R 0.1 Ω → 96 % (0.4 Ω → 84 %), phone IC 92 % → 29.4 Wh ≈ 79.5 %, 1.52 full / 1.90 from 20 %, rated capacity ≈ 6,660 mAh at 5 V, 100 Wh cabin limit ≈ 27,027 mAh)
+- [x] [IT] No SMS for payments up to ₹500: how bank alerts work & how to still catch fraud (Tech26; payment → CBS debit → alert engine rule → SMS via aggregator + DLT header/template check + SMSC, push via FCM/APNs, email; SMS required only > ₹500 (₹500 itself optional), email continues if registered, UPI limits/charges unchanged; illustration 20 × ₹499 = ₹9,980 with no SMS required; RBI relief min(85 %, ₹25,000) for ≤ ₹50,000, report within 5 days → ₹8,483; app alerts, email, nightly UPI history, 1930) (trend: RBI Responsible Business Conduct Third Amendment Directions 2026 (24 Jun 2026) — SMS alerts for electronic transactions ≤ ₹500 no longer required from 1 Jan 2027 — Business Today 22 Dec 2026, Telangana Today 30 Dec 2026)
+- [x] [CSE] Govt bars sensitive data on unapproved AI: where does your prompt actually go? (Tech27; cloud path device → HTTPS → provider server decrypts → GPUs → history/logs; encryption in transit ≠ secret from the destination; open-weight model downloaded once and self-hosted; memory = params × bits ÷ 8: 7 B 14/7/3.5 GB, 70 B 16-bit 140 GB → 2 × 80 GB GPUs; IndiaAI ₹10,371 cr / 5 yr ≈ ₹2,074 cr/yr; myths: not a ban, open-weight ≠ open-source, local ≠ auto-secure) (trend: MeitY written reply in the Lok Sabha by MoS Jitin Prasada — confidential/sensitive info can't go to unapproved external AI; departments may self-host Indian open-weight models (Sarvam AI, BharatGen, Soket AI…) from AIKosh — BW Businessworld & Elets eGov 30 Dec 2026)
 
 ### Backup: evergreen topics (use only when nothing good is trending)
 - [ ] [IT] UPI payment 2 second me kaise ho jaata hai?

@@ -323,3 +323,15 @@ if __name__ == "__main__":
     print(make("Thumb_Tech25_Power_Bank_mAh", "topics/tech25_power_bank_mah.py", "TRENDING TECH • ECE",
                "10,000 mAh", "= 1.5 CHARGES?", "20% LOST AS HEAT", "WHY?",
                ("3.7 V → 5 V BOOST", (800, 615), (600, 620)), ring=(330, 230, 100), cx=650, s1=125, ckw={"label": False}))
+    print(make("Thumb_Major01_IoT_Health_Wearable", "topics/major01_iot_health_wearable.py", "MAJOR PROJECTS • 01",
+               "IoT HEALTH", "WEARABLE", "HEART RATE FROM LIGHT", "FREE PDF",
+               ("4 SENSORS, 2 WIRES", (800, 615), (600, 620)), ring=(540, 405, 70), cx=650, s1=130, ckw={"label": False}))
+    print(make("Thumb_Major02_Smart_Lane_Traffic", "topics/major02_smart_traffic_lanes.py", "MAJOR PROJECTS • 02",
+               "SMART TRAFFIC", "SIGNAL", "WAIT 102 s → 45 s", "FREE PDF",
+               ("10 CARS = 22 s GREEN", (800, 615), (600, 620)), ring=(580, 110, 110), cx=650, s1=98, ckw={"label": False}))
+    print(make("Thumb_Tech26_No_SMS_Under_500", "topics/tech26_sms_alerts_500.py", "TRENDING TECH • IT",
+               "NO SMS", "UNDER ₹500", "RBI RULE FROM 1 JAN", "1 JAN",
+               ("TURN APP ALERTS ON", (800, 615), (600, 620)), ring=(300, 330, 140), cx=650, s1=130, ckw={"label": False, "stage": "rule"}))
+    print(make("Thumb_Tech27_Where_Your_AI_Prompt_Goes", "topics/tech27_ai_prompt_where.py", "TRENDING TECH • CSE",
+               "YOUR AI PROMPT", "GOES HERE", "HTTPS IS NOT ENOUGH", "30 DEC",
+               ("SERVER READS IT", (800, 615), (600, 620)), ring=(600, 160, 110), cx=650, s1=96, ckw={"label": False, "stage": "cloud"}))

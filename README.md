@@ -92,6 +92,13 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 2 | ESP32 Home Automation: Phone Browser → Wi-Fi → ESP32 Web Server (/L1/on) → GPIO26/27 → BC547 + 5 V Relays (2.6 mA base vs 71 mA coil, 1N4007) → 230 V Bulb & Fan, State Saved in Flash, Relay 10 A Rating vs Load Current (keep ≤ 8 A ≈ 1,840 W), 5 V / 230 V Isolation | [PDF](05-Minor-Projects/Minor02-ESP32-Home-Automation.pdf) |
 | 3 | Ultrasonic Smart Dustbin: HC-SR04 (10 µs TRIG, 8 × 40 kHz burst, ECHO width) + Arduino Uno + SG90 Servo Lid — d = v·t/2 (343 m/s at 20 °C → 58.2 µs per cm, 25 cm ↔ 1,456 µs), Open on 2 Readings, 3 s Hold, Servo Pulse 544–2400 µs (100° → 1,575 µs), 470 µF Across Servo Supply | [PDF](05-Minor-Projects/Minor03-Ultrasonic-Smart-Dustbin.pdf) |
 
+## Major Projects
+
+| # | Project | Notes |
+|---|---------|-------|
+| 1 | IoT Health Monitoring Wearable: ESP32 + MAX30102 (PPG, red 660 / IR 880 nm) + MPU6050 + MLX90614 + OLED on One I²C Bus (4.7 kΩ) — HR = 60000 / IBI (810 ms → 74 bpm), SpO₂ ≈ 110 − 25R (0.56 → 96 %), Fall = < 0.5 g then > 2.5 g, LiPo 500 mAh + AP2112K, Deep Sleep 11.8 mA → ≈ 34 h | [PDF](06-Major-Projects/Major01-IoT-Health-Wearable.pdf) |
+| 2 | Smart Lane-Based Traffic Management: 3 IR Sensors per Approach (12 / 36 / 60 m) + Arduino Mega — Cars = Queue ÷ 6 m, Green = 2 + 2 × Cars (10–40 s), Empty Lanes Skipped, RF Emergency Override on D2; Peak Cycle 132 s → 55 s, Longest Wait 102 s → 45 s | [PDF](06-Major-Projects/Major02-Smart-Lane-Traffic.pdf) |
+
 ## Interesting Tech — Electronics, IT & CSE
 
 | # | Topic | Notes |
@@ -121,5 +128,7 @@ Every video has its theory PDF here. Link to the PDF is in each video's descript
 | 23 | The ₹8,000 Crore Crypto Trail (Delhi Police, 30 Dec 2026): How a Blockchain Records Every Transfer — mule accounts → layering → USDT, SHA-256 hash-linked blocks (116 of 256 bits flip for a one-digit change), signatures, why crypto is pseudonymous not anonymous, never rent your account | [PDF](07-Interesting-Tech/Tech23-Crypto-Trail-Blockchain.pdf) |
 | 24 | One Employee Login, Gemini 4 Code Copied (Google, 29 Dec 2026): How Passwords, 2FA & Passkeys Work — know/have/are, brute-force times at 10^10 guesses/s (8 lowercase 21 s vs 12 mixed ≈ 1.5 million years), why OTP can be relayed by a fake page, passkey challenge-response bound to the domain, blast radius | [PDF](07-Interesting-Tech/Tech24-Gemini-Login-Passkeys.pdf) |
 | 25 | Why a 10,000 mAh Power Bank Charges Your Phone Only ~1.5 Times: mAh × V = Wh (37 Wh vs 19.35 Wh), Boost 3.7 → 5 V (90 %), Cable I²R, Phone Charger IC (92 %) → 29.4 Wh ≈ 1.52 Full Charges / 1.9 from 20 %, Rated Capacity ≈ 6,660 mAh at 5 V | [PDF](07-Interesting-Tech/Tech25-Power-Bank-mAh.pdf) |
+| 26 | No SMS for Payments up to ₹500 (RBI, from 1 Jan 2027): How Bank Alerts Work — CBS Debit → Alert Engine → SMS (Aggregator → DLT Header/Template → SMSC) / Push / Email, SMS Mandatory Only > ₹500, Small-Debit Risk (20 × ₹499 = ₹9,980), Fraud Relief min(85 %, ₹25,000) Within 5 Days | [PDF](07-Interesting-Tech/Tech26-No-SMS-Under-500.pdf) |
+| 27 | Govt Bars Sensitive Data on Unapproved AI (MeitY, 30 Dec 2026): Where Your Prompt Goes — HTTPS Protects Transit, Server Decrypts & Logs; Self-Hosted Open-Weight Models (Sarvam, BharatGen, Soket via AIKosh); Memory = Params × Bits ÷ 8 (7 B: 14 / 7 / 3.5 GB; 70 B 16-bit → 2 × 80 GB GPUs) | [PDF](07-Interesting-Tech/Tech27-Where-Your-AI-Prompt-Goes.pdf) |
 
 > Readings in the notes are sample values. Write your own lab readings in your practical file.
